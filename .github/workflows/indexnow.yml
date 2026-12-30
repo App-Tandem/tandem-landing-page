@@ -1,0 +1,22 @@
+name: Tell search engines about changed pages
+
+# Bing and other IndexNow engines learn about new pages at once. The key is public by design.
+on:
+  push:
+    branches: [master]
+    paths: ["**.html", "sitemap.xml"]
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait until GitHub Pages is updated
+        run: sleep 120
+      - name: Send the addresses from the sitemap
+        run: |
+          grep -o "<loc>[^<]*" sitemap.xml | sed "s/<loc>//" | jq -R . | jq -s '{host:"tandem-app.eu",key:"3f1c9b7e5a2d4c86b0e47d19a6c8f235",keyLocation:"https://tandem-app.eu/3f1c9b7e5a2d4c86b0e47d19a6c8f235.txt",urlList:.}' > body.json
+          curl -sS -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" --data @body.json -w "%{http_code}\n"

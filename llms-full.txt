@@ -1,0 +1,2235 @@
+# Tandem: Couples Organizer, the facts
+
+Source: https://tandem-app.eu/tandem-app-facts.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Tandem: Couples Organizer is a phone app for two partners. It combines a shared calendar, shared to-do lists, shared expenses and a short weekly check-in. This page lists what is true today, including what the app does not do.
+
+**In one sentence.** Tandem: Couples Organizer is an iPhone and Android app that lets two partners share a calendar, to-dos and expenses, and do a private weekly check-in, free to start with an optional Premium that covers both.
+
+## At a glance
+
+| Full name | Tandem: Couples Organizer |
+| --- | --- |
+| Made for | Two people who share their life: dating, living together, engaged or married |
+| Platforms | iPhone and Android phones. No web or desktop version |
+| Price | Free to start. Optional Premium, monthly or yearly |
+| Who pays | One Premium subscription covers both partners |
+| Languages | 14: English, German, Spanish, French, Italian, Portuguese (Brazil), Dutch, Croatian, Turkish, Russian, Hindi, Japanese, Korean, Chinese (Simplified) |
+| Developer | Bruno Petković, independent developer, Croatia |
+| Website | tandem-app.eu |
+| App version checked | 2.4.5, December 2026 |
+
+## Not to be confused with
+
+There are several products named Tandem. This one organizes everyday life for couples. It is **not** the Tandem language exchange app, not a video call tool for teams, and not connected to Tandem Diabetes Care.
+
+## What it does
+
+| Area | What you can do |
+| --- | --- |
+| Shared calendar | Add events for both of you or only for yourself, see your partner's plans in their colour, get reminders, add work shifts |
+| To-dos | Shared or private lists, give a task to one person, set a due date and a priority, add a photo |
+| Expenses | Log a cost by hand, split it 50/50 or by any percentage, see who owes whom, settle up, look at spending by category |
+| Weekly Sync | Four short questions once a week. Answers stay hidden until both partners finish. Then you agree on one promise |
+| Home screen | Next plan, today's tasks and the balance in one view, plus widgets for events, to-dos and the balance |
+
+## Free and Premium
+
+|  | Free | Premium |
+| --- | --- | --- |
+| Shared calendar and events | Yes | Yes, plus repeating events |
+| Phone calendar sync | No | Yes |
+| Own to-do lists | 2 | Unlimited |
+| Repeating to-dos | No | Yes |
+| Photos per to-do | 1 | 4 |
+| Shared expenses and splits | Unlimited | Unlimited |
+| Repeating expenses | 3 | Unlimited |
+| Own expense categories | 3 | Unlimited |
+| Charts | Last 3 months | Full history and insights |
+| CSV export | No | Yes |
+| Weekly Sync | The current one | Also past ones |
+| Work shifts | Add by hand | Fill from a repeating pattern |
+
+Premium has a 14-day free trial for new subscribers. On Google Play in the US the monthly plan costs $4.99. The app shows the exact monthly and yearly price in your currency before you pay.
+
+## What it does not do
+- No connection to bank accounts or cards
+- No spending limits per category
+- No web or desktop version
+- No groups. A shared space is for exactly two people
+- No chat, photo album or relationship quizzes
+- It is not therapy or financial advice
+
+## Privacy
+
+Your shared content is visible to you and your partner. Accounts and data are stored with Supabase. The app collects usage statistics to improve it, and personal information is never sold. You can delete your account and data in the app settings. Details are in the [privacy policy](https://tandem-app.eu/privacy.html).
+
+## How to start
+- Install Tandem on both phones: [iPhone](https://apps.apple.com/us/app/tandem-for-couples/id6758865751) or [Android](https://play.google.com/store/apps/details?id=com.thebrunix.tandem).
+- One of you sends an invite link, the other one opens it.
+- Add one plan, one task and one shared cost.
+
+You can also [try the working demo](https://tandem-app.eu/index.html#demo) in your browser without an account.
+
+## Questions people ask
+
+### Is Tandem free?
+
+Yes, to start. The shared calendar, to-dos, shared expenses and the current Weekly Sync are free. Premium is optional and one subscription covers both partners.
+
+### Does Tandem work between iPhone and Android?
+
+Yes. One partner can use an iPhone and the other an Android phone. You see the same shared space.
+
+### Can Tandem connect to our bank?
+
+No. You add shared costs by hand. That works with any bank and you share no login data.
+
+### Can my partner see everything I add?
+
+No. You choose if an event or a list is shared or only yours.
+
+### Is Tandem the language exchange app?
+
+No. That is a different company with a similar name. Tandem: Couples Organizer is for couples who plan everyday life together.
+
+
+---
+
+# Best couples planner app: 6 options compared
+
+Source: https://tandem-app.eu/guides/best-couples-planner-app.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+A couples planner only works if both of you open it. So the best one is the app that covers what you plan together, runs on both phones and needs almost no setup.
+
+**Short answer.** Choose **Tandem** if you want tasks, calendar and shared costs in one app. Choose **Cupla** if you mainly want one merged calendar and date planning. Choose **Google Calendar** if dates are the only thing you forget. Choose **Todoist** or **Notion** if you both like building your own system.
+
+Tandem publishes this guide and is one of the six. We say below where another option is the better pick.
+
+## The six options side by side
+
+| App | Tasks | Calendar | Shared costs | iPhone and Android | Price |
+| --- | --- | --- | --- | --- | --- |
+| Tandem | Yes, with an owner | Yes | Yes, with a balance | Yes | Free to start, optional Premium |
+| Cupla | Yes, with an owner | Yes, merges your calendars | No | Yes | Free to download, optional Premium |
+| Google Calendar | Basic | Yes | No | Yes | Free |
+| Todoist | Yes, very detailed | Limited | No | Yes | Free plan, paid Pro |
+| Notion | You build it | You build it | You build it | Yes | Free plan with limits, paid Plus |
+| Shared spreadsheet | You build it | No | Yes, you build it | Yes | Free |
+
+Checked on December 30, 2026 against [cupla.app](https://cupla.app/facts/), [Google Calendar Help](https://support.google.com/calendar/answer/37082?hl=en), [Todoist pricing](https://www.todoist.com/pricing) and [Notion pricing](https://www.notion.com/pricing). Plans change, so look at the store page before you pay.
+
+## Which one fits you?
+
+### Tandem: one place for everyday life
+
+Tandem is made for exactly two people. You see your partner's plans next to yours, give each to-do to one person, log what you paid and see who owes whom. Once a week, Weekly Sync asks you both four short questions and shows the answers only when you have both finished.
+
+**Free:** the shared calendar, to-dos, shared expenses and this week's Weekly Sync. That includes two of your own to-do lists, three repeating expenses and three custom categories. **Premium:** unlimited lists and categories, repeating events and to-dos, phone calendar sync, spending insights and older history. One subscription covers both of you.
+
+**Skip it if** you want a web app, bank connections, or a group with more than two people.
+
+### Cupla: calendar and dates first
+
+Cupla combines the calendars you already use into one view and helps you plan time together. It syncs with Google, Apple and Outlook calendars and has shared lists. On the free plan you can only look a limited time ahead, and Premium removes that limit.
+
+**Skip it if** shared spending is the thing you argue about. It has no expense tracking.
+
+### Google Calendar: when dates are the only problem
+
+It is free and works on any phone and in a browser. Make one calendar called "Us", share it with permission to make changes, and you are done. Our [shared calendar guide](https://tandem-app.eu/guides/shared-calendar-for-couples.html) has the settings.
+
+**Skip it if** your real problem is who does what.
+
+### Todoist: for two people who love lists
+
+Todoist is the strongest pure task app here. It suits a wedding, a move or a renovation with a hundred steps.
+
+**Skip it if** one of you just wants to add "buy milk" and move on.
+
+### Notion: for couples who enjoy building
+
+Notion can become anything, but someone has to build it and keep it tidy. See [Tandem vs Notion](https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html) for the details, including a limit on the free plan that surprises couples.
+
+### A spreadsheet: for a yearly plan
+
+A shared sheet is great for a budget or a trip plan that you open once a week. It is a poor place for "can you pick up the parcel".
+
+## Five things to check before you choose
+- **Both phones.** If one of you has Android, Apple-only apps are out.
+- **One owner per task.** "We should" is not a plan. You need to see whose job it is.
+- **What the free plan leaves out.** Look for limits on lists, history and how far ahead you can see.
+- **One subscription or two.** Some apps charge each person. Tandem and Cupla cover both partners with one.
+- **Who can see what.** You should be able to keep a surprise party or a private list to yourself.
+
+## The 7-day test
+
+Do not compare feature lists for a week. Use one app for a week.
+- **Day 1:** Install it on both phones and connect. If that takes more than ten minutes, note it.
+- **Day 1:** Add this week's real plans, five real tasks and the last three things you paid for.
+- **Days 2 to 6:** Do not remind each other by message. Put it in the app.
+- **Day 7:** Ask two questions. Did we both open it without being asked? Did we send fewer "did you…?" messages?
+
+Two yes answers: keep it. One no: try the next app on the list. It is a habit problem as often as an app problem, so pair the test with a [30-minute planning meeting](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html).
+
+[Try the working phone on our home page](https://tandem-app.eu/index.html#demo). You can add a to-do, an event and an expense there without installing anything.
+
+## Questions people ask
+
+### What is the best planner app for couples?
+
+For most couples it is the one that covers tasks, calendar and shared costs together, because those are the three things you plan as a pair. Tandem does that on iPhone and Android. If you only need a calendar, Cupla or Google Calendar is enough.
+
+### Is there a free couples planner app?
+
+Yes. Tandem is free to start and includes a shared calendar, to-dos, shared expenses and the current Weekly Sync. Google Calendar is free. Cupla, Todoist and Notion have free plans with limits.
+
+### Can we use a planner app with an iPhone and an Android phone?
+
+Yes. All six options in this guide work on both. Apple Reminders and Apple Calendar do not have Android apps.
+
+### Do both partners have to pay?
+
+Not with Tandem. One Premium subscription covers both partners while you are paired. Check this for every app, because some charge per person.
+
+### What if my partner will not use it?
+
+Start with one thing your partner already cares about, such as the shopping list or who paid for what. Add the rest later. An app used by one person is just a private to-do list.
+
+
+---
+
+# Best apps for couples in 2026, sorted by what you need
+
+Source: https://tandem-app.eu/guides/best-apps-for-couples.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+There is no single best app for couples, because "couples app" means three different things: apps to run your life, apps to manage your money and apps to feel closer. Find your problem first, then pick one app.
+
+**Short answer.** To plan everyday life together: **Tandem**. For one merged calendar and date planning: **Cupla**. To split costs: **Tricount** or **Splitwise**. To link bank accounts: **Honeydue**. For daily questions that bring you closer: **Paired**.
+
+Tandem publishes this guide and is on the list. We name the limits of every app, ours included.
+
+## Best app for each job
+
+| What you need | Our pick | Price | Know before you start |
+| --- | --- | --- | --- |
+| Plan life together | Tandem | Free to start, optional Premium | Only for two people. No bank connection, no web app |
+| One merged calendar | Cupla | Free to download, optional Premium | Free plan limits how far you can see. No expenses |
+| A simple shared calendar | Google Calendar | Free | Tasks and money live elsewhere |
+| A calendar for a bigger group | TimeTree | Free plan, paid Premium | Calendar only |
+| A detailed task list | Todoist | Free plan, paid Pro | More structure than most homes need |
+| Split costs without limits | Tricount | Free | Built for groups. No calendar or tasks |
+| Split costs with many options | Splitwise | Free plan, paid Pro | Free plan limits new expenses per day |
+| See both bank accounts | Honeydue | Free | Made around US banks |
+| Feel closer | Paired | Free version, paid Premium | Not for planning or chores |
+
+Checked on December 30, 2026 on each app's own site or store page: [Cupla](https://cupla.app/facts/), [TimeTree](https://timetreeapp.com/), [Todoist](https://www.todoist.com/pricing), [Tricount](https://www.tricount.com/en/features), [Splitwise](https://apps.apple.com/us/app/splitwise/id458023433), [Honeydue](https://www.honeydue.com/), [Paired](https://www.paired.com/frequently-asked-questions).
+
+## Apps to plan life together
+
+**Tandem** keeps your shared calendar, to-dos and shared costs in one app for two. Every task can have one owner, you see your partner's plans next to yours, and the balance shows who owes whom. It also has a short weekly check-in where answers stay hidden until you both finish. The core is free. Premium adds repeating events and to-dos, unlimited lists, phone calendar sync and spending insights, and one subscription covers you both.
+
+**Cupla** starts from the calendar. It merges Google, Apple and Outlook calendars, finds time you are both free and keeps lists, key dates and date ideas. If your problem is "when do we see each other", start there.
+
+Want more options? See the [couples planner comparison](https://tandem-app.eu/guides/best-couples-planner-app.html).
+
+## Apps for a shared calendar
+
+Google Calendar is the safe default for a mixed iPhone and Android couple. Apple Calendar is easiest for two iPhones. TimeTree fits when grandparents or flatmates need to see the plan too. The full comparison is in [best shared calendar apps](https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html).
+
+## Apps for shared to-dos and groceries
+
+For a shopping list, Google Keep or Apple Reminders does the job. For chores and errands you need to see whose task it is, so pick an app where you can assign it: Tandem, Microsoft To Do or Todoist. See [best shared to-do apps](https://tandem-app.eu/guides/best-shared-todo-list-apps-for-couples.html).
+
+## Apps for money
+
+Splitting and budgeting are different jobs. **Tricount** and **Splitwise** track who paid. **Honeydue** shows balances and spending from linked accounts. **Tandem** tracks shared costs by hand, next to your plans. We compare them in [best expense apps for couples](https://tandem-app.eu/guides/best-expense-apps-for-couples.html).
+
+## Apps to feel closer
+
+**Paired** gives you a daily question or quiz that you each answer before you see your partner's reply. It does not help with chores or bills, and it does not try to. If you want something once a week and without a new app, use our [list of check-in questions](https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html).
+
+## One app or several?
+
+Count how often you ask each other the same question. "What are we doing Saturday?" "Who paid for the flights?" "Did you call the plumber?" If the questions come from one area, one small app fixes it. If they come from three areas, an app that covers all three saves you from checking three places.
+
+More apps also means more places to forget. Start with one, use it for two weeks, and add a second only when you can name what is missing.
+
+## How easy is each app to set up?
+
+People often ask which couple app is easiest to start with. These are the steps, not a stopwatch test:
+- **Google Calendar:** create a calendar, open settings, add your partner's email, choose a permission.
+- **Tandem:** sign up, send your partner an invite link, both of you see the same space.
+- **Tricount:** create a list, share the link, add the first cost.
+- **Honeydue:** both create an account, connect, then link banks one by one.
+- **Notion:** choose or build a template, invite your partner, agree how to use it.
+
+## Questions people ask
+
+### What is the best app for couples to plan together?
+
+Tandem is built for that: shared calendar, to-dos and shared costs in one app for two. Cupla is a good choice if you mainly want merged calendars and date planning.
+
+### Which apps for couples are free?
+
+Google Calendar, Tricount and Honeydue are free. Tandem, Cupla, TimeTree, Todoist, Splitwise and Paired are free to start and sell a paid plan with more features.
+
+### How do couple apps organize shared memories?
+
+Apps made for closeness usually keep photos or answers on a timeline. Planning apps such as Tandem do not. They keep your events, tasks and costs, so use a shared photo album for memories.
+
+### Are couple apps private?
+
+Read the privacy policy before you link a bank or write something personal. Check what is stored, who can read it, whether it is used for ads and how to delete it. Tandem's answers are in our [privacy policy](https://tandem-app.eu/privacy.html).
+
+### Can a couples app fix our relationship?
+
+No. An app can remove small daily friction. If the same conflict keeps coming back or you feel unsafe, talk to a professional.
+
+
+---
+
+# Best Shared To-Do List Apps for Couples in 2026
+
+Source: https://tandem-app.eu/guides/best-shared-todo-list-apps-for-couples.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+The right shared list should answer three questions instantly: what needs doing, who owns it, and what changed. We compared six practical options for real couple life.
+
+**Short answer.** Choose **Tandem** if tasks should sit next to your calendar and shared costs. Choose **Apple Reminders** if you both have iPhones and only need lists. Choose **Google Keep** for a simple shopping list on any phone. Choose **Todoist** for big projects such as a move or a wedding.
+
+## How we compared the apps
+
+We looked at the workflow a couple uses every week: inviting a partner, capturing a task quickly, assigning one owner, organizing different areas of life, completing tasks from two phones, and keeping plans visible without reminder texts. We also considered whether the app connects tasks to the rest of shared life.
+
+**Disclosure:** Tandem publishes this guide and is included in the comparison. We describe where every option fits and link to official product documentation for features outside Tandem. Features and pricing can change; this comparison was reviewed on 23 October 2026.
+
+## Quick comparison
+
+| App | Best for | Assign tasks | iOS + Android | Beyond tasks |
+| --- | --- | --- | --- | --- |
+| Tandem | Couples who want one shared home base | Yes | Yes | Calendar, expenses, Weekly Sync |
+| Cupla | Couples who want shared lists, a synced calendar and date planning | Yes, to one partner or both | Yes | Shared calendar, date planning, key dates, wishlists |
+| Apple Reminders | Couples already inside Apple's ecosystem | Yes | No native Android app | Apple-focused task lists |
+| Google Keep | Very simple shared checklists and notes | Collaborative list, no per-item couple workflow | Yes | Notes, images and drawings |
+| Microsoft To Do | Couples who use Microsoft accounts | Yes, inside a shared list | Yes | Microsoft and Outlook ecosystem |
+| Todoist | Advanced personal and project planning | Yes | Yes | Projects, views, filters and team workflows |
+
+## 1. Tandem — best all-in-one organizer for couples
+
+**Tandem is the best fit when your task list is part of a larger shared life.** It is built around one paired relationship rather than a workplace or a generic group. Both partners see shared tasks, can assign clear ownership, organize tasks into lists, set priorities, and complete items from either phone.
+
+The main difference is context. A task like “Book a table for Friday” can sit beside Friday's calendar event, shared spending and the couple's Weekly Sync. That reduces the number of places both people have to remember to check.
+
+**Choose Tandem if:** you want shared tasks, calendar, expenses and a weekly relationship ritual in one private space for two.
+
+**Look elsewhere if:** you need complex work projects, large teams, dependencies or deep desktop project management.
+
+## 2. Cupla — a couples app with shared lists and date planning
+
+Cupla is a couples planning app on iOS and Android. Its website lists shared to-do lists with priorities, labels and reminders, calendar sync that shows your calendars in one view, weekly date goals, key dates and wishlists. The app is free to download.
+
+Cupla's website does not mention expense tracking. If you want tasks and shared spending in one app, check this before you choose.
+
+Feature source: [cupla.app](https://cupla.app), read on 23 October 2026.
+
+## 3. Apple Reminders — best for an Apple-only household
+
+Apple Reminders is already installed on Apple devices, so it has almost no setup cost for two iPhone users. Shared lists can be used for groceries, chores and errands, and Apple supports assigning reminders to people in a shared list.
+
+Its strength is ecosystem convenience. Its limitation for couples is that it remains a general reminder tool, and a mixed iPhone–Android couple will need another solution.
+
+Feature source: [Apple's guide to sharing and assigning reminders](https://support.apple.com/guide/iphone/share-and-assign-reminders-iph2a8f9121e/ios).
+
+## 4. Google Keep — best for a shared checklist with almost no structure
+
+Google Keep is a fast choice for a grocery checklist, packing list or a note both partners can edit. Google says collaborators can edit shared text, lists, images, drawings and audio recordings.
+
+That simplicity is also the tradeoff. Keep is closer to a shared note than a task ownership system. It works well when both people simply tick items off, but less well when recurring household responsibilities need a clear owner and broader context.
+
+Feature source: [Google Keep Help: share notes, lists and drawings](https://support.google.com/keep/answer/6101196?hl=en).
+
+## 5. Microsoft To Do — best for couples using Microsoft accounts
+
+Microsoft To Do supports sharing a list through an invitation link. Once the other person joins with a Microsoft account, tasks in that shared list can be assigned. This makes it a capable free choice for chores and errands across platforms.
+
+The extra friction is account and ecosystem oriented: both partners need Microsoft accounts, and the product is designed as a personal productivity tool rather than a couple's shared space.
+
+Feature source: [Microsoft Support: create and share lists](https://support.microsoft.com/en-US/ToDo/create-and-share-lists).
+
+## 6. Todoist — best for couples who want project-management depth
+
+Todoist offers shared projects, task assignment, comments, files, priorities and flexible organization. It is the most powerful option in this comparison for a couple planning a renovation, wedding, move or another project with many steps.
+
+On the free plan, Todoist currently allows 5 personal projects and 5 collaborators per project. Pro raises the project limit to 300. That power can be more structure than everyday couple life needs. Todoist's language and hierarchy are designed for projects and teams, while relationship-specific context still lives elsewhere.
+
+Feature sources: [Todoist collaboration for friends and family](https://www.todoist.com/help/articles/205195062) and [Todoist project sharing](https://www.todoist.com/help/todoist/features/introduction-to-projects-TLTjNftLM), and [Todoist pricing](https://www.todoist.com/pricing) (read 23 October 2026).
+
+## Which app should you choose?
+
+### Choose Tandem
+
+You want one couple-specific place for tasks, calendar, shared expenses and Weekly Sync.
+
+### Choose Cupla
+
+You want a couples app for shared lists, a merged calendar and date planning, and you do not need shared expenses.
+
+### Choose Apple Reminders
+
+You both use Apple devices and only need shared lists with minimal setup.
+
+### Choose Google Keep or Microsoft To Do
+
+You need a straightforward cross-platform list and already use Google or Microsoft accounts.
+
+### Choose Todoist
+
+You enjoy detailed project systems and need comments, files, filters or many projects.
+
+## The one-week couple test
+
+Do not choose based on a feature list alone. Test the real behavior you want the app to improve:
+- Invite your partner and make sure joining works without a setup tutorial.
+- Create ten real tasks: groceries, one bill, two chores, an errand and one plan for the weekend.
+- Give every task one owner. Avoid “both” because shared responsibility often becomes unclear responsibility.
+- Use the app from both phones for seven days.
+- At the end, ask: did we send fewer reminder messages, and did both people open the app without being prompted?
+
+The best shared to-do app is not the one with the longest feature list. It is the one both partners remember to use when life gets busy.
+
+## Frequently asked questions
+
+### What is the best shared to-do list app for couples?
+
+Tandem is the strongest fit when tasks need to connect with shared calendar plans, expenses and Weekly Sync. Apple Reminders is convenient for an Apple-only couple, and Todoist is a better fit for complex projects.
+
+### Can couples assign tasks to each other?
+
+Yes. Tandem, Apple Reminders, Microsoft To Do and Todoist support clear task ownership. Google Keep is better understood as a collaborative checklist.
+
+### Is there a free shared to-do list app for couples?
+
+Yes. Tandem is free to start. Apple Reminders, Google Keep and Microsoft To Do are free. Cupla is free to download. Todoist has a free plan with 5 personal projects and 5 collaborators per project (checked 23 October 2026). Limits can change, so check each app first.
+
+### Should every shared task be assigned?
+
+Assign anything that would otherwise require a reminder or decision. A casual shopping list can stay collaborative, but bills, bookings, errands and household responsibilities benefit from one clear owner.
+
+### Do we need a separate list for chores?
+
+Usually yes. Keeping household work separate from groceries, travel and personal tasks makes ownership easier to review. Start with one shared household list before adding more categories.
+
+
+---
+
+# Best Shared Calendar Apps for Couples in 2026
+
+Source: https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Short answer: use Google Calendar if one of you is on Android, Apple Calendar if you both use iPhone, TimeTree for a calendar-only group tool, and Tandem if you want the calendar next to shared to-dos, expenses and a Weekly Sync.
+
+**Short answer.** Choose **Google Calendar** for a free calendar on iPhone and Android. Choose **Apple Calendar** if you both have iPhones. Choose **TimeTree** if more people than the two of you need to see it. Choose **Tandem** if you also want to-dos and shared costs in the same app.
+
+## How we compared
+
+We looked at what a couple needs: easy invite, one view of both schedules, works on both phones, and cost. Facts about other apps come from their own pages, linked below, and were checked on October 22, 2026.
+
+**Disclosure:** Tandem publishes this guide and is in the comparison. We say where each app is the better pick, including when it is not Tandem.
+
+## Quick comparison
+
+| App | Best for | iOS + Android | Cost | How sharing works |
+| --- | --- | --- | --- | --- |
+| Google Calendar | Mixed iPhone and Android couples | Yes (web, iOS, Android) | Free | Share by email with 5 permission levels, from free/busy only to manage sharing |
+| Apple Calendar | Two iPhone users | iPhone, iPad, Mac | Free with an Apple account | Share iCloud calendars |
+| TimeTree | Sharing a calendar with a group | Yes (iOS, Android) | Free plan; Premium $4.49/month or $44.99/year | Invite-based shared calendars, filters to switch between calendars |
+| Tandem: Couples Organizer | Couples who want calendar plus to-dos, expenses and Weekly Sync | Yes (iOS, Android) | Free to start | Shared and partner events, colours, reminders, widgets. Premium adds repeating events and phone calendar sync |
+
+## Google Calendar: best for a mixed iPhone and Android couple
+
+Google Calendar is free and works in a browser, on iPhone and on Android. You share a calendar by adding your partner's email, and you choose a permission level: free/busy only, see event details, make changes, or manage sharing. It is a general calendar, so tasks, spending and relationship check-ins live in other apps.
+
+Source: [Google Calendar Help: share your calendar](https://support.google.com/calendar/answer/37082?hl=en).
+
+## Apple Calendar: best for two iPhone users
+
+Apple Calendar is already on your phones, and iCloud calendars can be shared. If one of you uses Android, you need a different tool.
+
+Source: [Apple: share iCloud calendars](https://support.apple.com/guide/iphone/share-icloud-calendars-iph7613c4fe/ios).
+
+## TimeTree: best for a calendar-only group tool
+
+TimeTree describes itself as "an app for easy calendar sharing and communication". You create a calendar, send an invite, and you can switch between calendars with filters. It has a free plan. Its Premium plan was listed at $4.49 per month or $44.99 per year, with ad-free calendars and file attachments.
+
+Source: [timetreeapp.com](https://timetreeapp.com/), checked October 22, 2026.
+
+## Tandem: best when the calendar is part of shared life
+
+Tandem: Couples Organizer is made for two paired partners. The calendar shows shared events and your partner's events, with colours and reminders. With Premium you can also repeat events and show events from your phone calendar to your partner, who sees them read-only. The same app holds shared and private to-do lists, shared expenses with a "who owes who" balance, and a Weekly Sync. Widgets for iOS and Android show upcoming events.
+
+**Choose Tandem if:** you want one app for two people. **Look elsewhere if:** you need to share a calendar with more than your partner, or you want a pure calendar with no other features.
+
+See the [shared calendar for couples feature page](https://tandem-app.eu/features/shared-calendar-for-couples.html).
+
+## One shared calendar or two?
+
+Keep your own calendars for work and personal plans. Add one shared calendar for things that involve both of you: dinners, travel, appointments, visits, bills due. If everything goes in the shared one, you will stop reading it.
+
+## Three rules before you start
+- **Who adds events?** The person who learns about it adds it, right away.
+- **Colours.** One colour per person and one for "us".
+- **Private time.** Mark it as busy, with no details, so the other person can plan around it.
+
+More in [Shared Calendar for Couples: Best Setup and Rules](https://tandem-app.eu/guides/shared-calendar-for-couples.html).
+
+## Frequently asked questions
+
+### What is the best shared calendar app for couples?
+
+It depends on your phones and what else you want to share. Google Calendar works across iPhone and Android and is free. Apple Calendar is simplest for two iPhone users. TimeTree is built for sharing calendars with a group. Tandem: Couples Organizer fits couples who want the calendar next to shared to-dos, expenses and a Weekly Sync.
+
+### Can an iPhone user and an Android user share a calendar?
+
+Yes. Google Calendar is the most common route because it works in a browser, on iPhone and on Android. TimeTree and Tandem also have iOS and Android apps.
+
+### Should we share one calendar or two?
+
+Most couples do best with one shared calendar for joint plans plus each person's own calendar. Put only things that involve both of you in the shared one, so it stays readable.
+
+### Is a shared calendar app free?
+
+Google Calendar and TimeTree have free plans. TimeTree lists a Premium plan at $4.49 per month or $44.99 per year (checked October 22, 2026). Tandem is free to start. Prices change, so check each store page.
+
+### What should we agree on before sharing a calendar?
+
+Four rules: who adds an event, how you mark private time, what colour means what, and how far ahead you plan. See our guide on shared calendar rules for couples.
+
+
+---
+
+# Best expense apps for couples: splitting, budgets or both
+
+Source: https://tandem-app.eu/guides/best-expense-apps-for-couples.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Most lists mix up two jobs. A splitting app answers "who paid and who owes whom". A budgeting app answers "where does our money go and what can we still spend". Decide which question you have, and the choice gets short.
+
+**Short answer.** **Tricount** if you want free splitting without limits. **Splitwise** if you also split with friends and want more options. **Honeydue** if you want to see linked bank accounts together. **Tandem** if you want shared costs next to your calendar and to-dos. A **spreadsheet** if you want monthly limits per category and full control.
+
+Tandem publishes this guide and is one of the five.
+
+## Compared for two people
+
+| App | Uneven splits | Running balance | Bank connection | Limits per category | Price |
+| --- | --- | --- | --- | --- | --- |
+| Tandem | Yes, any percentage | Yes | No | No | Free to start, optional Premium |
+| Splitwise | Yes | Yes | Not on the free plan | No | Free plan, paid Pro |
+| Tricount | Yes | Yes | Only with a bunq card | No | Free |
+| Honeydue | Basic | Yes | Yes, mainly US banks | Yes | Free |
+| Spreadsheet | You write the formula | You write the formula | No | Yes | Free |
+
+Checked on December 30, 2026: [Splitwise on the App Store](https://apps.apple.com/us/app/splitwise/id458023433), [Tricount features](https://www.tricount.com/en/features), [Honeydue](https://www.honeydue.com/).
+
+## Tandem
+
+You add a cost, pick a category and choose the split: 50/50, any percentage, or all on one person. The balance changes at once, and "Settle up" records when one of you pays the other back. Costs that you keep to yourself do not touch the balance.
+
+**Free:** unlimited costs, splits, the balance, charts for the last three months, three repeating expenses and three custom categories. **Premium:** unlimited repeating expenses and categories, older charts, spending insights and CSV export.
+
+**Not included:** bank connections and spending limits per category.
+
+## Splitwise
+
+The best-known splitting app, and a good one if you also share costs with flatmates or friends. The catch is the free plan. In an App Store reply Splitwise says free users can add up to four new expenses a day. Pro costs about $4.99 a month or $39.99 a year in the US.
+
+For two people with a few shared costs a week that limit may never matter. On a holiday it will.
+
+## Tricount
+
+Free, no ads and no daily limit, according to its own site. It is owned by the bank bunq, so you will see offers for a card. It was made for trips and groups, and it does that part very well. For daily life as a couple you get a plain list of costs and who owes whom.
+
+## Honeydue
+
+Honeydue is a budgeting app for couples. You each link your accounts and choose what your partner can see. It adds bill reminders and monthly limits per category. Check first that it supports your bank, because it is built around the US.
+
+## A spreadsheet
+
+Open one sheet with five columns: date, what, amount, who paid, your share. Add a second tab with a monthly limit per category. It costs nothing and does exactly what you want, as long as one of you likes keeping it up to date. Our [budget guide](https://tandem-app.eu/guides/couple-budget-planning.html) has the layout.
+
+## Which one fits your money setup?
+
+| How you share money | What you need | Good fit |
+| --- | --- | --- |
+| Separate accounts, shared bills | Splits and a balance | Tandem, Tricount, Splitwise |
+| Joint account for bills, own money for the rest | A view of the joint account, now and then a split | Honeydue or your bank's app, plus a simple log |
+| Everything together | A budget, not a balance | Honeydue or a spreadsheet |
+| You mostly share trips | A list per trip | Tricount |
+
+Not sure how you want to share money? Start with [five ways to split expenses](https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html).
+
+## Three habits that matter more than the app
+- **Log it when you pay.** Five seconds at the till beats half an hour on Sunday.
+- **Agree on a floor.** Many couples skip anything under a small amount. Nobody needs a record of one coffee.
+- **Settle on a fixed day.** Once a month is enough for most. An open balance is only stressful when nobody knows when it ends.
+
+## Questions people ask
+
+### What is the best free app for couples to track expenses?
+
+Tricount is free with no daily limit. Tandem is free to start, with unlimited shared costs, and adds a calendar and to-dos. Honeydue is free if you want to link US bank accounts.
+
+### Is Splitwise good for couples?
+
+Yes, if you only want to track who paid. It has many split options. On the free plan you can add a limited number of expenses a day, and it does not cover your calendar or tasks.
+
+### Can we split costs by income?
+
+Yes. Work out each person's share once, for example 60 and 40, and use that percentage for shared costs. Tandem lets you set any percentage per expense.
+
+### Do we need to link our bank accounts?
+
+No. Linking saves typing, but you share more data and not every bank is supported. Typing in shared costs takes seconds and works with any bank.
+
+### Which app covers both budget and tasks?
+
+Tandem covers shared costs and to-dos in one app. It does not set spending limits per category, so if limits matter most, use Honeydue or a spreadsheet for that part.
+
+
+---
+
+# Tandem vs Notion for couples
+
+Source: https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Notion is a box of building blocks. Tandem is a finished app for two people. The question is not which one is better, but whether you want to build a system or just use one.
+
+**Short answer.** Choose **Tandem** for everyday life: who does what, what is on this week, who paid. Choose **Notion** for things you write and collect: trip plans, recipes, a renovation, notes. Many couples are happy with both, as long as each thing lives in only one of them.
+
+We make Tandem, so read this with that in mind. We use the points where Notion is stronger as seriously as our own.
+
+## Side by side
+
+|  | Tandem | Notion |
+| --- | --- | --- |
+| Ready to use | As soon as your partner joins | After you choose or build a template |
+| Adding a task on the phone | One field and an owner | Depends on the page you built |
+| Shared calendar | Built in, shows both of you | A calendar view of your own database, or the separate Notion Calendar app |
+| Shared costs | Split, balance and settle up | You build the formulas |
+| Long notes and documents | No | Yes, this is its strength |
+| Works on a computer | No, phones only | Yes |
+| More than two people | No | Yes |
+| Price | Free to start. One Premium for both | Free plan. Plus is listed at $10 per person a month |
+
+Checked on December 30, 2026: [Notion pricing](https://www.notion.com/pricing), [guests and members](https://www.notion.com/help/guides/who-should-be-a-workspace-member-who-should-be-a-guest), [block limits](https://developers.notion.com/reference/workspace-block-limits).
+
+## The free limit couples run into
+
+In Notion, a free workspace with two or more **members** can hold 1,000 blocks. Every line, checkbox and picture is a block, so a shared home page with a few lists gets there sooner than you think. After that you can edit what you have, but not add more.
+
+There is a simple way around it: do not add your partner as a member. Share the page with them as a **guest**. The free plan allows up to ten guests, and they do not count toward the member limit.
+
+## When Tandem fits better
+- You plan mostly on your phones.
+- One of you does not enjoy tools. Nothing needs explaining.
+- You split costs and want to see the balance.
+- You tried a Notion template before and stopped after two weeks.
+
+## When Notion fits better
+- You both like to build and tidy up.
+- You plan at a computer.
+- You want one place for long notes, research and lists with your own fields.
+- You already use Notion every day for work.
+
+## Using both without a mess
+
+Give each one a clear job and never copy between them.
+
+| Goes in Tandem | Goes in Notion |
+| --- | --- |
+| Dinner with your parents on Friday | The seating plan for the wedding |
+| Call the landlord | Notes from flat viewings |
+| Groceries, 84 euros, split 50/50 | The yearly budget |
+| This week | This year |
+
+## Test it in one evening
+- Take three real things: a dinner, an errand and a cost you shared.
+- Enter them in both apps, on your phones.
+- Ask your partner to find them without help.
+
+The app where your partner finds all three without asking is your app.
+
+[Try the working phone on our home page](https://tandem-app.eu/index.html#demo). You can add a to-do, an event and an expense there without installing anything.
+
+## Questions people ask
+
+### Is Notion good for couples?
+
+Yes, if you both enjoy setting it up. It is flexible and strong for notes and projects. It is weaker for quick things on the phone, and shared costs need formulas that you write yourself.
+
+### Is Notion free for two people?
+
+There is a free plan, but a workspace with two members is limited to 1,000 blocks. Invite your partner as a guest on the page instead and that limit does not apply.
+
+### Does Tandem have a desktop version?
+
+No. Tandem runs on iPhone and Android phones. If you plan mainly at a computer, Notion or Google Calendar suits you better.
+
+### Can we move from Notion to Tandem?
+
+There is no import. Most couples only move what is still open: this month's dates, current tasks and the balance. Leave old notes in Notion.
+
+
+---
+
+# The weekly couple planning meeting, in 30 minutes
+
+Source: https://tandem-app.eu/guides/weekly-couple-planning-meeting.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Half an hour once a week replaces dozens of "did you…?" messages. You look at the next seven days together, give every task a name and stop carrying the plan in one person's head.
+
+**The agenda.** 5 minutes: what is left from last week. 10 minutes: calendar. 8 minutes: tasks. 4 minutes: money. 3 minutes: one thing to look forward to. Set a timer and stop when it rings.
+
+## The 30-minute agenda
+
+| Minutes | Topic | The question to answer | You finish with |
+| --- | --- | --- | --- |
+| 0 to 5 | Last week | What did not happen, and do we still want it? | A short list, with old items dropped |
+| 5 to 15 | Calendar | Who is where, and where do plans clash? | Every date for the next 7 days in one calendar |
+| 15 to 23 | Tasks | What must happen, and who does it? | One name next to each task |
+| 23 to 27 | Money | Which bills or bigger costs are coming? | No surprises this week |
+| 27 to 30 | Us | What are we looking forward to? | One plan for the two of you |
+
+The order matters. You cannot share out tasks fairly before you know who has the late shift on Wednesday.
+
+## Copy this template
+
+```
+WEEK OF: ______
+
+LEFT FROM LAST WEEK (keep / move / drop)
+-
+
+CALENDAR
+Busy evenings, me:
+Busy evenings, you:
+Clashes to solve:
+
+TASKS (task / who / by when)
+-
+-
+-
+
+MONEY
+Bills due:
+Anything over ____ we should agree on first:
+
+US
+One thing we look forward to:
+```
+
+## An example week
+
+Ana works late on Tuesday and Thursday. Marko has a dentist appointment on Wednesday at 4 pm. The car needs its inspection by Friday.
+- **Calendar:** they see that nobody is home for the parcel on Thursday, so they move the delivery to Saturday.
+- **Tasks:** Marko takes the car, because he is off after the dentist. Ana orders the birthday present on her lunch break. The bathroom waits until the weekend.
+- **Money:** the car will cost something, so they skip eating out this week.
+- **Us:** a film on Friday, phones in the other room.
+
+It took them 22 minutes. Nothing here is clever. It just happened before the week did.
+
+## Rules that keep it short
+- **Same time each week.** Sunday evening and Friday after work are common. Put it in the calendar as a repeating event.
+- **Phones only for the plan.** Calendar and task list open, everything else closed.
+- **One name per task.** "Both" means nobody.
+- **Big topics get their own evening.** If you are still on one item after five minutes, write it down and pick a day for it.
+- **Dropping things is allowed.** A task that moved three weeks in a row is probably not important.
+
+## When it does not go to plan
+
+**You skipped a week.** Do the next one as normal. Do not catch up.
+
+**One of you runs the whole meeting.** Take turns. The person who did not lead last week opens the calendar this week.
+
+**It turns into an argument.** Stop at the fact, not at the feeling: "The bin was full three times" instead of "you never do anything". Feelings deserve time too, just not between the dentist and the car. Use a separate [check-in](https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html).
+
+**Your schedules never match.** Do the calendar part by message and the rest in ten minutes. Our guide to [opposite schedules](https://tandem-app.eu/guides/how-to-coordinate-schedules-as-a-couple.html) has a version for shift work.
+
+## Planning meeting or relationship check-in?
+
+They are different, and mixing them is the main reason both fail.
+
+|  | Planning meeting | Relationship check-in |
+| --- | --- | --- |
+| About | The week | The two of you |
+| Sounds like | "Who picks up the car?" | "How did this week feel?" |
+| Length | 30 minutes | 15 minutes |
+| Ends with | A list with names | One small promise |
+
+## Questions people ask
+
+### What should couples discuss in a weekly meeting?
+
+What is left from last week, the calendar for the next seven days, tasks with one owner each, upcoming bills and one thing you look forward to. Keep feelings and big decisions for another time.
+
+### How long should a weekly planning meeting take?
+
+Thirty minutes at first. After a month most weeks need about fifteen, because fewer things pile up.
+
+### What is the best day for it?
+
+A day when you both know the week ahead and are not tired. Sunday evening works for many. If you work weekends, choose the evening before your week starts.
+
+### How do I get my partner to join?
+
+Ask for ten minutes, not a meeting. Do only the calendar part and let the result speak: one evening saved is a better argument than a system.
+
+### Can we do it by phone or message?
+
+Yes. Send each other your busy evenings first, then call for ten minutes to share out tasks. Write the result in one place that you both see.
+
+
+---
+
+# 50 weekly relationship check-in questions for couples
+
+Source: https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+A weekly check-in is fifteen calm minutes to ask how you are both really doing, before small things grow. Pick four questions, not fifty.
+
+**Tonight's four questions.** 1. How did this week feel for you, from 1 to 10? 2. What did I do that you appreciated? 3. What felt heavier than it needed to? 4. What is one small thing that would help you next week?
+
+## The 15-minute check-in
+
+| Minutes | What you do |
+| --- | --- |
+| 2 | Phones away. Each of you says one good thing about today. |
+| 5 | Answer the four questions alone, on paper or on your phone. |
+| 5 | Read them to each other. The listener only says back what they heard. Then swap. |
+| 3 | Agree on one small promise for the week and write it down. |
+
+Writing first matters. If you answer out loud, the second person often answers the first person instead of the question.
+
+## Questions for a normal week
+- How did this week feel for you, from 1 to 10? What made it that number?
+- What did I do this week that you appreciated?
+- When did you feel closest to me?
+- What made you laugh?
+- What are you proud of yourself for?
+- What are you proud of us for?
+- What was the best hour of your week?
+- What do you want more of next week?
+- What are you looking forward to?
+- Did last week's promise happen?
+
+## Questions for a stressful week
+- What is taking more energy than I can see?
+- Do you want me to listen, help, or give you space?
+- Which day next week worries you most?
+- What can wait?
+- What could I take off your list?
+- Are you deciding something alone that we should decide together?
+- What would make the evenings easier?
+- When did you last have time just for yourself?
+- What should we say no to?
+- How will I notice when it gets too much?
+
+## Questions when you feel distant
+- When did we last have a good talk?
+- What do you miss about us?
+- What small thing makes you feel loved?
+- Is there something you wanted to tell me, but the moment was wrong?
+- What would a good evening together look like this week?
+- Where do you feel like a flatmate instead of a partner?
+- What could we do for one hour without phones?
+- What did we use to do that you would like back?
+- How would you like to be greeted when you come home?
+- What do you want me to ask you more often?
+
+## Questions after an argument
+- What did you need in that moment?
+- What did you hear me say?
+- What did I miss?
+- Which part was about today, and which part was older?
+- What would you like me to do differently next time?
+- What will you do differently?
+- Is there anything you still need me to say?
+- What do we agree on?
+- How can we pause earlier next time?
+- Are we good, or do we need another talk?
+
+## Questions about everyday life
+- Does our split of the housework feel fair right now?
+- Which chore do you dislike most, and could we trade?
+- What do I not notice that you always do?
+- Is there a cost we should talk about before it comes?
+- Where did we both think the other one would do it?
+- What do we keep putting off?
+- How do you want to spend the next free weekend?
+- Who do we want to see more, or less?
+- What is one thing we can make simpler?
+- What do we want to have done a month from now?
+
+## Copy this template
+
+```
+WEEK OF: ______
+This week felt (1-10): ___  because:
+I appreciated that you:
+Heavier than it needed to be:
+One small thing that would help me:
+
+OUR PROMISE FOR THE WEEK:
+Last week's promise: done / partly / keep it / let it go
+```
+
+## How to say it so it lands
+
+| Instead of | Try |
+| --- | --- |
+| "You never have time for me." | "Can we take a walk on Tuesday, just us?" |
+| "You always leave everything to me." | "I did the shopping, the laundry and the vet. Can you take two of them next week?" |
+| "Fine." | "I am tired and I do not have words yet. Can we talk tomorrow?" |
+| "That is not what happened." | "I remember it differently. Tell me how it was for you." |
+
+**Know when to stop.** If one of you is too upset to listen, take a break and set a time to go on. A check-in is not therapy. If you feel afraid of your partner, or the same hurt keeps coming back, talk to a professional or a local helpline.
+
+## How Weekly Sync works in Tandem
+- Pick a day, a time and up to five topics, such as closeness, teamwork or money.
+- If you made a promise last week, you start there: done, partly, keep it or let it go.
+- Each of you answers four short steps on your own phone.
+- The answers stay hidden until you have both finished. Then you read them together.
+- You agree on one promise, and it waits for you next week.
+
+The current Weekly Sync is free. Looking back at old ones is part of Premium.
+
+## Questions people ask
+
+### What questions should couples ask each other every week?
+
+Four are enough: how the week felt, what you appreciated, what felt heavy and what would help next week. Change the third one when you want to go deeper.
+
+### How long should a relationship check-in be?
+
+About fifteen minutes. If a topic needs more, give it its own evening.
+
+### How often should couples check in?
+
+Once a week works well, because you still remember what happened. Every two weeks is better than a weekly plan you do not keep.
+
+### What if my partner finds it awkward?
+
+It is awkward the first two times. Start with only the first two questions, over coffee, and do not call it anything.
+
+### What do we do with a problem that comes up?
+
+Say what you heard, then choose: solve it now if it takes two minutes, or pick a day for it. The goal of the check-in is to notice it, not to fix everything.
+
+
+---
+
+# How to make a relationship plan as a couple
+
+Source: https://tandem-app.eu/guides/relationship-planning-system.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+A relationship plan is one page that says what you want together, what you do first and when you look at it again. It is not a contract, and it should fit on the fridge.
+
+**In one evening.** Each of you writes down what you want this year. Circle what appears on both lists. Choose at most three for the next 90 days. Give each one a first step, a name and a date. Look at it once a month.
+
+## Step 1: Write alone first
+
+Take ten minutes, apart, with one question per area. Skip any that do not matter to you.
+
+| Area | Question |
+| --- | --- |
+| Us | What do I want more of with you? |
+| Home | Where and how do we want to live a year from now? |
+| Money | What should our money make possible? |
+| Health | What would make us feel better every day? |
+| Work | What does each of us need support with? |
+| People | Who do we want to see more? |
+| Fun | What do we want to remember from this year? |
+
+## Step 2: Compare and choose three
+
+Read your lists to each other without comments. Then sort:
+- **On both lists:** these are your shared goals. Start here.
+- **On one list, fine for both:** a personal goal. The other person supports it.
+- **On one list, not fine for the other:** talk about it another day. Do not vote.
+
+Choose no more than three shared goals for the next 90 days. If you cannot choose, ask which one would make the others easier.
+
+## Step 3: Turn each goal into a first step
+
+A goal you cannot start this week is a wish. Say what "done" looks like, then name the smallest first step.
+
+| Wish | Goal for 90 days | First step |
+| --- | --- | --- |
+| "Travel more" | Four days in Lisbon in April | Marko checks flights by Sunday |
+| "Save money" | 1,500 euros in the joint account by March 31 | Ana sets up a transfer of 125 euros a week |
+| "Spend more time together" | One evening a week without phones | Put it in the calendar every Thursday |
+| "Get healthier" | Cook at home four times a week | Choose four dinners on Saturday |
+
+Check the maths. 1,500 euros in 12 weeks is 125 euros a week. If that is too much, change the goal now and not in February.
+
+## Copy this one-page plan
+
+```
+OUR PLAN FROM ______ TO ______
+
+GOAL 1:
+Done means:
+First step / who / by when:
+
+GOAL 2:
+Done means:
+First step / who / by when:
+
+GOAL 3:
+Done means:
+First step / who / by when:
+
+WE SUPPORT EACH OTHER WITH
+Yours:
+Mine:
+
+NOT NOW (we agreed to leave this)
+-
+
+WE LOOK AT THIS AGAIN ON: ______
+```
+
+The "not now" line is the most useful one. It stops an old idea from coming back as a reproach.
+
+## Step 4: Three rhythms, not more
+- **Every week:** in your [planning meeting](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html), ask what the next step is for each goal.
+- **Every month:** ten minutes. On track, stuck or no longer wanted?
+- **After 90 days:** celebrate what worked, drop what did not and choose again.
+
+## When you want different things
+
+It happens to every couple. Three questions help:
+- **What is behind it?** "I want a house" may mean "I want a garden" or "I want to stop moving". There may be another way.
+- **Is it now or never?** Many clashes are about timing.
+- **What would you need to feel fine with it?** That turns a no into a condition.
+
+Some differences are too big for a template, such as children or moving to another country. Give those real time, and ask a counsellor for help if you are stuck.
+
+## Questions people ask
+
+### What is a relationship plan?
+
+A short written agreement about what you want together, what you will do first and when you review it. One page with up to three goals is enough.
+
+### What are good goals for couples?
+
+Goals you both want and can see: a trip with a date, a savings amount, one phone-free evening a week, or finishing one room. "Communicate better" is too vague to know when you got there.
+
+### How many shared goals should we have?
+
+At most three at a time. More than that and none of them gets enough attention.
+
+### How often should we review our plan?
+
+Look at next steps weekly, at the goals monthly and choose new ones every 90 days.
+
+### What if only one of us likes planning?
+
+Then the plan must stay on one page. The planner writes it down, and the other one says what matters. Both roles count.
+
+
+---
+
+# How to Organize Life Together as a Couple: The 5-Area System
+
+Source: https://tandem-app.eu/guides/how-to-organize-life-together-as-a-couple.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Organizing life together does not need a perfect system. It needs five areas, one owner for every item, and one short weekly review. This guide shows how to set that up in a week.
+
+## The short answer
+
+**To organize life together as a couple:** (1) sort everything into five areas: tasks, calendar, money, home and relationship; (2) give each item one named owner; (3) keep each area in one place that both of you can see; (4) review the whole picture together for about 15 minutes each week.
+
+**Disclosure:** Tandem publishes this guide. The system works with any tools. We show where Tandem: Couples Organizer fits, and say when you do not need an app.
+
+## Why couples lose track
+
+Most couples do not fail at organizing because they are lazy. They fail because information is spread out. A plan sits in a chat, a bill sits in an email, a chore sits in someone's head. Then both people spend time asking “did you book that?” and “who paid?” That question traffic is the real cost. The goal of a system is to make those questions unnecessary.
+
+## The 5-area system
+
+| Area | What goes here | Rule | In Tandem |
+| --- | --- | --- | --- |
+| 1. Tasks | Errands, bookings, admin, chores, groceries | One owner per task | Todos: shared and personal lists, assigned tasks |
+| 2. Calendar | Dates, appointments, trips, visits | One shared view of the week | Shared calendar with both partners' events, reminders, phone calendar sync with Premium |
+| 3. Money | Shared bills, split costs, who owes whom | Log it when it happens, settle on a set day | Expenses, split rules, balance, settlements |
+| 4. Home | Recurring jobs, maintenance, household supplies | Recurring jobs get a fixed owner, then rotate if uneven | Shared lists for household jobs |
+| 5. Relationship | Time together, check-ins, goals | Protect one weekly review | Weekly Sync |
+
+## Rule 1: one owner for every item
+
+“We should book that” is not a plan. “Alex books it by Friday” is. When two people own an item, often nobody owns it. Use “both” only for things you really do together, such as a date night. For everything else, name one person. Ownership also makes the mental load visible: if one person owns most of the items, you can see it and fix it.
+
+## Rule 2: one place per area
+
+You do not need one app for everything. You do need one agreed place for each area. Tasks in one list. Plans in one calendar. Spending in one log. If an item can live in two places, it will be missing from one of them.
+
+Your options are a notes app, a shared calendar, a spreadsheet, or a couples app. See our comparisons for [shared to-do apps](https://tandem-app.eu/guides/best-shared-todo-list-apps-for-couples.html) and [shared calendar apps](https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html), and our [Tandem vs Notion](https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html) guide if you like building your own setup.
+
+## Rule 3: a 15-minute weekly review
+
+The system only works if you look at it together. Pick a fixed time. Run this agenda:
+- **Calendar (3 min):** walk through the next 7 days. Spot clashes and who needs to be where.
+- **Tasks (4 min):** check open items. Move, drop or reassign anything that slipped.
+- **Money (3 min):** note bills due and shared costs not yet logged.
+- **Relationship (3 min):** one thing that went well, one thing to change.
+- **Plan one thing (2 min):** choose something to look forward to this week.
+
+For questions and a template, see the [15-minute weekly check-in guide](https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html). In Tandem, the Weekly Sync is the in-app version of this review. Looking back at past syncs is part of Premium.
+
+## Your 7-day setup plan
+
+| Day | Do this | Time |
+| --- | --- | --- |
+| 1 | Agree on the five areas and choose one place for each | 20 min |
+| 2 | Move all known dates into the shared calendar | 15 min |
+| 3 | List every open task. Give each one an owner | 20 min |
+| 4 | List recurring home jobs. Assign owners | 15 min |
+| 5 | Choose how you log and split shared costs | 15 min |
+| 6 | Set a fixed time for the weekly review | 5 min |
+| 7 | Run the first 15-minute review | 15 min |
+
+## Do you need an app at all?
+
+Not always. If you have few shared items, a shared note and a shared calendar may be enough. An app helps when you notice the same signs: you ask each other “what are we doing Saturday?”, bills get lost, or one person keeps the whole picture in their head. Test any tool for a week with real tasks before you commit.
+
+A system is good when you send fewer “did you…?” messages. Count them for a week before and after.
+
+## Frequently asked questions
+
+### How do couples organize life together?
+
+Split shared life into five areas: tasks, calendar, money, home and relationship. Give each item one owner, keep each area in one place, and review everything together once a week for about 15 minutes.
+
+### What is the best app to organize life together as a couple?
+
+Tandem: Couples Organizer is built for this. It puts shared tasks, a shared calendar, expense tracking and a Weekly Sync in one app for two people. If you only need one area, a single-purpose app can be enough.
+
+### Do we need one app or several?
+
+Start with the fewest tools that work. Several tools work if you both check them. One app helps when the problem is that plans, tasks and money live in different places and you keep asking each other what is going on.
+
+### How do we stop one partner from carrying all the mental load?
+
+Make ownership visible. Every task and recurring job has one named owner, and the weekly review checks who owns what. Trade jobs when the split feels uneven. Do not rely on one person remembering to ask.
+
+### How long should a weekly planning session take?
+
+About 15 minutes. Review the calendar, open tasks, upcoming spending, then one thing to improve. Keep it short so you actually do it every week.
+
+
+---
+
+# Shared calendar for couples: setup and etiquette
+
+Source: https://tandem-app.eu/guides/shared-calendar-for-couples.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+A shared calendar ends the question "do we have something on Saturday?". The setup takes ten minutes. The rules decide if you still use it in a month.
+
+**Short answer.** Keep your own calendars. Add one more, called "Us", for everything that affects you both. The person who hears about a plan adds it at once. Private things show as "busy" with no reason needed.
+
+## Set it up in ten minutes
+
+### Google Calendar, for iPhone and Android
+- On a computer, open Google Calendar. Next to "Other calendars", choose the plus sign and create a new calendar named "Us".
+- Open its settings and find the part about sharing with specific people.
+- Add your partner's email and choose the permission to **make changes to events**. With less than that, only one of you can add plans.
+- Your partner accepts the link in the email.
+- On both phones, check that "Us" is switched on in the app.
+
+Source: [Google Calendar Help](https://support.google.com/calendar/answer/37082?hl=en).
+
+### Apple Calendar, for two iPhones
+- Open Calendar, tap Calendars and add a new iCloud calendar named "Us".
+- Tap the info button next to it and add your partner.
+- Leave editing on, so you can both add events.
+
+Source: [Apple Support](https://support.apple.com/guide/iphone/share-icloud-calendars-iph7613c4fe/ios).
+
+### Tandem, for two people on any phone
+- Both install Tandem. One sends the invite link, the other taps it.
+- Add an event and choose if it is for both of you or only yours.
+- You each have a colour, so one look tells you whose plan it is.
+
+Repeating events and syncing the calendar on your phone are part of Premium. Single events, reminders and widgets are free.
+
+## What goes in, and what stays out
+
+| Put it in | Leave it out |
+| --- | --- |
+| Evenings when one of you is away | Every work meeting |
+| Visits, trips, birthdays | Routines you both know |
+| Doctor, vet, repair people at home | Tasks without a time. They go on a to-do list |
+| Date night and time for yourself | Reminders to nag the other person |
+
+One test: does it change your partner's day? If yes, add it.
+
+## Calendar sharing etiquette
+- **Add it when you say yes.** Not in the evening. In the moment.
+- **Ask before you book the other person.** An event for both of you is a question until you both agree. Put a question mark in the title.
+- **Do not say yes for two.** "I need to check our calendar" is a complete answer to a friend.
+- **Private is allowed.** "Busy, 6 to 8 pm" is enough. Nobody has to explain a doctor's visit or a present.
+- **Do not use it as a tracker.** You share plans so that life is easier, not to check where someone is.
+- **Say it when something changes.** Moving an event silently is how people end up alone at a restaurant.
+- **Write titles the other one understands.** "Dentist, Ana, back by 5" beats "Appt".
+- **Add the place and the travel time.** The hour before counts too.
+- **Protect free time as well.** An empty evening is not automatically available. Block it if you need it.
+
+## Keep it alive
+
+Look at the next seven days together once a week. It takes five minutes. If something surprised you, ask why it was not in the calendar and fix the rule, not the person. The [weekly planning meeting](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html) has a full agenda.
+
+## When you stop sharing
+
+If you break up or change apps, remove the access yourself. In Google and Apple calendars you do that in the sharing settings of the calendar. In Tandem, write to our [support](https://tandem-app.eu/support.html) and we help you separate the accounts.
+
+[Try the working phone on our home page](https://tandem-app.eu/index.html#demo). You can add a to-do, an event and an expense there without installing anything.
+
+## Questions people ask
+
+### How do I share a calendar with my partner?
+
+Create a separate calendar for shared plans, share it with your partner's account and let them edit it. In Google Calendar you do it in the settings on a computer. On two iPhones you do it in the Calendar app.
+
+### Can an iPhone and an Android phone share a calendar?
+
+Yes. Use Google Calendar on both, or an app that runs on both, such as Tandem, Cupla or TimeTree.
+
+### Is it healthy for couples to share calendars?
+
+It helps when you both want it and private time stays private. It is not healthy when one person demands it to control the other. Sharing plans should be a choice.
+
+### Should we share one calendar or two?
+
+Use one shared calendar for plans that affect you both, and keep your own for the rest. If everything is in one, you stop reading it.
+
+### Can my partner see my private events?
+
+Only if you share the calendar they are in. Keep private events in your own calendar, or show them as "busy" without details.
+
+
+---
+
+# How to coordinate opposite schedules as a couple
+
+Source: https://tandem-app.eu/guides/how-to-coordinate-schedules-as-a-couple.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+When one of you comes home as the other leaves, "we should do something soon" never turns into a date. You need to see the hours you share, and then protect a few of them.
+
+**Short answer.** Put both schedules in one calendar. Mark every block of two hours or more when you are both home and awake. Protect two of them a week before anything else gets in. Do the rest by message.
+
+## Step 1: Find the hours you really share
+
+Write down when each of you is at work, on the way or asleep. What is left on both sides is yours. Here is a real-looking week for a nurse on nights and a partner with an office job:
+
+| Day | Ana, nurse | Marko, office | Both home and awake |
+| --- | --- | --- | --- |
+| Monday | Night, 7 pm to 7 am | 9 to 5 | 5 to 6 pm |
+| Tuesday | Sleeps until 2 pm, night | 9 to 5 | 5 to 6 pm |
+| Wednesday | Sleeps until 2 pm, off | 9 to 5 | 5 to 11 pm |
+| Thursday | Off | 9 to 5 | 5 to 11 pm |
+| Friday | Day, 7 am to 7 pm | 9 to 5 | 8 to 11 pm |
+| Saturday | Day, 7 am to 7 pm | Free | 8 to 11 pm |
+| Sunday | Off | Free | All day |
+
+It felt like they never saw each other. In fact they had about 35 hours, most of it on three days. That is a different problem, and an easier one.
+
+## Step 2: Protect two blocks
+
+Choose two blocks for the week: one for the two of you and one for life at home. Put them in the calendar like a shift.
+- **For you two:** Wednesday evening. No laundry, no phones.
+- **For home:** Sunday morning. Shopping, cleaning, the [plan for the week](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html).
+
+If a block has to move, move it. Do not delete it.
+
+## Step 3: Keep a thread on the other days
+
+On days with one shared hour or none, small and regular works better than big and rare.
+- A note on the kitchen table or a voice message on the way to work.
+- One meal a day together, even if it is breakfast for one and dinner for the other.
+- A fixed handover: ten minutes when one arrives and the other leaves. First a hug, then the news, then the to-dos.
+- One question a day by message. Our [check-in list](https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html) has fifty.
+
+## Step 4: Share the housework by time, not by habit
+
+The person who is home alone during the day often ends up with everything. Give loud jobs to the hours when nobody sleeps, and count hours, not chores.
+
+| Good while the other sleeps | Better when both are awake |
+| --- | --- |
+| Shopping, cooking ahead, bills, folding | Vacuuming, repairs, moving furniture |
+
+**Sleep after a night shift is not free time.** Treat noon like midnight: phone on silent, no visitors, no "quick question".
+
+## Rotating shifts
+
+If your shifts repeat, you only need to enter the pattern once.
+- Write the pattern, for example early, early, late, late, night, night, off, off.
+- Put it in the calendar for the next two or three months.
+- Look for free days that match your partner's weekend, and book holidays and visits there first.
+
+In Tandem you can create shift types such as Early, Late and Night, tap the days, and your partner sees them in the shared calendar. Filling the days from a repeating pattern is part of Premium.
+
+## When travel is the problem
+- Share the trip with flight times, not only the days.
+- Agree on a time for a call that fits both time zones, and what happens if it does not work.
+- Keep the first evening home free. The person who comes back is tired, and the one who stayed has had a long week too.
+
+## If it stays hard
+
+Sometimes the calendar is not the problem, but the job. If you share fewer than ten waking hours a week for months, talk about what could change: a different shift, fewer weekends, paid help with the cleaning. A better plan cannot create hours that are not there.
+
+## Questions people ask
+
+### How do couples with opposite schedules make it work?
+
+They look at both schedules together, protect one or two longer blocks a week and stay in touch in small ways on the other days. They also share the housework by available hours, not by who is home more.
+
+### How can we find time together with shift work?
+
+Mark every time when you are both home and awake for at least two hours. Choose two of them each week and plan everything else around them.
+
+### What is the best calendar for couples who work shifts?
+
+One that shows both people at once and lets you enter shifts quickly. Tandem has shift types you tap onto days. In Google Calendar, a separate colour for shifts works well.
+
+### How much time should couples spend together?
+
+There is no number that fits everyone. Ask each other if it feels like enough, and look at how you spend the time as well as how long it is.
+
+
+---
+
+# How to split expenses as a couple: 5 ways, with numbers
+
+Source: https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+There is no fair split on paper, only one that feels fair to both of you. The quickest way to find it is to look at what each option leaves you at the end of the month.
+
+**Short answer.** Similar incomes: split 50/50. Different incomes: split by income. Tired of counting: put a fixed amount each into a joint account and pay all shared costs from there.
+
+## One example for all five
+
+Ana takes home 2,400 a month. Marko takes home 1,600. Their shared costs are 2,000: rent 1,200, groceries 500, bills 200 and streaming and internet 100. Swap in your own numbers.
+
+| Way | Ana pays | Marko pays | Ana has left | Marko has left |
+| --- | --- | --- | --- | --- |
+| 50/50 | 1,000 | 1,000 | 1,400 | 600 |
+| By income (60/40) | 1,200 | 800 | 1,200 | 800 |
+| By category | 1,200 (rent) | 800 (the rest) | 1,200 | 800 |
+| Joint account, same free money each | 1,400 | 600 | 1,000 | 1,000 |
+| All together | One pot | One pot | 2,000 shared | 2,000 shared |
+
+The same couple and the same costs, but Marko ends up with anything from 600 to 1,000. That is why this talk is worth an hour.
+
+## 1. Split 50/50
+
+Each of you pays half. It is simple and easy to check.
+
+**Works when** you earn about the same. **Gets hard when** one of you has to say no to things the other can easily afford.
+
+## 2. Split by income
+
+Each of you pays the share of the costs that matches your share of the income.
+- Add your take-home pay: 2,400 + 1,600 = 4,000.
+- Divide each income by the total: 2,400 ÷ 4,000 = 60% and 1,600 ÷ 4,000 = 40%.
+- Use those shares for every shared cost: groceries of 80 become 48 and 32.
+
+**Works when** your incomes differ. **Gets hard when** income changes every month. Then use the average of the last three months.
+
+## 3. Split by category
+
+One pays the rent, the other pays everything else. There is almost nothing to track.
+
+**Works when** the two sides happen to be close to the split you want. **Gets hard when** prices rise. Groceries grow quietly, rent does not. Compare the totals every three months.
+
+## 4. A joint account for shared costs
+
+You both transfer money on payday, and every shared cost is paid from that account. What stays in your own account is yours, and nobody asks about it.
+
+You decide how much each of you puts in: half each, by income, or so that you both keep the same amount for yourselves, as in the table.
+
+**Works when** you live together and share most costs. **Gets hard when** nobody watches the balance. Agree on a small buffer.
+
+## 5. Everything together
+
+All income goes into one pot and all costs come out of it.
+
+**Works when** you plan your life as one team and trust each other with every number. **Gets hard when** one of you feels watched. A small personal amount for each of you, with no questions, solves most of that.
+
+There is research on this. In an [experiment with 230 engaged and newly married couples](https://insight.kellogg.northwestern.edu/article/key-to-happy-marriage-joint-bank-account), those asked to use a joint account kept a stronger relationship over two years than those asked to keep separate accounts. It was one study with couples at the start of marriage, so treat it as a hint and not as a rule.
+
+## Which one should you try?
+
+| Your situation | Start with |
+| --- | --- |
+| Dating, not living together | Take turns, or 50/50 on trips |
+| Just moved in, similar pay | 50/50 |
+| Just moved in, different pay | By income |
+| Living together for a year or more | Joint account for shared costs |
+| Married, children, one income | Everything together, with personal money for each |
+| One of you is studying or between jobs | By income, with a date to look at it again |
+
+## Agree on these five things
+- **What counts as shared.** Groceries yes, a new jacket no. What about a gym, a phone, presents for family?
+- **The amount that needs a talk.** For example, anything over 100 that both of you pay for.
+- **What you do not track.** One coffee is not a debt.
+- **When you settle.** The first of the month is easy to remember.
+- **When you look at it again.** After three months, and whenever someone's income changes.
+
+## Keep track without a spreadsheet
+
+In Tandem you add a cost, choose 50/50 or your own percentage, and the balance changes for both of you. For one person's costs you can set "partner owes all" or keep it out of the balance. Rent and other repeating costs can be added once: three are free, more come with Premium. If you want to compare tools first, see [best expense apps for couples](https://tandem-app.eu/guides/best-expense-apps-for-couples.html).
+
+## Questions people ask
+
+### How should couples split expenses with different incomes?
+
+Splitting by income is the usual choice. Add both take-home incomes, divide each one by the total and use those percentages for shared costs. With 2,400 and 1,600, that is 60 and 40 percent.
+
+### Is 50/50 fair in a relationship?
+
+It is fair when you earn about the same. If one person has very little left after paying half, look at a split by income or a joint account.
+
+### Should unmarried couples have a joint account?
+
+You can, but first find out what the rules are where you live. In many places the money belongs to both account holders, no matter who paid it in. Keep only money for shared costs in it.
+
+### Who pays for dates?
+
+Whatever you both like: take turns, the person who invites pays, or it comes out of the joint account. Agree on it once and you will not think about it again.
+
+### How do we split costs when one of us does not work?
+
+Look at all the work, not only the paid part. Many couples then share one income and give each person the same amount of personal money.
+
+
+---
+
+# How to manage money as a couple, step by step
+
+Source: https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Managing money together comes down to four things: you both know the numbers, you know which account pays for what, you save a little first, and you look at it once a month.
+
+**Short answer.** Show each other what you earn, owe and save. Choose how many accounts you want. Automate rent, bills and savings on payday. Then spend ten minutes a month on what changed.
+
+This guide is general information and not financial advice. For debt, tax or legal questions, ask a professional where you live.
+
+## Step 1: The first money talk
+
+Do it on a calm evening, with your numbers in front of you. You are not there to judge, only to see the same picture.
+- What do you take home each month?
+- What do you pay every month, whatever happens?
+- What do you owe, to whom and at what interest rate?
+- What have you saved?
+- Is there someone you support, or a bill the other person does not know about?
+- What did money feel like in your family?
+- What do you want money to make possible for us?
+
+The question about family looks odd in this list. It often explains the most. Someone who grew up with little may need a bigger cushion to sleep well.
+
+## Step 2: Choose your accounts
+
+| Setup | How it works | Good for |
+| --- | --- | --- |
+| Separate, with a shared list | Each keeps their own account. You write down shared costs and settle up. | Dating or newly living together |
+| Three accounts | One joint account for shared costs, one personal account each. | Most couples who live together |
+| One joint account | Everything goes in and out of one place. | Couples who plan everything as one |
+
+If you are not sure, start with three accounts. Shared life is visible, and birthday presents stay a surprise.
+
+**How much goes into the joint account?** Add up your shared costs for a month, add about ten percent for surprises, and decide how you share that amount. Our guide to [splitting expenses](https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html) shows five ways with numbers.
+
+## Step 3: Let payday do the work
+
+Set up transfers for the day after your salary arrives:
+- Rent and bills, from the joint account.
+- Savings, even if it is a small amount.
+- What is left is free to spend, without guilt.
+
+Money you never see in your account is the easiest money to save.
+
+## Step 4: Build a cushion first
+
+Before you save for a trip, save for the broken washing machine. The US Consumer Financial Protection Bureau suggests [starting with a goal of 500 dollars](https://files.consumerfinance.gov/f/documents/cfpb_ymyg-savings-booklet.pdf). After that, many people aim for three to six months of basic costs. How much you need depends on how safe your jobs are and who relies on you.
+
+**Example:** you want 1,500 in a year. That is 125 a month, or about 63 each.
+
+## Step 5: Make a plan for debts
+
+Write down every debt with its amount, interest rate and monthly payment. Always pay the minimum on all of them. Then put anything extra toward one:
+- **Highest interest first** costs you the least.
+- **Smallest debt first** gives you a quick win.
+
+Decide together if old debts are personal or shared, and write it down. Before you sign a loan together or move a debt into both names, find out what it means legally. You may both owe all of it.
+
+## Step 6: Ten minutes a month
+
+| Minutes | Question |
+| --- | --- |
+| 3 | Did anything surprise us this month? |
+| 2 | Did the savings go through? |
+| 3 | What bigger costs are coming in the next two months? |
+| 2 | Is there one thing we want to change? |
+
+That is the whole routine. For a plan with limits per category, see the [budget template](https://tandem-app.eu/guides/couple-budget-planning.html).
+
+## If your incomes are very different
+
+The person who earns more should not automatically decide more. Three rules help:
+- Both of you have personal money that nobody asks about.
+- Big decisions need two yeses, no matter whose salary pays.
+- Unpaid work counts. Cooking, children and paperwork make the paid work possible.
+
+**When money is used to control you.** If your partner hides money, takes your card, or makes you ask for every purchase, that is not a budgeting problem. It can be financial abuse. Talk to someone you trust or a local support service.
+
+## Questions people ask
+
+### How should couples manage money together?
+
+Share the numbers, choose which account pays for what, automate bills and savings, and look at it together once a month.
+
+### Is it better to have joint or separate accounts?
+
+Both can work. Three accounts, one joint and one each, is a good middle way. In one [two-year experiment](https://insight.kellogg.northwestern.edu/article/key-to-happy-marriage-joint-bank-account), newly married couples with a joint account kept a stronger relationship than those with separate accounts, but it studied only one group of couples.
+
+### When should couples start sharing finances?
+
+When you start sharing costs. For most that is moving in together. Before that, a simple log of shared costs is enough.
+
+### How much should a couple save?
+
+Start with a small cushion, for example 500, then work toward three to six months of basic costs. The right amount depends on your jobs and family.
+
+### Should I pay my partner's debt?
+
+You do not have to. If you want to help, agree if it is a gift or a loan, and think about helping with shared costs instead, so your partner can pay off their own debt faster.
+
+
+---
+
+# Couple budget: plan your month together in 45 minutes
+
+Source: https://tandem-app.eu/guides/couple-budget-planning.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+A budget for two is a decision you make once a month, so that you do not have to decide at every till. You need last month's bank statements, one table and 45 minutes.
+
+**Short answer.** Write down what comes in. Take off fixed costs, then savings, then personal money for each of you. What is left is for groceries, going out and everything else. Divide it by the weeks in the month.
+
+## A filled-in example
+
+Ana and Marko take home 4,000 a month together.
+
+| Group | What is in it | Amount | Share of income |
+| --- | --- | --- | --- |
+| Fixed | Rent 1,200, bills 200, internet and streaming 100, transport 180, insurance 70 | 1,750 | 44% |
+| Savings | Cushion 200, holiday 200 | 400 | 10% |
+| Personal | 250 each, no questions | 500 | 12% |
+| Once a year | Car, presents, repairs, divided by 12 | 250 | 6% |
+| Everyday | Groceries 600, eating out 250, home 150, other 100 | 1,100 | 28% |
+| Total |  | 4,000 | 100% |
+
+Their everyday money is 1,100. With about 4.3 weeks in a month, that is roughly 255 a week. That one number is easier to live with than twelve categories.
+
+## Make your own in five steps
+
+### 1. Collect, 10 minutes
+
+Each of you opens the last two months of your account. Write down everything that repeats. Do not judge anything yet.
+
+### 2. Fixed costs, 10 minutes
+
+Add up what you pay no matter what. Is there a subscription that nobody used? Cancel it now, while you are looking at it.
+
+### 3. Yearly costs, 5 minutes
+
+Add up what comes once or twice a year: car, presents, school things, vet, repairs. Divide by twelve. These are the costs that break most budgets, because they are never a surprise and always feel like one.
+
+### 4. Savings and personal money, 10 minutes
+
+Decide both before everyday spending. Give each of you the same personal amount if you can. It buys a lot of peace.
+
+### 5. Everyday money, 10 minutes
+
+The rest is for the month. If it is less than what you spent last month, choose one category to change. Not five.
+
+## Copy this template
+
+```
+MONTH: ______
+
+COMES IN
+Me:            You:            Together:
+
+FIXED (rent, bills, transport, insurance, loans)
+Total:
+
+SAVINGS (cushion, goal)
+Total:
+
+PERSONAL (same for each, no questions)
+Me:            You:
+
+YEARLY COSTS / 12
+Total:
+
+LEFT FOR EVERYDAY LIFE:
+Per week (divide by 4.3):
+
+WE CHANGE ONE THING THIS MONTH:
+```
+
+## Check in once a week
+
+Two minutes are enough: how much of this week's amount is left? If you share a calendar, tie it to your [weekly planning meeting](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html).
+
+In Tandem you log shared costs with a category and see the month by category. It does not set limits per category, so keep the plan in this template and compare the totals. If you want warnings when a category is full, a budgeting app such as Honeydue suits you better. We compare them in [best expense apps](https://tandem-app.eu/guides/best-expense-apps-for-couples.html).
+
+## When the month does not go to plan
+
+**You spent too much on groceries.** Take it from another everyday category this month. Raise the number next month if it happens again. The plan was wrong, not you. A [simple meal plan](https://tandem-app.eu/guides/couple-meal-planning.html) helps too.
+
+**A big bill arrives.** That is what the cushion is for. Use it, then fill it up again before you save for anything else.
+
+**Your income changes every month.** Plan with the lowest month of the last six. In better months, put the extra into the cushion.
+
+**One of you hates budgets.** Then agree on only two numbers: personal money and everyday money per week. The other person keeps the table.
+
+## Questions people ask
+
+### How do couples make a budget together?
+
+Look at the last two months, add up fixed and yearly costs, decide on savings and personal money, and use the rest for everyday life. Then check it for two minutes a week.
+
+### What is a good budget split for couples?
+
+There is no split that fits everyone, because rent is so different from city to city. Start with your real numbers. If fixed costs take more than about half of your income, look there first.
+
+### How much personal money should each partner have?
+
+The same amount for both, if you can, and enough that you do not have to ask for small things. It can be 30 or 300.
+
+### How often should we review our budget?
+
+Two minutes a week and about 20 minutes at the start of each month. Make a new one when you move, change jobs or have a child.
+
+### Do we need an app for a couple budget?
+
+No. A table works. An app helps when you want to log costs on the go or see who paid.
+
+
+---
+
+# How to stop fighting about money
+
+Source: https://tandem-app.eu/guides/how-to-stop-fighting-about-money.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Most money arguments repeat. The amount changes, but the sentence is the same. If you find the rule that is missing, the argument has nothing left to live on.
+
+**In the middle of one right now?** Stop talking about the purchase. Say: "I do not want to fight about this. Can we look at it tomorrow at seven, with the numbers?" Then do it.
+
+## Six arguments and the rule that is missing
+
+| What you say | What it is often about | The rule to agree on |
+| --- | --- | --- |
+| "You bought what?" | Being surprised | Anything over ___ we talk about first |
+| "I always pay for everything." | Feeling alone with it | Write down shared costs and settle on a fixed day |
+| "You are so stingy." / "You waste money." | Safety against freedom | The same personal money for each, no questions |
+| "You earn more, so it is easy for you." | Power | Shared costs by income, big decisions need two yeses |
+| "Why did you not tell me?" | Trust | We tell each other about debts and new contracts |
+| "Your family again." | Loyalty | A yearly amount for family, decided together |
+
+Pick the row that sounds like you. Do not fix all six.
+
+## What to say instead
+
+| Instead of | Try |
+| --- | --- |
+| "You never think about money." | "I got scared when I saw the balance. Can we look at it together?" |
+| "It is my money." | "I would like to have some money I do not have to explain. How much would feel okay to you?" |
+| "We cannot afford that." | "If we do that, we would have to move the holiday. Which one do you want more?" |
+| "Just do what you want." | "I do not agree yet, and I am too tired to talk. Tomorrow?" |
+
+## The 20-minute money talk
+- **Two minutes:** each of you says what you want from the talk. "I want to stop worrying about the card" is a good start.
+- **Five minutes:** look at the facts. Only numbers from the account, no stories.
+- **Five minutes:** each of you says what it felt like. The other one repeats it before answering.
+- **Five minutes:** agree on one rule from the table and one number.
+- **Three minutes:** write it down and choose a day in a month to see if it works.
+
+Not at night, not hungry, and not in the shop.
+
+## When one saves and the other spends
+
+Neither of you is wrong. One feels safe with money in the bank. The other one feels alive when money becomes something. Both are good reasons.
+
+Decide three amounts together: what you save every month, what each of you can spend freely, and what you spend together on nice things. Once the saver sees the savings leave the account first, the spending is easier to watch. And the spender can enjoy it without a speech.
+
+## After a fight
+- Say what you are sorry for, in one sentence and without a "but".
+- Ask: "What did you need from me in that moment?"
+- Choose the missing rule and write it down.
+- Do something nice that costs nothing.
+
+**This is more than an argument** if one of you hides debts, controls every purchase, takes away access to money, or if you are afraid to bring it up. Please talk to a professional, a debt advice service or a local helpline. An app or a budget will not solve that.
+
+## Questions people ask
+
+### Why do couples fight about money?
+
+Because money stands for other things: safety, freedom, fairness and trust. Two people can look at the same purchase and see something completely different.
+
+### How do I talk to my partner about money without fighting?
+
+Choose a calm time, start with what you feel and not with what they did, look at real numbers, and agree on just one rule.
+
+### What if my partner spends too much?
+
+Agree on a personal amount for each of you and pay savings and bills first. If spending is hidden or cannot be stopped, look for professional help.
+
+### How do we stop arguing about who paid?
+
+Write shared costs down when they happen and settle on a fixed day each month. When both of you see the same balance, there is nothing to remember and nothing to argue about.
+
+
+---
+
+# How to divide chores fairly as a couple
+
+Source: https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+A fair split is not half the chores each. It is about the same amount of time and worry, and nobody has to ask the other one to help.
+
+**Short answer.** Write down everything, including the planning. Estimate minutes per week. Give each job one owner who does all of it, from noticing to finishing. Compare totals and trade until it feels fair to both. Look again in a month.
+
+## Why it feels unfair
+
+Two people can both be sure that they do more. Each sees their own work and only the result of the other's. In a [Pew Research survey published in 2021](https://www.pewresearch.org/short-reads/2021/01/25/for-american-couples-gender-gaps-in-sharing-household-responsibilities-persist-amid-pandemic/), 59 percent of women living with a partner said they did more household chores than their partner. Official [US time-use data for 2025](https://www.bls.gov/opub/ted/2026/daily-work-and-leisure-habits-of-men-and-women.htm) shows a gap as well: 87 percent of women and 75 percent of men did some household work on an average day.
+
+So do not argue about who does more. Write it down.
+
+## Step 1: Write down everything
+
+Go through the home together and tick what applies to you.
+
+| Area | What you see | What nobody sees |
+| --- | --- | --- |
+| Kitchen | Cooking, dishes, bins | Planning meals, noticing what is running out |
+| Laundry | Washing, hanging, folding | Knowing what is needed by Monday |
+| Cleaning | Floors, bathroom, bedding | Noticing that it is time |
+| Shopping | Groceries, pharmacy | The list, prices, returns |
+| Paperwork | Bills, forms | Deadlines, passwords, contracts |
+| Repairs | Fixing, car, garden | Finding someone, waiting at home |
+| People | Visits, presents | Remembering birthdays, replying to messages |
+| Pets and children | Feeding, walks, school runs | Appointments, clothes that no longer fit |
+
+The right-hand column is what people call the mental load. It takes time and it rarely gets a thank-you.
+
+## Step 2: Count minutes, not chores
+
+"I do six things and you do six things" says nothing if one of them is the bins. Estimate minutes per week:
+
+| Job | Minutes a week | Now | New |
+| --- | --- | --- | --- |
+| Cooking and planning meals | 300 | Ana | Marko |
+| Dishes and kitchen | 140 | Ana | Marko |
+| Laundry | 120 | Ana | Ana |
+| Groceries | 90 | Marko | Ana |
+| Bathroom and floors | 90 | Ana | Ana |
+| Paperwork and bills | 40 | Marko | Ana |
+| Bins, plants, small repairs | 40 | Marko | Ana |
+
+**Before:** Ana 650 minutes, Marko 170. **After:** Ana 380, Marko 440. Not equal, and it does not have to be. They chose it with open eyes, and Marko likes to cook.
+
+## Step 3: One owner, the whole job
+
+Owning a job means three things: noticing that it is due, planning it and doing it. If you still have to say "can you take the bins out?", you kept the hardest third.
+- **Hand over all of it.** The person who cooks also decides what and checks the fridge.
+- **Agree on what "done" means.** Is the kitchen done with the dishwasher running, or with a wiped table?
+- **Then let go.** Different is fine. If you redo it, you own it again.
+
+"Both" works for jobs you do side by side, like a Saturday clean with music. For everything else, choose one name.
+
+## Four ways to decide who does what
+- **By dislike.** Each of you crosses out the two jobs you hate most. Start with what is left.
+- **By time.** Who is home when it needs doing?
+- **By skill, but not forever.** Being better at ironing is not a life sentence.
+- **By turns.** Nobody likes the bathroom? Change every month.
+
+## When it still feels unfair
+
+| Instead of | Try |
+| --- | --- |
+| "You never help." | "I plan all the meals and it wears me out. Can you take that over completely?" |
+| "Just tell me what to do." | "Which job can I take, so that you never have to think about it again?" |
+| "I will just do it myself." | "This has been waiting since Tuesday. Is it still a good job for you?" |
+
+Not everything has to be fair every week. With a sick parent, an exam or a new baby, one of you will do more. Say it out loud and choose a date to look at it again.
+
+You can also spend less time on housework. Lower the standard, do it less often, or pay for some of it.
+
+## Put it somewhere you both see
+
+A piece of paper on the fridge is enough. Our [chore chart template](https://tandem-app.eu/guides/couples-chore-chart-template.html) is ready to print. In Tandem you make a list called Home, give each task to one person and see what is done from both phones. Repeating to-dos are part of Premium.
+
+## Questions people ask
+
+### How should couples split chores fairly?
+
+List all the work, including planning. Estimate the time, give each job one owner and compare total minutes. Fair means both of you agree with the result.
+
+### Should chores be split 50/50?
+
+Not by number. Compare time and effort, and include paid work. If one of you works much longer hours, the other may do more at home for now.
+
+### What is the mental load?
+
+The thinking behind the work: noticing, planning, remembering and reminding. You share it by handing over whole jobs, not single tasks.
+
+### What if my partner does not do their chores?
+
+First find out why. Was it clear, is the timing right, does "done" mean the same to both of you? If it keeps happening after a calm talk, it is a question of respect, not of chores.
+
+### How often should we change the split?
+
+Look at it after the first month and then every three months, or when your work or home changes.
+
+
+---
+
+# Couples Chore Chart: A Fair Weekly Template for Two
+
+Source: https://tandem-app.eu/guides/couples-chore-chart-template.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+A useful chore chart does more than split cleaning. It makes ownership visible, includes the mental load and gives both partners a simple way to rebalance when life changes.
+
+**Short answer.** Write each chore on one line with one owner, a day and what "done" means. Start with eight lines, not thirty. Look at it together for five minutes every week and change what did not work.
+
+## What makes a couples chore chart actually work?
+
+**The chart must show ownership, frequency and the definition of done.** A list that only says “kitchen” still leaves one person deciding when it needs attention, remembering supplies and asking whether it was finished.
+
+Ownership means one person is responsible for noticing, planning and completing the chore. Their partner can still help, but help should not require the other person to manage the process.
+
+Aim for fair over the whole week, not identical every day. A partner with a deadline or illness may do less temporarily. The important part is that the adjustment is visible and agreed, not silently absorbed.
+
+## Free weekly chore chart template
+
+Copy this structure into a shared note, print the page, or use it as the starting list in Tandem. Replace the example owners and days with your own.
+
+Print or save the template
+
+| Responsibility | Owner | When | Done means | Status |
+| --- | --- | --- | --- | --- |
+| Kitchen reset | Alex | Mon / Wed / Fri | Dishes, counters and sink cleared | □ |
+| Laundry | Mia | Saturday | Washed, dried, folded and put away | □ |
+| Groceries | Alex | Thursday | List checked and essentials restocked | □ |
+| Bathroom clean | Mia | Sunday | Sink, toilet, shower, mirror and floor | □ |
+| Pay household bills | Alex | 1st of month | Paid and recorded | □ |
+| Plan next week's meals | Mia | Sunday | Five dinners chosen and list updated | □ |
+| Pet care supplies | Alex | Check Friday | Food and medication stocked for 7 days | □ |
+| Weekly household review | Both | Sunday, 18:00 | Next week reviewed and exceptions agreed | □ |
+|   |   |   |   | □ |
+|   |   |   |   | □ |
+
+## Step 1: list the work before dividing it
+
+Most chore systems feel unfair because the list is incomplete. Cleaning is visible; noticing that detergent is low, booking a repair and remembering a family birthday are easy to miss.
+
+### Daily reset
+- Dishes and kitchen surfaces
+- Cooking and packed lunches
+- Pet feeding or walks
+- Quick clutter reset
+
+### Weekly cleaning
+- Bathroom and floors
+- Laundry and bedding
+- Bins and recycling
+- Grocery shopping
+
+### Household admin
+- Bills and subscriptions
+- Appointments and forms
+- Maintenance and repairs
+- Tracking shared supplies
+
+### Planning and care
+- Meals and social plans
+- Gifts and family dates
+- Travel preparation
+- Noticing what needs attention
+
+## Step 2: choose one owner for each responsibility
+
+Start with preference and availability rather than assumptions. One partner may dislike laundry but enjoy cooking. The other may have more time on weekday mornings but less on weekends.
+
+Use four questions for each responsibility:
+- Who prefers or minds this task less?
+- Whose schedule fits the task's timing?
+- Does the total weekly load still feel fair?
+- Can the owner complete it without reminders or supervision?
+
+A shared owner should be rare. “Both” works for a five-minute review you intentionally do together. It is usually unclear for chores like vacuuming, paying a bill or booking an appointment.
+
+## Step 3: define what done means
+
+Different standards create repeated conflict. One person thinks “clean the kitchen” means loading the dishwasher; the other expects clear counters, a wiped sink and the bin emptied.
+
+Write a short completion standard for chores that have caused confusion:
+- **Laundry:** washed, dried, folded and put away
+- **Groceries:** shared list checked, essentials purchased and food stored
+- **Bathroom:** sink, mirror, toilet, shower and floor cleaned
+- **Pay bills:** payment completed and shared expense recorded
+
+The definition is not a way to inspect your partner. It removes the need for inspection by making the agreement clear in advance.
+
+## Step 4: give each chore a realistic rhythm
+
+Not everything belongs on a weekly chart. Separate work by frequency so the list does not become noise:
+
+### Daily
+
+Kitchen reset, pet care, cooking and a short clutter reset.
+
+### Weekly
+
+Groceries, laundry, bathroom, floors, bins and meal planning.
+
+### Monthly or seasonal
+
+Bills review, filters, deep cleaning, car maintenance, subscriptions and home repairs.
+
+## Step 5: hold a five-minute weekly reset
+
+A chart becomes outdated when work schedules, travel, health or energy change. Use five minutes at the same time each week:
+- Notice what was repeatedly missed.
+- Ask whether the problem was ownership, timing or an unrealistic standard.
+- Reassign only what needs to change.
+- Add one unusual task for the coming week.
+- Thank each other for one piece of work that would otherwise stay invisible.
+
+This is a systems review, not a performance review. Talk about the chart as something both of you are improving together.
+
+## Three fair ways to divide chores
+
+### Preference-based ownership
+
+Each person owns the chores they dislike least or do most naturally. This is efficient, but review the total time and mental load so one partner does not quietly inherit all planning.
+
+### Schedule-based ownership
+
+Divide work around who is available. One partner handles weekday resets; the other owns weekend errands. This works well for shift work and changing schedules.
+
+### Rotation
+
+Rotate unpopular or similarly skilled chores weekly or monthly. Avoid rotating everything: constant switching creates more coordination than it saves.
+
+## Common chore-chart mistakes
+- **Listing only cleaning.** Include planning, supplies, appointments and maintenance.
+- **Assigning “both.”** Give one person ownership unless the task is intentionally done together.
+- **Confusing help with ownership.** The owner should not need the other person to notice, plan and remind.
+- **Using the chart to keep score.** Review the total load and current capacity instead of counting individual checkmarks.
+- **Never updating it.** A fair system in January may not be fair after a job change in March.
+- **Adding too many notifications.** Keep reminders for time-sensitive work; a noisy system will be ignored.
+
+## Frequently asked questions
+
+### How should couples divide household chores?
+
+List all visible and invisible work first. Then assign one owner based on preference, schedule, capacity and frequency. Check whether the total load feels fair to both people.
+
+### Should chores always be split 50/50?
+
+No. A fair arrangement can change from week to week. The goal is shared understanding and an equitable total load, not a mathematically identical number of tasks every day.
+
+### What belongs on the chart?
+
+Cleaning, cooking, laundry, errands, bills, appointments, maintenance, pet care, supplies, social planning and the mental work of remembering and scheduling those responsibilities.
+
+### How often should we review it?
+
+Do a five-minute check once a week and a deeper rebalance once a month. Update it immediately after a meaningful schedule, health or workload change.
+
+
+---
+
+# Meal planning for two, with a shared grocery list
+
+Source: https://tandem-app.eu/guides/couple-meal-planning.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+You do not need a plan for 21 meals. Four dinners, two leftover nights and one free evening cover a normal week for two, and "what are we eating?" stops being a daily question.
+
+**Short answer.** On Saturday, look at the calendar and the fridge. Choose four dinners that share ingredients. Write what is missing on one shared list. One of you shops, both of you can add things until then.
+
+## Plan it in 15 minutes
+
+| Minutes | What to do |
+| --- | --- |
+| 3 | Calendar: who is home for dinner on which day? |
+| 3 | Fridge and freezer: what has to go first? |
+| 5 | Choose four dinners. One is quick, one makes enough for two days. |
+| 4 | Write down what is missing. |
+
+Two rules make it easy. Each of you chooses two dinners. And at least two dinners must share a fresh ingredient, so half a bunch of coriander does not die in the drawer.
+
+## An example week for two
+
+| Day | Dinner | Why |
+| --- | --- | --- |
+| Monday | Roast chicken with potatoes and carrots | Cook a whole one, there will be leftovers |
+| Tuesday | Chicken tacos with cabbage and lime | Uses Monday's chicken |
+| Wednesday | Free: pasta with whatever is there | Marko is home late |
+| Thursday | Lentil curry with carrots and rice | Uses the carrots, makes four portions |
+| Friday | Lentil curry again, or pizza out | No cooking on Friday |
+| Saturday | Fish with cabbage salad and potatoes | Fresh from Saturday's shop |
+| Sunday | Omelette and everything that is left | Empties the fridge |
+
+Four times you cook something new. The rest is leftovers, eggs or somebody else's kitchen.
+
+## Share the grocery list properly
+
+A list in a chat does not work. It moves up, nobody can tick things off, and in the end you have butter three times. Use one list that you can both open and change.
+- **Empty means add.** Whoever finishes the milk adds milk. Right then, not later.
+- **Say what you mean.** "Yoghurt, plain, big one" saves a phone call from the shop.
+- **Tick it off when it is in the basket.** Then you can both shop in the same store without buying twice.
+- **One person shops, or you split the store.** Tell each other when you go, so late wishes still make it.
+- **Keep a basic list.** Coffee, oil, rice, toilet paper. Look at it once a month.
+
+## Copy this list
+
+```
+FRUIT AND VEGETABLES
+-
+BREAD
+-
+FRIDGE
+-
+MEAT, FISH, TOFU
+-
+CUPBOARD
+-
+FROZEN
+-
+HOUSEHOLD
+-
+ONLY IF ON OFFER
+-
+```
+
+It follows the usual way through a supermarket, so you do not walk back for the onions.
+
+## When you do not eat the same
+- **One base, two toppings.** Rice bowls, tacos, pasta and soup are easy to finish differently.
+- **Plan the shared part only.** If one of you eats meat, cook the vegetables and side together.
+- **Different times.** Choose meals that are good warmed up: curry, stew, lasagne.
+- **Allergies come first.** Keep a separate board and knife, and write the allergy at the top of the list.
+
+## Who does what
+
+Planning is work too. A fair split is not "I cook, you wash up" if one person also plans, checks the fridge and writes the list. Give the whole job to one person for a week and change on Saturday. More about that in [how to divide chores](https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html).
+
+In Tandem, make a list called Groceries. It is free, you both see changes on your phones, and what you paid goes into the shared costs in the same app.
+
+## Questions people ask
+
+### How do I start meal planning for two?
+
+Plan only four dinners. Check who is home, use up what you have and choose two dinners that share ingredients. Write what is missing on one shared list.
+
+### How can we share a grocery list between iPhone and Android?
+
+Use an app that runs on both, such as Google Keep, Microsoft To Do or Tandem. Apple Reminders does not have an Android app.
+
+### How do we stop buying things twice?
+
+Keep one list, tick things off while you shop and tell each other when you go. Messages in a chat are the main reason for the third jar of mustard.
+
+### How much should two people spend on groceries?
+
+It depends on where you live and how you eat. Write down four weeks of real spending first, then set your number from there.
+
+### Does meal planning save money?
+
+It helps when you buy only what is on the list and use up leftovers. Compare your grocery total for a month before and after to see what it does for you.
+
+
+---
+
+# Moving in together: a checklist from 8 weeks before to day 90
+
+Source: https://tandem-app.eu/guides/moving-in-together-checklist.html
+Updated: 2026-12-30
+Publisher: Tandem: Couples Organizer
+
+Moving in together is two projects at once. One is boxes, contracts and a sofa. The other is learning how two people live in the same rooms. This list covers both.
+
+**Short answer.** Talk about money, space and "what if" before you sign. Give every moving task one name. Buy only what you need for the first week. Then look at chores, costs and time for yourselves after 30 days, and again after 90.
+
+## 8 to 6 weeks before: talk
+
+Do this before you sign anything. One evening per block is better than one very long night.
+- Why now? "Because my lease ends" is a reason, but it should not be the only one.
+- What do we each earn, owe and spend? See [the first money talk](https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html).
+- How much rent can we pay without stress?
+- Whose name is on the contract, and what happens if one of us moves out?
+- How do we feel about visitors, noise, pets and working from home?
+- How much time alone does each of us need?
+- What does "clean" mean to you?
+
+**About the contract.** If both names are on it, you may each be responsible for the full rent. If only one is, the other may have few rights. Rules differ by country, so ask a tenants' association or a lawyer before you sign.
+
+## Split the rent: an example
+
+Take-home pay is 3,000 and 2,000. Rent is 1,200.
+
+| Way | Person A | Person B | Left after rent |
+| --- | --- | --- | --- |
+| Half each | 600 | 600 | 2,400 and 1,400 |
+| By income (60/40) | 720 | 480 | 2,280 and 1,520 |
+
+To get your own shares, divide each income by the total: 3,000 ÷ 5,000 = 60%. There are more options with numbers in [five ways to split expenses](https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html).
+
+**One of you already owns the place?** Then you are not splitting a rent, you are paying your partner. Agree on a fair amount for living costs and put it in writing.
+
+## 6 to 4 weeks before: book and sort
+- Fix the date and book a van, movers or friends
+- Give notice on your old places
+- Order internet. It often takes the longest
+- Arrange electricity, gas and water
+- Check your insurance. Two contents policies are one too many
+- Walk through both homes and decide what comes along
+
+**You have two of everything.** Keep the better one, not automatically your own. For things one of you loves and the other does not, each gets three jokers. No reasons needed.
+
+## 4 to 2 weeks before: prepare
+- Measure doors, stairs and walls before you buy a sofa
+- Change your address: bank, employer, doctor, authorities, subscriptions
+- Pack what you do not need, room by room
+- Write on each box what is in it and which room it goes to
+- Choose a corner or shelf that belongs only to each of you
+
+## Moving day
+
+Pack one box that travels with you and gets opened first:
+- Toilet paper, soap, towels
+- Phone chargers and a lamp
+- Bedding for one night
+- Kettle, two cups, coffee or tea
+- Scissors, screwdriver, bin bags
+- Medicine, documents and keys
+
+Take photos of every room before the furniture arrives, and write down the meter readings.
+
+## What your first home really needs
+
+| First night | First week | Can wait |
+| --- | --- | --- |
+| Bed or mattress, bedding | One pan, one pot, two plates | Sofa |
+| Towels, shower curtain | Bin, broom, cleaning things | Pictures and plants |
+| Lamp in the bedroom | Table and two chairs | A bigger television |
+| Toilet paper | Washing powder, a drying rack | Anything that is "on offer" |
+
+Live in the rooms for a month before you buy the big things. You will know where the light is and where you actually sit.
+
+Write down who paid for what. If you ever need to know, you will be glad to have a list.
+
+## The first 30 days
+
+| Week | Focus | Do this |
+| --- | --- | --- |
+| 1 | Make it work | Bed, kitchen, bathroom, internet. Ignore the rest |
+| 2 | Share the work | Fill in a chore chart with one name per job |
+| 3 | Share the costs | Set up the joint account or a cost list, settle the moving costs |
+| 4 | Find your rhythm | One evening for you two, one evening apart |
+
+Plan time apart from the beginning. Living together gives you more hours in the same room, not automatically more time together.
+
+## Day 30 and day 90
+
+Sit down for half an hour and ask each other:
+- What do you like most about living together?
+- What annoys you that you have not said yet?
+- Is the split of chores and costs still right?
+- Do you have enough time for yourself?
+- What do we change this month?
+
+On day 90, add one more: does this feel like our home, or like yours with my things in it?
+
+## Take it slowly if
+- one of you feels pushed into it,
+- you hope that it will repair the relationship,
+- you cannot talk about money without a fight,
+- one of you would be left without a home or money if it did not work out.
+
+None of these has to mean no. They mean: talk first, sign later.
+
+## Questions people ask
+
+### What should couples discuss before moving in together?
+
+Money, the contract, chores, visitors, time alone and what happens if one of you wants to move out. The last one is uncomfortable and the most useful.
+
+### How long should you date before moving in together?
+
+There is no right number. More useful signs are that you have been through a stressful week together, that you can talk about money and that you both want it for its own sake.
+
+### How should couples split rent?
+
+Half each if you earn about the same. By income if you do not. With 3,000 and 2,000, that is 60 and 40 percent.
+
+### What do we need for our first apartment together?
+
+For the first night: a bed, bedding, towels, light and toilet paper. In the first week: basic kitchen and cleaning things, a table and chairs. Everything else can wait a month.
+
+### Is it normal to argue after moving in together?
+
+Yes. You are putting two sets of habits into one kitchen. If the same argument comes back every week, agree on a rule for it.

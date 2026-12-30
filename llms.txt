@@ -1,4 +1,4 @@
-# Tandem — Couples Organizer App
+# Tandem: Couples Organizer
 
 > Tandem is a mobile app for iOS and Android, free to start, that helps couples organize their shared life. It combines shared to-do lists, a shared calendar, and shared expense tracking into one app built specifically for two people.
 
@@ -9,6 +9,14 @@ Tandem replaces the need to juggle multiple apps for shared tasks, calendars, ex
 - Free: shared calendar, to-dos (including two custom lists), shared expenses with splits and a balance, three repeating expenses, three custom categories, charts for the last three months, and the current Weekly Sync.
 - Premium (optional, monthly or yearly, price shown in the app): repeating events and to-dos, unlimited lists, repeating expenses and categories, phone calendar sync, spending insights, older charts, CSV export, past Weekly Syncs, shift rotation. One subscription covers both partners.
 - Not included: bank connections, spending limits per category, a web version.
+
+Tandem: Couples Organizer is not the Tandem language exchange app and not related to Tandem Diabetes Care.
+
+## Start here
+
+- [App facts: features, free and Premium, limits, privacy](https://tandem-app.eu/tandem-app-facts.md)
+- [Full text of all guides in one file](https://tandem-app.eu/llms-full.txt)
+- Every guide also exists as Markdown: replace .html with .md
 
 ## Core Features
 
