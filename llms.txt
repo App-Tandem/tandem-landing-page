@@ -67,6 +67,8 @@ Home page in: [English](https://tandem-app.eu/), [Español](https://tandem-app.e
 - [Meal planning for two, with a shared grocery list](https://tandem-app.eu/guides/couple-meal-planning.html): Four dinners in 15 minutes, one shared grocery list and an example week for two that uses up what you buy.
 - [Moving in together: a checklist from 8 weeks before to day 90](https://tandem-app.eu/guides/moving-in-together-checklist.html): What to talk about, book, buy and agree on, week by week. With a rent example, a list of what your first home really needs and a first-night box.
 
+Some guides are also translated: https://tandem-app.eu/es/guides/, https://tandem-app.eu/de/guides/, https://tandem-app.eu/fr/guides/, https://tandem-app.eu/pt/guides/, https://tandem-app.eu/it/guides/, https://tandem-app.eu/nl/guides/, https://tandem-app.eu/hr/guides/, https://tandem-app.eu/ru/guides/, https://tandem-app.eu/zh/guides/
+
 ## Contact
 
 - Website: https://tandem-app.eu
