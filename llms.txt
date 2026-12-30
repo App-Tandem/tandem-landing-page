@@ -1,14 +1,20 @@
 # Tandem — Couples Organizer App
 
-> Tandem is a free mobile app (iOS & Android) that helps couples organize their shared life. It combines shared to-do lists, a shared calendar, and shared expense tracking into one app built specifically for two people.
+> Tandem is a mobile app for iOS and Android, free to start, that helps couples organize their shared life. It combines shared to-do lists, a shared calendar, and shared expense tracking into one app built specifically for two people.
 
-Tandem replaces the need to juggle multiple apps for shared tasks, calendars, expenses, routines, and weekly relationship check-ins. It is currently free on iOS and Android.
+Tandem replaces the need to juggle multiple apps for shared tasks, calendars, expenses, and weekly relationship check-ins.
+
+## Price
+
+- Free: shared calendar, to-dos (including two custom lists), shared expenses with splits and a balance, three repeating expenses, three custom categories, charts for the last three months, and the current Weekly Sync.
+- Premium (optional, monthly or yearly, price shown in the app): repeating events and to-dos, unlimited lists, repeating expenses and categories, phone calendar sync, spending insights, older charts, CSV export, past Weekly Syncs, shift rotation. One subscription covers both partners.
+- Not included: bank connections, spending limits per category, a web version.
 
 ## Core Features
 
 - **Shared Todos**: Create and manage task lists together with real-time sync. Assign tasks, set due dates, and track completion.
 - **Shared Calendar**: Coordinate schedules, plan events together, and never miss important dates. Both partners see updates instantly.
-- **Shared Finances**: Track shared expenses, split costs, and manage budgets together with full transparency.
+- **Shared Finances**: Log shared expenses by hand, split them 50/50 or by any percentage, and see who owes whom.
 
 ## Who It's For
 
@@ -28,31 +34,26 @@ Tandem is designed for couples (dating, engaged, married, or cohabiting) who wan
 
 ## Guides
 
-Tandem publishes free, in-depth planning guides for couples:
-
-- [How to Split Expenses as a Couple: 5 Methods That Work](https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html): Covers 50/50, proportional, category-based, joint account, and single-payer methods with a decision framework.
-- [Couple Budget Planning Guide](https://tandem-app.eu/guides/couple-budget-planning.html): Choose a money model, pick a split method, set up weekly and monthly money check-ins.
-- [Couples Financial Planning for Beginners](https://tandem-app.eu/guides/couples-financial-planning-for-beginners.html): First money conversation, financial transparency, shared goals, emergency fund, debt payoff, and a scalable money routine.
-- [How to Divide Household Chores Fairly](https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html): 4 division methods, task inventory including invisible labor, ownership rules, and handling chore arguments.
-- [Shared Calendar for Couples: Best Setup and Rules](https://tandem-app.eu/guides/shared-calendar-for-couples.html): How to set up a shared calendar, color-coding, 5 rules every couple should agree on, app comparison.
-- [How to Coordinate Schedules as a Couple](https://tandem-app.eu/guides/how-to-coordinate-schedules-as-a-couple.html): Schedule mapping, anchor routines, weekly sync, protecting quality time, handling shift work.
-- [How to Build a Relationship Planning System](https://tandem-app.eu/guides/relationship-planning-system.html): The 3 planning layers (monthly goals, weekly commitments, daily execution), shared categories, task ownership.
-- [Weekly Couple Check-In in 15 Minutes: What It Is, Questions and Template](https://tandem-app.eu/guides/weekly-couple-check-in-in-15-minutes.html): 4-step 15-minute agenda, 12 questions, free template, rules, and how Tandem Weekly Sync works.
-- [How to Organize Life Together as a Couple: The 5-Area System](https://tandem-app.eu/guides/how-to-organize-life-together-as-a-couple.html): 5 areas (tasks, calendar, money, home, relationship), one-owner rule, 15-minute weekly review, 7-day setup plan.
-- [Best Shared Calendar Apps for Couples in 2026](https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html): Google Calendar, Apple Calendar, TimeTree and Tandem compared for couples: sharing, cost, platforms.
-- [Weekly Couple Planning Meeting (30-Minute Template)](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html): Minute-by-minute agenda for your weekly couple check-in.
-- [How to Set Goals as a Couple](https://tandem-app.eu/guides/how-to-set-goals-as-a-couple.html): Quarterly goal-setting system covering 6 categories with planning session template and retrospectives.
-- [Moving In Together Checklist](https://tandem-app.eu/guides/moving-in-together-checklist.html): Week-by-week timeline from 8 weeks before the move to your first 90 days, a worked rent-split example (equal vs proportional) and a comparison of apps for couples moving in.
-- [Tandem vs Notion for Couples Planning](https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html): Head-to-head comparison covering setup time, tasks, calendar, finances, and mobile experience.
-- [Best Couples Planner App: What to Look For](https://tandem-app.eu/guides/best-couples-planner-app.html): How to evaluate couples planner apps — the 5 features that actually matter.
-- [How to Manage Money as a Couple](https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html): Complete money management system using the 3-Account Method (Joint + Personal A + Personal B), shared money rules, spending thresholds, and routines.
-- [How to Stop Fighting About Money](https://tandem-app.eu/guides/how-to-stop-fighting-about-money.html): The 5 Money Fight Triggers and the Conflict-to-System approach. Practical steps to turn recurring money arguments into shared systems.
-- [How to Organize Your Household as a Couple](https://tandem-app.eu/guides/how-to-organize-your-household-as-a-couple.html): The 4-Zone Household System (Cleaning, Admin, Errands, Maintenance) with task inventories, ownership rules, and weekly syncs.
-- [Couple Meal Planning: A Weekly System for Two](https://tandem-app.eu/guides/couple-meal-planning.html): The 3-2-1 Meal Plan framework, 20-minute weekly planning routine, shared recipe rotation, and batch cooking strategies.
-- [How to Share a Grocery List With Your Partner](https://tandem-app.eu/guides/how-to-share-a-grocery-list-with-your-partner.html): The Add-Check-Shop Loop for shared grocery management, category organization, and comparison of shared list methods.
-- [Communication Tips for Couples Who Plan Together](https://tandem-app.eu/guides/communication-tips-for-couples.html): The 4 Communication Modes (Inform, Request, Negotiate, Check-in) and how to use each one when planning and organizing as a couple.
-- [First Apartment Together: Complete Setup Checklist](https://tandem-app.eu/guides/first-apartment-together-checklist.html): The First 30 Days System — week-by-week guide for setting up your first shared home, from essentials to routines.
-- [Best Apps for Couples in 2026](https://tandem-app.eu/guides/best-apps-for-couples.html): Comprehensive comparison of couple apps across categories (organizers, calendars, expense splitting, to-do lists). Introduces the Couple App Stack concept.
+- [Best couples planner app: 6 options compared](https://tandem-app.eu/guides/best-couples-planner-app.html): Tandem, Cupla, Google Calendar, Todoist, Notion and a shared spreadsheet, side by side: what each one covers, what it costs and who should skip it.
+- [Best apps for couples in 2026, sorted by what you need](https://tandem-app.eu/guides/best-apps-for-couples.html): Nine apps sorted by job: planning, calendar, to-dos, splitting costs, budgeting and staying close. With prices, limits and advice on when one app is enough.
+- [Best shared to-do list apps for couples](https://tandem-app.eu/guides/best-shared-todo-list-apps-for-couples.html): Tandem, Cupla, Apple Reminders, Google Keep, Microsoft To Do and Todoist compared for two people, with a one-week test.
+- [Best shared calendar apps for couples](https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html): Google Calendar, Apple Calendar, TimeTree and Tandem compared: how sharing works, cost, phones and whether you need one calendar or two.
+- [Best expense apps for couples: splitting, budgets or both](https://tandem-app.eu/guides/best-expense-apps-for-couples.html): Splitwise, Tricount, Honeydue, Tandem and a spreadsheet compared for two people. What is free, where the limits are and which one fits how you share money.
+- [Tandem vs Notion for couples](https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html): A ready-made app for two or a system you build yourself? Setup, phone use, money, price and the free-plan limit that surprises couples in Notion.
+- [The weekly couple planning meeting, in 30 minutes](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html): A minute-by-minute agenda and a template to copy. Calendar first, then tasks, money and one thing to look forward to.
+- [50 weekly relationship check-in questions for couples](https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html): Fifty questions sorted by the kind of week you had, a 15-minute plan, a template to copy and what to say when it gets stuck.
+- [How to make a relationship plan as a couple](https://tandem-app.eu/guides/relationship-planning-system.html): One page, up to three shared goals and 90 days. How to choose them, turn them into first steps and handle it when you want different things.
+- [How to organize life together as a couple](https://tandem-app.eu/guides/how-to-organize-life-together-as-a-couple.html): Tasks, calendar, money, home and the two of you: one place for each, one owner per item and a seven-day plan to set it up.
+- [Shared calendar for couples: setup and etiquette](https://tandem-app.eu/guides/shared-calendar-for-couples.html): Step-by-step setup for Google, iPhone and Tandem, what belongs in a shared calendar and nine etiquette rules, from private events to invitations.
+- [How to coordinate opposite schedules as a couple](https://tandem-app.eu/guides/how-to-coordinate-schedules-as-a-couple.html): For shift workers and busy couples. How to find the hours you really share, protect two of them and split the housework when one of you is asleep.
+- [How to split expenses as a couple: 5 ways, with numbers](https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html): Five ways to share costs, all calculated with the same two incomes, so you can see what each one leaves in your pocket.
+- [How to manage money as a couple, step by step](https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html): The first money talk, one or three accounts, an emergency fund, debts and a ten-minute monthly routine. Written for couples who start from zero.
+- [Couple budget: plan your month together in 45 minutes](https://tandem-app.eu/guides/couple-budget-planning.html): A monthly budget for two with a filled-in example, a blank template and a way to handle the months that never go to plan.
+- [How to stop fighting about money](https://tandem-app.eu/guides/how-to-stop-fighting-about-money.html): Six common money arguments, what they are usually about, what to say instead and the one rule that ends each of them.
+- [How to divide chores fairly as a couple](https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html): A full household list including invisible work, a way to compare hours instead of chores, and what to say when the split feels unfair.
+- [Couples chore chart: free weekly template](https://tandem-app.eu/guides/couples-chore-chart-template.html): A weekly chart to print: one owner per chore, a day and what "done" means. With an example and a five-minute reset.
+- [Meal planning for two, with a shared grocery list](https://tandem-app.eu/guides/couple-meal-planning.html): Four dinners in 15 minutes, one shared grocery list and an example week for two that uses up what you buy.
+- [Moving in together: a checklist from 8 weeks before to day 90](https://tandem-app.eu/guides/moving-in-together-checklist.html): What to talk about, book, buy and agree on, week by week. With a rent example, a list of what your first home really needs and a first-night box.
 
 ## Contact
 

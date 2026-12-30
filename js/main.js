@@ -33,14 +33,15 @@ const visitorPlatform = /android/i.test(userAgent)
     : "other";
 
 if (visitorPlatform !== "other") {
-  document.querySelectorAll(".downloadButtons [data-platform]").forEach(link => {
+  document.querySelectorAll(".downloadButtons [data-platform], .cta [data-platform]").forEach(link => {
     if (link.dataset.platform !== visitorPlatform) link.classList.add("isDeviceHidden");
+    else link.classList.remove("btnSecondary", "secondary"); // the only button left is the main one
   });
 }
 
 const mobileDownloadBar = document.getElementById("mobileDownloadBar");
 const mobileDownloadLink = document.getElementById("mobileDownloadLink");
-const finalDownloadSection = document.getElementById("download");
+const finalDownloadSection = document.getElementById("download") || document.querySelector(".article .cta");
 
 if (mobileDownloadBar && mobileDownloadLink) {
   const storeDetails = visitorPlatform === "android"
@@ -53,7 +54,7 @@ if (mobileDownloadBar && mobileDownloadLink) {
           href: mobileDownloadLink.dataset.iosUrl || "https://apps.apple.com/us/app/tandem-for-couples/id6758865751",
           label: mobileDownloadLink.dataset.labelIos || "Get for iPhone"
         }
-      : { href: "#download", label: mobileDownloadLink.dataset.labelOther || "Get Tandem" };
+      : { href: mobileDownloadLink.getAttribute("href") || "#download", label: mobileDownloadLink.dataset.labelOther || "Get Tandem" };
 
   mobileDownloadLink.href = storeDetails.href;
   mobileDownloadLink.textContent = storeDetails.label;

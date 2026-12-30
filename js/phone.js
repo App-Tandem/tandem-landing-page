@@ -221,7 +221,7 @@
       : { i: "sparkles", t: T.syncTitle, b: T.syncBody, a: T.syncAction, go: 'data-do="sync"' };
     var spent = S.expenses.reduce(function (s, e) { return s + e.v; }, 0);
     var pills = [S.sync.done, true, S.sync.done];
-    return '<header class="tpHead"><div><small>' + T.greeting[h < 12 ? 0 : h < 18 ? 1 : 2] + "</small><h3>Mia</h3><p>" + T.subtitle + '</p></div><span class="tpRound">' + icon("settings", 22) + "</span></header>" +
+    return '<header class="tpHead"><div><small>' + T.greeting[h < 12 ? 0 : h < 18 ? 1 : 2] + "</small><h2 class='tpName'>Mia</h2><p>" + T.subtitle + '</p></div><span class="tpRound">' + icon("settings", 22) + "</span></header>" +
       '<button type="button" class="tpHero" ' + hero.go + '><span class="tpHeroI">' + icon(hero.i, 20) + "</span><strong>" + hero.t + "</strong><span>" + hero.b + '</span><em>' + hero.a + "</em></button>" +
       "<h4>" + T.forUs + "</h4>" +
       '<button type="button" class="tpCard tpSync" data-do="sync"><span class="tpRow0"><i class="tpBox v">' + icon("heart", 21) + "</i><span><b>Weekly Sync</b><small>" + (S.sync.done ? T.syncFocus + esc(T.promises[S.sync.promise]) : T.syncCard) + "</small></span>" + icon("right", 18) + '</span><span class="tpPills">' + pills.map(function (p) { return '<i class="' + (p ? "on" : "") + '"></i>'; }).join("") + "</span></button>" +

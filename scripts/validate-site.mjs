@@ -70,7 +70,7 @@ for (const file of htmlFiles) {
     if (descriptions.has(description)) addError(file, `duplicate description also used by ${descriptions.get(description)}`);
     descriptions.set(description, path.relative(root, file));
   }
-  if (canonical && !/<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html)) {
+  if (canonical && !/http-equiv="refresh"/i.test(html) && !/<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html)) {
     if (indexableCanonicals.has(canonical)) addError(file, `duplicate canonical also used by ${indexableCanonicals.get(canonical)}`);
     indexableCanonicals.set(canonical, path.relative(root, file));
   }
@@ -116,7 +116,7 @@ const publicCopy = files
 
 if (/Tandem is the #1/i.test(publicCopy)) errors.push("Public copy contains an unsupported #1 claim");
 if (/5\.0 on the App Store/i.test(publicCopy)) errors.push("Public copy contains a hard-coded App Store rating");
-if (/premium subscription unlocks/i.test(publicCopy)) errors.push("Public copy describes a premium plan that is not currently available");
+if (/currently free (?:on|to)|free for everyone/i.test(publicCopy)) errors.push("Public copy says everything is free, but Tandem has an optional Premium plan");
 
 for (const file of files.filter((candidate) => candidate.endsWith(".js"))) {
   const source = fs.readFileSync(file, "utf8");

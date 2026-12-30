@@ -15,7 +15,7 @@
   --violet-deep: #4a3fbd;
   --violet-soft: #efedff;
   --blush: #f28fa8;
-  --blush-deep: #c9446a;
+  --blush-deep: #bb3a5f;
   --blush-soft: #fce9ee;
   --apricot: #ffe6cb;
   --apricot-soft: #fff4e6;
@@ -167,6 +167,16 @@ tr:last-child td { border-bottom: 0; }
 .article .cta .store-action:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
 .related { margin-top: 44px; }
 
+.answer { background: var(--violet-soft); }
+.answer p { font-size: 18.5px; line-height: 1.6; }
+.tryLine { margin: 28px 0; padding: 16px 20px; border-radius: 18px; background: var(--mint-soft); }
+.copy { margin: 20px 0 28px; padding: 22px 24px; border-radius: 6px 22px 22px 22px; background: #fff; box-shadow: inset 0 0 0 2px var(--apricot); color: var(--ink); font: 500 16px/1.7 var(--body); white-space: pre-wrap; }
+.article ul.checks { padding-left: 0; list-style: none; }
+.checks li { position: relative; padding-left: 34px; }
+.checks li::before { content: ""; position: absolute; left: 0; top: 0.22em; width: 18px; height: 18px; border: 2px solid var(--violet); border-radius: 6px; }
+.jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 12px; }
+.article .jump a { padding: 11px 16px; border-radius: 999px; background: var(--violet-soft); color: var(--ink); font-weight: 600; text-decoration: none; }
+.article .jump a:hover { background: var(--violet); color: #fff; }
 .guideList { display: grid; gap: 0; }
 main.article.wide .guideList .card { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 8px 40px; margin: 0; padding: 24px 0; border-radius: 0; border-top: 1px solid var(--line); background: none; }
 .guideList .card h2, .guideList .card h3 { margin: 0; font-size: 23px; line-height: 1.22; }
@@ -177,8 +187,8 @@ main.article.wide .guideList .card { display: grid; grid-template-columns: minma
 .siteFooterInner { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 34px; max-width: var(--page); margin: 0 auto; font-size: 15.5px; }
 .footerBrand { display: flex; align-items: center; gap: 10px; margin-right: auto; }
 .footerBrand svg { width: 52px; }
-.footerNav { display: flex; flex-wrap: wrap; gap: 8px 22px; }
-.footerNav a { padding: 4px 0; color: var(--muted); text-decoration: none; }
+.footerNav { display: flex; flex-wrap: wrap; gap: 0 22px; }
+.footerNav a { padding: 10px 0; color: var(--muted); text-decoration: none; }
 .footerNav a:hover { color: var(--ink); text-decoration: underline; }
 .footerSocials { display: flex; gap: 6px; }
 .footerSocials a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; }
@@ -224,4 +234,20 @@ main.article.wide .guideList .card { display: grid; grid-template-columns: minma
   .siteHeader, .siteFooter, .breadcrumbs, .hero, .cta, .related, .print-action, .feature-showcase, .toc, .mobileDownloadBar { display: none !important; }
   .page, main.article { max-width: none; padding: 0; }
   #weekly-template { break-inside: avoid; }
+}
+
+/* Tables with three or more columns become one block per row on phones. */
+@media (max-width: 640px) {
+  .table-wrap:has(table.stack) { overflow: visible; background: none; border-radius: 0; }
+  table.stack, table.stack tbody, table.stack tr, table.stack th, table.stack td { display: block; width: auto; min-width: 0; }
+  table.stack { min-width: 0; }
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  table.stack tr { margin: 0 0 14px; padding: 16px 18px; border-radius: 6px 20px 20px 20px; background: #f8f5fd; }
+  table.stack th[scope="row"], table.stack td:first-child { padding: 0 0 8px; border: 0; background: none; font-size: 18px; font-weight: 700; }
+  table.stack td[data-label] { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 12px; padding: 7px 0; border: 0; background: none; line-height: 1.45; }
+  table.stack td[data-label]::before { content: attr(data-label); color: var(--muted); font-size: 14.5px; line-height: 1.6; }
+  table.stack td[data-label]:empty { display: none; }
+  .table-wrap table:not(.stack) { min-width: 0; }
+  .cta .store-action { display: flex; justify-content: center; margin: 0 0 10px; }
+  .copy { padding: 18px; font-size: 15.5px; }
 }
