@@ -23,6 +23,19 @@ if (hamburger && headerNav) {
   });
 }
 
+// Language list: close it after a click elsewhere or with Escape
+const langPick = document.querySelector(".langPick");
+if (langPick) {
+  document.addEventListener("click", event => {
+    if (!langPick.contains(event.target)) langPick.open = false;
+  });
+  document.addEventListener("keydown", event => {
+    if (event.key !== "Escape" || !langPick.open) return;
+    langPick.open = false;
+    langPick.querySelector("summary").focus();
+  });
+}
+
 // Keep mobile acquisition focused on the visitor's current platform.
 const userAgent = navigator.userAgent || "";
 const isIPadOS = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;

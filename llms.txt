@@ -40,12 +40,16 @@ Tandem is designed for couples (dating, engaged, married, or cohabiting) who wan
 - [Couple Expense Tracker](https://tandem-app.eu/features/couple-expense-tracker.html)
 - [Weekly Relationship Check-In](https://tandem-app.eu/features/weekly-relationship-check-in.html)
 
+## Languages
+
+Home page in: [English](https://tandem-app.eu/), [Español](https://tandem-app.eu/es/), [Deutsch](https://tandem-app.eu/de/), [Français](https://tandem-app.eu/fr/), [Português (Brasil)](https://tandem-app.eu/pt/), [Italiano](https://tandem-app.eu/it/), [Nederlands](https://tandem-app.eu/nl/), [Hrvatski](https://tandem-app.eu/hr/), [Русский](https://tandem-app.eu/ru/), [简体中文](https://tandem-app.eu/zh/). Guides are in English, translations follow.
+
 ## Guides
 
 - [Best couples planner app: 6 options compared](https://tandem-app.eu/guides/best-couples-planner-app.html): Tandem, Cupla, Google Calendar, Todoist, Notion and a shared spreadsheet, side by side: what each one covers, what it costs and who should skip it.
 - [Best apps for couples in 2026, sorted by what you need](https://tandem-app.eu/guides/best-apps-for-couples.html): Nine apps sorted by job: planning, calendar, to-dos, splitting costs, budgeting and staying close. With prices, limits and advice on when one app is enough.
-- [Best shared to-do list apps for couples](https://tandem-app.eu/guides/best-shared-todo-list-apps-for-couples.html): Tandem, Cupla, Apple Reminders, Google Keep, Microsoft To Do and Todoist compared for two people, with a one-week test.
-- [Best shared calendar apps for couples](https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html): Google Calendar, Apple Calendar, TimeTree and Tandem compared: how sharing works, cost, phones and whether you need one calendar or two.
+- [Best shared to-do list apps for couples in 2026](https://tandem-app.eu/guides/best-shared-todo-list-apps-for-couples.html): Tandem, Cupla, Apple Reminders, Google Keep, Microsoft To Do and Todoist compared for two people, with a one-week test.
+- [Best shared calendar apps for couples in 2026](https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html): Google Calendar, Apple Calendar, TimeTree, Cupla and Tandem compared: how sharing works, cost, phones and whether you need one calendar or two.
 - [Best expense apps for couples: splitting, budgets or both](https://tandem-app.eu/guides/best-expense-apps-for-couples.html): Splitwise, Tricount, Honeydue, Tandem and a spreadsheet compared for two people. What is free, where the limits are and which one fits how you share money.
 - [Tandem vs Notion for couples](https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html): A ready-made app for two or a system you build yourself? Setup, phone use, money, price and the free-plan limit that surprises couples in Notion.
 - [The weekly couple planning meeting, in 30 minutes](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html): A minute-by-minute agenda and a template to copy. Calendar first, then tasks, money and one thing to look forward to.
@@ -59,7 +63,7 @@ Tandem is designed for couples (dating, engaged, married, or cohabiting) who wan
 - [Couple budget: plan your month together in 45 minutes](https://tandem-app.eu/guides/couple-budget-planning.html): A monthly budget for two with a filled-in example, a blank template and a way to handle the months that never go to plan.
 - [How to stop fighting about money](https://tandem-app.eu/guides/how-to-stop-fighting-about-money.html): Six common money arguments, what they are usually about, what to say instead and the one rule that ends each of them.
 - [How to divide chores fairly as a couple](https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html): A full household list including invisible work, a way to compare hours instead of chores, and what to say when the split feels unfair.
-- [Couples chore chart: free weekly template](https://tandem-app.eu/guides/couples-chore-chart-template.html): A weekly chart to print: one owner per chore, a day and what "done" means. With an example and a five-minute reset.
+- [Couples chore chart: a free weekly template](https://tandem-app.eu/guides/couples-chore-chart-template.html): A weekly chart to print: one owner per chore, a day and what "done" means. With an example and a five-minute reset.
 - [Meal planning for two, with a shared grocery list](https://tandem-app.eu/guides/couple-meal-planning.html): Four dinners in 15 minutes, one shared grocery list and an example week for two that uses up what you buy.
 - [Moving in together: a checklist from 8 weeks before to day 90](https://tandem-app.eu/guides/moving-in-together-checklist.html): What to talk about, book, buy and agree on, week by week. With a rent example, a list of what your first home really needs and a first-night box.
 

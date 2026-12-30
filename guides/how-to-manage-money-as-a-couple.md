@@ -13,13 +13,13 @@ This guide is general information and not financial advice. For debt, tax or leg
 ## Step 1: The first money talk
 
 Do it on a calm evening, with your numbers in front of you. You are not there to judge, only to see the same picture.
-- What do you take home each month?
-- What do you pay every month, whatever happens?
-- What do you owe, to whom and at what interest rate?
-- What have you saved?
-- Is there someone you support, or a bill the other person does not know about?
-- What did money feel like in your family?
-- What do you want money to make possible for us?
+-  What do you take home each month?
+-  What do you pay every month, whatever happens?
+-  What do you owe, to whom and at what interest rate?
+-  What have you saved?
+-  Is there someone you support, or a bill the other person does not know about?
+-  What did money feel like in your family?
+-  What do you want money to make possible for us?
 
 The question about family looks odd in this list. It often explains the most. Someone who grew up with little may need a bigger cushion to sleep well.
 

@@ -35,12 +35,6 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://tandem-app.eu/features/</loc>
     <lastmod>2026-09-12</lastmod>
     <changefreq>monthly</changefreq>
@@ -71,106 +65,76 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/relationship-planning-system.html</loc>
+    <loc>https://tandem-app.eu/tandem-app-facts.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html</loc>
+    <loc>https://tandem-app.eu/es/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/weekly-couple-planning-meeting.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html</loc>
+    <loc>https://tandem-app.eu/de/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/shared-calendar-for-couples.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/how-to-coordinate-schedules-as-a-couple.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/couple-budget-planning.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/couples-chore-chart-template.html</loc>
+    <loc>https://tandem-app.eu/fr/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/moving-in-together-checklist.html</loc>
+    <loc>https://tandem-app.eu/pt/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html</loc>
+    <loc>https://tandem-app.eu/it/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/nl/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/ru/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/zh/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tandem-app.eu/guides/best-couples-planner-app.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/how-to-stop-fighting-about-money.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://tandem-app.eu/guides/couple-meal-planning.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tandem-app.eu/guides/best-apps-for-couples.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://tandem-app.eu/guides/best-shared-todo-list-apps-for-couples.html</loc>
@@ -179,7 +143,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/guides/how-to-organize-life-together-as-a-couple.html</loc>
+    <loc>https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -191,9 +155,93 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://tandem-app.eu/tandem-app-facts.html</loc>
+    <loc>https://tandem-app.eu/guides/tandem-vs-notion-for-couples.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/weekly-couple-planning-meeting.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/weekly-relationship-check-in-questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/relationship-planning-system.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/how-to-organize-life-together-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/shared-calendar-for-couples.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/how-to-coordinate-schedules-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/how-to-split-expenses-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/couple-budget-planning.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/how-to-stop-fighting-about-money.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/couples-chore-chart-template.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/couple-meal-planning.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/guides/moving-in-together-checklist.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>

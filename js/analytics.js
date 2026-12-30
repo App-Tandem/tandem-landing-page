@@ -37,7 +37,7 @@
         ? "feature_hub"
         : path.indexOf("/pair") === 0
           ? "invite"
-          : path === "/" || path === "/index.html" || path === "/hr/" || path === "/hr/index.html"
+          : /^\/((es|de|fr|pt|it|nl|hr|ru|zh)\/)?(index\.html)?$/.test(path)
             ? "homepage"
             : "supporting";
 

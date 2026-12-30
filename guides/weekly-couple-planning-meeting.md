@@ -6,7 +6,7 @@ Publisher: Tandem: Couples Organizer
 
 Half an hour once a week replaces dozens of "did you…?" messages. You look at the next seven days together, give every task a name and stop carrying the plan in one person's head.
 
-**The agenda.** 5 minutes: what is left from last week. 10 minutes: calendar. 8 minutes: tasks. 4 minutes: money. 3 minutes: one thing to look forward to. Set a timer and stop when it rings.
+**The agenda.** 5 minutes: what is left from last week. 10 minutes: calendar. 8 minutes: tasks. 4 minutes: money. 3 minutes: one thing to look forward to. Start the timer below and stop when it rings.
 
 ## The 30-minute agenda
 

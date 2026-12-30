@@ -8,13 +8,25 @@
   var screen = document.getElementById("demoScreen");
   if (!root || !screen) return;
 
-  var hr = (root.getAttribute("data-lang") || "en") === "hr";
-  var locale = hr ? "hr-HR" : "en-US";
-  var money = new Intl.NumberFormat(locale, { style: "currency", currency: hr ? "EUR" : "USD" });
-  var moneyShort = new Intl.NumberFormat(locale, { style: "currency", currency: hr ? "EUR" : "USD", maximumFractionDigits: 0 });
+  var lang = root.getAttribute("data-lang") || "en";
+  var hr = lang === "hr";
+  var texts = window.TANDEM_DEMO_TEXT || {}; // js/demo-text/<lang>.js, not needed for English and Croatian
+  var locale = root.getAttribute("data-locale") || (hr ? "hr-HR" : "en-US");
+  var currency = root.getAttribute("data-currency") || (hr ? "EUR" : "USD");
+  var money = new Intl.NumberFormat(locale, { style: "currency", currency: currency });
+  var moneyShort = new Intl.NumberFormat(locale, { style: "currency", currency: currency, maximumFractionDigits: 0 });
+  var symbol = money.formatToParts(0).filter(function (p) { return p.type === "currency"; })[0].value;
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  function l(en, croatian) { return hr ? croatian : en; }
+  function l(en, croatian) { return hr ? croatian : texts[en] || en; }
+
+  // Short weekday names from Monday, in the page language
+  function weekdays() {
+    var f = new Intl.DateTimeFormat(locale, { weekday: "narrow" });
+    return [1, 2, 3, 4, 5, 6, 7].map(function (d) { return f.format(new Date(2024, 0, d)); });
+  }
+
+  var NAME = { mia: l("Mia", "Mia"), alex: l("Alex", "Alex") };
 
   var T = {
     greeting: [l("Good morning", "Dobro jutro"), l("Good afternoon", "Dobar dan"), l("Good evening", "Dobra večer")],
@@ -51,7 +63,7 @@
     options: l("Todo options", "Opcije zadatka"),
     assignAlex: l("Assign to partner", "Dodijeli partneru"),
     nudge: l("Nudge partner", "Podsjeti partnera"),
-    weekdays: hr ? ["P", "U", "S", "Č", "P", "S", "N"] : ["M", "T", "W", "T", "F", "S", "S"],
+    weekdays: weekdays(),
     switchView: l("Switch view", "Promijeni prikaz"),
     noEvents: l("No events for this day", "Nema događaja za ovaj dan"),
     couple: l("Couple", "Par"),
@@ -87,14 +99,14 @@
     choose: l("Choose our one promise", "Odaberite naše obećanje"),
     promiseTitle: l("Turn understanding into action", "Pretvorite razumijevanje u djelo"),
     promiseBody: l("Choose something realistic enough to happen this week.", "Odaberite nešto dovoljno realno da se dogodi ovaj tjedan."),
-    promises: hr ? ["Jedna večera bez mobitela", "Šetnja u nedjelju navečer"] : ["One phone-free dinner", "A walk on Sunday evening"],
+    promises: [l("One phone-free dinner", "Jedna večera bez mobitela"), l("A walk on Sunday evening", "Šetnja u nedjelju navečer")],
     promiseFrom: [l("Your idea", "Vaša ideja"), l("Alex's idea", "Ideja: Alex")],
     seal: l("Make this our promise", "Neka ovo bude naše obećanje"),
     doneTitle: l("You showed up for each other", "Bili ste tu jedno za drugo"),
     donePromise: l("Your promise this week", "Vaše obećanje ovog tjedna"),
     done: l("Done", "Gotovo"),
     now: l("now", "sada"),
-    tabs: hr ? ["Početna", "Zadaci", "Kalendar", "Financije"] : ["Home", "Todos", "Calendar", "Finance"],
+    tabs: [l("Home", "Početna"), l("Todos", "Zadaci"), l("Calendar", "Kalendar"), l("Finance", "Financije")],
     noteCompleted: l("Mia completed a todo", "Mia: zadatak obavljen"),
     noteForYou: l("Mia completed your todo", "Mia: tvoj zadatak je obavljen"),
     noteAdded: l("Mia added a todo", "Mia: novi zadatak"),
@@ -207,7 +219,7 @@
   /* ---------- Screens ---------- */
   function segmented(name) {
     return '<div class="tpSeg" role="group">' + ["mia", "alex"].map(function (p) {
-      return '<button type="button" data-do="person" data-v="' + p + '" data-n="' + name + '" aria-pressed="' + (S.person[name] === p) + '"><i class="tpAv ' + p + '">' + (p === "mia" ? "M" : "A") + "</i>" + (p === "mia" ? "Mia" : "Alex") + "</button>";
+      return '<button type="button" data-do="person" data-v="' + p + '" data-n="' + name + '" aria-pressed="' + (S.person[name] === p) + '"><i class="tpAv ' + p + '">' + NAME[p].charAt(0) + "</i>" + NAME[p] + "</button>";
     }).join("") + "</div>";
   }
 
@@ -221,7 +233,7 @@
       : { i: "sparkles", t: T.syncTitle, b: T.syncBody, a: T.syncAction, go: 'data-do="sync"' };
     var spent = S.expenses.reduce(function (s, e) { return s + e.v; }, 0);
     var pills = [S.sync.done, true, S.sync.done];
-    return '<header class="tpHead"><div><small>' + T.greeting[h < 12 ? 0 : h < 18 ? 1 : 2] + "</small><h2 class='tpName'>Mia</h2><p>" + T.subtitle + '</p></div><span class="tpRound">' + icon("settings", 22) + "</span></header>" +
+    return '<header class="tpHead"><div><small>' + T.greeting[h < 12 ? 0 : h < 18 ? 1 : 2] + "</small><h2 class='tpName'>" + NAME.mia + "</h2><p>" + T.subtitle + '</p></div><span class="tpRound">' + icon("settings", 22) + "</span></header>" +
       '<button type="button" class="tpHero" ' + hero.go + '><span class="tpHeroI">' + icon(hero.i, 20) + "</span><strong>" + hero.t + "</strong><span>" + hero.b + '</span><em>' + hero.a + "</em></button>" +
       "<h4>" + T.forUs + "</h4>" +
       '<button type="button" class="tpCard tpSync" data-do="sync"><span class="tpRow0"><i class="tpBox v">' + icon("heart", 21) + "</i><span><b>Weekly Sync</b><small>" + (S.sync.done ? T.syncFocus + esc(T.promises[S.sync.promise]) : T.syncCard) + "</small></span>" + icon("right", 18) + '</span><span class="tpPills">' + pills.map(function (p) { return '<i class="' + (p ? "on" : "") + '"></i>'; }).join("") + "</span></button>" +
@@ -286,7 +298,7 @@
       }).join("") + "</div></div>" +
       '<h4 class="tpDay">' + selected.toLocaleDateString(locale, { weekday: "long", month: "short", day: "numeric" }) + "</h4>" + segmented("calendar") +
       (list.map(function (e) {
-        return '<div class="tpEvent ' + e.c + '"><span>' + e.a + "<br>" + e.b + "</span><div><b>" + esc(e.t) + "</b><em>" + (e.who === "couple" ? T.couple : e.who === "mia" ? "Mia" : "Alex") + "</em></div></div>";
+        return '<div class="tpEvent ' + e.c + '"><span>' + e.a + "<br>" + e.b + "</span><div><b>" + esc(e.t) + "</b><em>" + (e.who === "couple" ? T.couple : e.who === "mia" ? NAME.mia : NAME.alex) + "</em></div></div>";
       }).join("") || '<p class="tpEmpty">' + T.noEvents + "</p>") + fab("event", T.newEvent);
   }
 
@@ -321,7 +333,7 @@
     if (!S.sheet) return "";
     var body = "";
     if (S.sheet === "expense") {
-      body = '<h3 tabindex="-1">' + T.addExpense + '</h3><form data-form="expense"><label class="tpAmount"><span>' + T.amount + '</span><input name="v" inputmode="decimal" autocomplete="off" placeholder="0" maxlength="7"><b>' + (hr ? "€" : "$") + "</b></label><label>" + T.expenseTitle + '<input name="t" maxlength="40" autocomplete="off" placeholder="' + T.expenseHint + '"></label><fieldset><legend>' + T.category + '</legend><div class="tpChips">' + CATS.map(function (c, i) {
+      body = '<h3 tabindex="-1">' + T.addExpense + '</h3><form data-form="expense"><label class="tpAmount"><span>' + T.amount + '</span><input name="v" inputmode="decimal" autocomplete="off" placeholder="0" maxlength="7"><b>' + esc(symbol) + "</b></label><label>" + T.expenseTitle + '<input name="t" maxlength="40" autocomplete="off" placeholder="' + T.expenseHint + '"></label><fieldset><legend>' + T.category + '</legend><div class="tpChips">' + CATS.map(function (c, i) {
         return '<label><input type="radio" name="c" value="' + c[0] + '"' + (i === 0 ? " checked" : "") + '><span><i style="background:' + c[2] + '"></i>' + c[1] + "</span></label>";
       }).join("") + '</div></fieldset><label class="tpSwitch">' + T.split + '<em>50/50</em><input type="checkbox" name="s" checked role="switch"><i></i></label><button type="submit" class="tpMain">' + T.save + "</button></form>";
     } else if (S.sheet === "event") {
@@ -395,7 +407,7 @@
     if (bal) {
       var b = balance();
       var even = Math.abs(b) < 0.005;
-      bal.querySelector("span").textContent = even ? T.settled : b > 0 ? T.owes.replace(/you|vama/, l("Mia", "Miji")) : l("Mia owes Alex", "Mia duguje Alexu");
+      bal.querySelector("span").textContent = even ? T.settled : b > 0 ? l("Alex owes Mia", "Alex duguje Miji") : l("Mia owes Alex", "Mia duguje Alexu");
       bal.querySelector("b").textContent = even ? "✓" : money.format(Math.abs(b));
     }
     if (together) {

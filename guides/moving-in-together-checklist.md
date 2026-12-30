@@ -11,13 +11,13 @@ Moving in together is two projects at once. One is boxes, contracts and a sofa. 
 ## 8 to 6 weeks before: talk
 
 Do this before you sign anything. One evening per block is better than one very long night.
-- Why now? "Because my lease ends" is a reason, but it should not be the only one.
-- What do we each earn, owe and spend? See [the first money talk](https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html).
-- How much rent can we pay without stress?
-- Whose name is on the contract, and what happens if one of us moves out?
-- How do we feel about visitors, noise, pets and working from home?
-- How much time alone does each of us need?
-- What does "clean" mean to you?
+-  Why now? "Because my lease ends" is a reason, but it should not be the only one.
+-  What do we each earn, owe and spend? See [the first money talk](https://tandem-app.eu/guides/how-to-manage-money-as-a-couple.html).
+-  How much rent can we pay without stress?
+-  Whose name is on the contract, and what happens if one of us moves out?
+-  How do we feel about visitors, noise, pets and working from home?
+-  How much time alone does each of us need?
+-  What does "clean" mean to you?
 
 **About the contract.** If both names are on it, you may each be responsible for the full rent. If only one is, the other may have few rights. Rules differ by country, so ask a tenants' association or a lawyer before you sign.
 
@@ -35,21 +35,21 @@ To get your own shares, divide each income by the total: 3,000 ÷ 5,000 = 60%. T
 **One of you already owns the place?** Then you are not splitting a rent, you are paying your partner. Agree on a fair amount for living costs and put it in writing.
 
 ## 6 to 4 weeks before: book and sort
-- Fix the date and book a van, movers or friends
-- Give notice on your old places
-- Order internet. It often takes the longest
-- Arrange electricity, gas and water
-- Check your insurance. Two contents policies are one too many
-- Walk through both homes and decide what comes along
+-  Fix the date and book a van, movers or friends
+-  Give notice on your old places
+-  Order internet. It often takes the longest
+-  Arrange electricity, gas and water
+-  Check your insurance. Two contents policies are one too many
+-  Walk through both homes and decide what comes along
 
 **You have two of everything.** Keep the better one, not automatically your own. For things one of you loves and the other does not, each gets three jokers. No reasons needed.
 
 ## 4 to 2 weeks before: prepare
-- Measure doors, stairs and walls before you buy a sofa
-- Change your address: bank, employer, doctor, authorities, subscriptions
-- Pack what you do not need, room by room
-- Write on each box what is in it and which room it goes to
-- Choose a corner or shelf that belongs only to each of you
+-  Measure doors, stairs and walls before you buy a sofa
+-  Change your address: bank, employer, doctor, authorities, subscriptions
+-  Pack what you do not need, room by room
+-  Write on each box what is in it and which room it goes to
+-  Choose a corner or shelf that belongs only to each of you
 
 ## Moving day
 
