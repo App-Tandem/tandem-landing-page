@@ -24,7 +24,8 @@
   <meta name="twitter:image" content="https://tandem-app.eu/assets/feature-calendar-social.png" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="stylesheet" href="../css/guides.css" />
+  <link rel="preload" href="../assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/site.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -94,29 +95,43 @@
   </script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="../index.html">
-        <img src="../assets/tandem-logo-200.png" alt="Tandem couples organizer app logo" />
+        <img src="../assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
         <span>Tandem</span>
       </a>
-      <nav class="topnav" aria-label="Guide navigation">
-        <a href="index.html">All Guides</a>
-        <a href="../index.html">Home</a>
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
+        <a href="../features/">Features</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="../index.html#download">Download</a>
       </nav>
-    </header>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="pageWash">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../index.html">Home</a> / <a href="index.html">Guides</a> / <span>Shared Calendar for Couples</span>
     </nav>
-
-    <section class="hero">
-      <p class="kicker">Calendar planning</p>
+      <section class="hero">
+        <p class="kicker">Calendar planning</p>
       <h1>Shared Calendar for Couples: Best Setup and Rules</h1>
       <p class="lead">A shared calendar only helps if you agree on what goes in it, who updates it, and when you review it. This guide covers everything — from choosing categories to running a 5-minute weekly review — so your calendar actually reduces friction instead of adding to it.</p>
       <p class="byline">Published by the Tandem team · <a href="../about.html#editorial">How we review</a></p>
-    </section>
+        <svg class="heroBeans" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg>
+      </section>
+    </div>
+  </div>
 
-    <main>
+  <div class="page">
+    <div class="withToc">
+      <main class="article" id="main">
 
       <p>Every couple has the same conversation on repeat. "Are you free Thursday?" "I think so, let me check." "Wait, didn't you say your mom was visiting?" "That's next Thursday." "Which Thursday is next Thursday?"</p>
 
@@ -125,7 +140,7 @@
       <p>A shared calendar fixes this. Not a Google Calendar that one person set up and the other never checks — a real system with clear categories, agreed-upon rules, and a regular review cadence. This guide walks you through exactly how to set that up.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Why couples need a shared calendar</h2>
+      <h2 id="why-couples-need-a-shared-calendar">Why couples need a shared calendar</h2>
 
       <p><strong>Couples need a shared calendar because verbal schedule updates are unreliable and create double-bookings, mental load imbalance, and daily micro-negotiations that drain the relationship.</strong> A shared calendar gives both partners real-time visibility into commitments so planning stops being a source of conflict.</p>
 
@@ -145,7 +160,7 @@
       <p>A shared calendar isn't about control. It's about reducing the daily micro-negotiations that exhaust a relationship. When both partners can glance at one place and see the full picture, planning stops being a source of conflict.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How to set up your shared calendar: structure and categories</h2>
+      <h2 id="how-to-set-up-your-shared-calendar-structure">How to set up your shared calendar: structure and categories</h2>
 
       <p><strong>Start with four to five color-coded categories: work and fixed commitments, personal appointments, shared logistics, relationship time, and optionally health or fitness.</strong> Too few categories creates an undifferentiated blob; too many means nobody remembers which color is which.</p>
 
@@ -178,7 +193,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>What belongs on the shared calendar (and what doesn't)</h2>
+      <h2 id="what-belongs-on-the-shared-calendar-and-what">What belongs on the shared calendar (and what doesn't)</h2>
 
       <p><strong>Put anything on the shared calendar that affects your partner's time, plans, or availability — and keep purely personal reminders on your own calendar.</strong> The filter is simple: if your partner would reasonably want to know about it, or if it changes when you are free, it belongs on the shared calendar.</p>
 
@@ -211,7 +226,7 @@
       <p>The litmus test: if your partner would reasonably want to know about it — or if it changes your availability — it goes on the shared calendar. Everything else stays on your personal one.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Calendar rules every couple should agree on</h2>
+      <h2 id="calendar-rules-every-couple-should-agree-on">Calendar rules every couple should agree on</h2>
 
       <p><strong>Five calendar rules prevent most scheduling conflicts: add events immediately, check before you commit, never move shared events without asking, use notifications sparingly, and include useful details.</strong> Agree on these once and revisit only if something stops working.</p>
 
@@ -245,7 +260,7 @@
       <div class="tip">Write your calendar rules in a shared note or pin them in whatever app you use. When one of you forgets a rule, point to the note instead of having an argument. Systems work better than willpower.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The weekly calendar review: how to do it in 5 minutes</h2>
+      <h2 id="the-weekly-calendar-review-how-to-do-it">The weekly calendar review: how to do it in 5 minutes</h2>
 
       <p><strong>A 5-minute weekly calendar review on Sunday evening, plus a 60-second mid-week check, is enough to keep couples aligned and conflict-free.</strong> Without this regular review, the shared calendar becomes a graveyard of outdated events that neither partner trusts.</p>
 
@@ -276,7 +291,7 @@
       <p>If you already do a <a href="weekly-couple-planning-meeting.html">weekly couple planning meeting</a>, fold the calendar review into the first five minutes of that session.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Dealing with busy weeks and schedule conflicts</h2>
+      <h2 id="dealing-with-busy-weeks-and-schedule-conflicts">Dealing with busy weeks and schedule conflicts</h2>
 
       <p><strong>When two events conflict, apply a priority order: medical or legal obligations first, then work commitments, then pre-existing plans, then new requests.</strong> Raising conflicts early with a proposed solution prevents the emotional debate about "whose thing is more important."</p>
 
@@ -307,7 +322,7 @@
       <div class="tip">When a week is genuinely overwhelming, lower your standards together. Order takeout. Skip the gym. Let the laundry wait. The goal is to get through the week as a team, not to maintain perfection while resenting each other.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Protecting relationship time on the calendar</h2>
+      <h2 id="protecting-relationship-time-on-the-calendar">Protecting relationship time on the calendar</h2>
 
       <p><strong>Schedule relationship time the same way you schedule a work meeting — put it on the calendar, protect it from other commitments, and show up.</strong> Couples who do not deliberately block time for each other find that work, errands, and social obligations fill every gap.</p>
 
@@ -322,7 +337,7 @@
       </section>
 
       <section class="card">
-        <h3>Weekly check-in</h3>
+        <h3>Weekly <span class="nb">check-in</span></h3>
         <p>Separate from date night, schedule a 15-20 minute check-in for relationship maintenance — reviewing how things are going, surfacing small issues, and planning ahead. See our <a href="weekly-couple-planning-meeting.html">weekly planning meeting template</a> for a structured format.</p>
       </section>
 
@@ -334,7 +349,7 @@
       <p>Scheduling quality time might feel strange. But the couples who don't schedule it are the ones who look up after three months and realize they haven't had a real conversation in weeks. The calendar doesn't make it less meaningful — it makes it more likely to happen.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Google Calendar vs Apple Calendar vs dedicated couple apps</h2>
+      <h2 id="google-calendar-vs-apple-calendar-vs-dedicated-couple">Google Calendar vs Apple Calendar vs dedicated couple apps</h2>
 
       <p><strong>Google Calendar is best for cross-platform couples, Apple Calendar is smoothest for all-Apple households, and dedicated couple apps like Tandem combine calendar with shared tasks and finances in one place.</strong> Many couples use a combination: a work calendar for professional commitments and a shared couples app for everything else.</p>
 
@@ -373,7 +388,7 @@
       <p>Many couples use a combination: a work calendar for professional commitments and a shared couples app for everything else. The key is that the shared system is the single source of truth for relationship and household scheduling.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How Tandem's shared calendar works for couples</h2>
+      <h2 id="how-tandems-shared-calendar-works-for-couples">How Tandem's shared calendar works for couples</h2>
 
       <p><strong>Tandem's shared calendar is built for two people: pair once with your partner, then couple events are shared by default without configuring a separate workspace or calendar permissions.</strong> Events, tasks, and finances live side by side so both partners know where to look.</p>
 
@@ -392,7 +407,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
         <section class="card">
           <h3>What should couples put in a shared calendar?</h3>
@@ -427,7 +442,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="related">
-        <h2>Related guides</h2>
+        <h2 id="related-guides">Related guides</h2>
         <ul>
           <li><a href="weekly-couple-planning-meeting.html">Weekly Couple Planning Meeting (30-Minute Template)</a></li>
           <li><a href="relationship-planning-system.html">How to Build a Relationship Planning System</a></li>
@@ -445,13 +460,45 @@
           <li><a href="how-to-split-expenses-as-a-couple.html">How to Split Expenses as a Couple</a></li>
         </ul>
       </section>
-
-    </main>
-
-    <footer class="footer">
-      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a>
-    </footer>
+      </main>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#why-couples-need-a-shared-calendar">Why couples need a shared calendar</a></li>
+          <li><a href="#how-to-set-up-your-shared-calendar-structure">How to set up your shared calendar: structure and categories</a></li>
+          <li><a href="#what-belongs-on-the-shared-calendar-and-what">What belongs on the shared calendar (and what doesn't)</a></li>
+          <li><a href="#calendar-rules-every-couple-should-agree-on">Calendar rules every couple should agree on</a></li>
+          <li><a href="#the-weekly-calendar-review-how-to-do-it">The weekly calendar review: how to do it in 5 minutes</a></li>
+          <li><a href="#dealing-with-busy-weeks-and-schedule-conflicts">Dealing with busy weeks and schedule conflicts</a></li>
+          <li><a href="#protecting-relationship-time-on-the-calendar">Protecting relationship time on the calendar</a></li>
+          <li><a href="#google-calendar-vs-apple-calendar-vs-dedicated-couple">Google Calendar vs Apple Calendar vs dedicated couple apps</a></li>
+          <li><a href="#how-tandems-shared-calendar-works-for-couples">How Tandem's shared calendar works for couples</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#related-guides">Related guides</a></li>
+        </ol>
+      </nav>
+    </div>
   </div>
+
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
+        <a href="../features/">Features</a>
+        <a href="../guides/">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+      </nav>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
   <script src="../js/analytics.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

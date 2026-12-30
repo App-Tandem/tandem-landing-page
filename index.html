@@ -7,7 +7,7 @@
   <meta name="description" content="Tandem is a free couples organizer for shared tasks, calendars, expenses, routines, and a meaningful Weekly Sync. Available on iOS and Android." />
   <meta name="keywords" content="couples organizer, couples planner app, shared to-do list, shared calendar for couples, couple budget app, relationship planner, couples app" />
   <meta name="robots" content="index,follow,max-image-preview:large" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="theme-color" content="#ffeede" />
   <link rel="canonical" href="https://tandem-app.eu/" />
   <link rel="alternate" hreflang="en" href="https://tandem-app.eu/" />
   <link rel="alternate" hreflang="hr" href="https://tandem-app.eu/hr/" />
@@ -33,12 +33,11 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="manifest" href="site.webmanifest" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="preload" as="image" href="assets/tandem-home-v230.webp" type="image/webp" fetchpriority="high" />
 
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preload" href="assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/figtree-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="css/home.css" />
 
   <script type="application/ld+json">
     {
@@ -134,329 +133,171 @@
     }
   </script>
 </head>
-
 <body>
-  <div class="wrap">
-    <header class="header" id="header">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="#hero">
         <img src="assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
-        <span class="brandText">Tandem</span>
+        <span>Tandem</span>
       </a>
-      <nav class="headerNav" id="headerNav">
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
         <a href="features/">Features</a>
-        <a href="#how-it-works">How It Works</a>
+        <a href="#how-it-works">How it works</a>
         <a href="guides/">Guides</a>
         <a href="about.html">About</a>
-        <a class="languageLink" href="hr/" lang="hr" hreflang="hr">HR</a>
-        <a href="#download">Download</a>
+        <a href="hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="#download">Download</a>
       </nav>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav">
-        <span></span><span></span><span></span>
-      </button>
-    </header>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
-    <main class="hero" id="hero">
-      <section class="heroLeft">
-        <div class="heroBadge">Free on iOS &amp; Android</div>
-        <h1 class="claim">
-          One calm place for<br />the life you share.
-        </h1>
-
-        <p class="sub">
-          Plan the week, share responsibilities, stay on top of money, and make time for each other. Tandem keeps everyday life together without turning your relationship into project management.
-        </p>
-
-        <div class="downloadButtons">
-          <a class="btn btnPrimary" data-platform="ios" data-cta-location="hero" href="https://apps.apple.com/us/app/tandem-for-couples/id6758865751">
-            <svg width="18" height="18" viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-            Download for iPhone
-          </a>
-          <a class="btn btnSecondary" data-platform="android" data-cta-location="hero" href="https://play.google.com/store/apps/details?id=com.thebrunix.tandem">
-            <svg width="18" height="18" viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-            Get it for Android
-          </a>
+  <main id="main">
+    <div class="heroWash">
+      <section class="homeHero" id="hero">
+        <div>
+          <h1>One calm place for the life <span class="you">you</span> <span class="partner">share.</span></h1>
+          <p class="sub">Plan the week, share responsibilities, stay on top of money, and make time for each other. Tandem keeps everyday life together without turning your relationship into project management.</p>
+          <div class="downloadButtons">
+            <a class="btn" data-platform="ios" data-cta-location="hero" href="https://apps.apple.com/us/app/tandem-for-couples/id6758865751"><svg width="18" height="18" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Download for iPhone</a>
+            <a class="btn btnSecondary" data-platform="android" data-cta-location="hero" href="https://play.google.com/store/apps/details?id=com.thebrunix.tandem"><svg width="18" height="18" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>Get it for Android</a>
+          </div>
+          <p class="heroFacts">Free on iOS &amp; Android. Shared by two, private to you.</p>
         </div>
-
-        <div class="socialProof">
-          <span>Shared by two. Private to you.</span>
+        <div class="demo" id="demo" data-lang="en">
+          <div class="demoStage">
+            <svg id="beanLeft" class="stageBean" viewBox="-64 -170 128 182" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-7" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="15" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm up" style="--raise:95deg;transform-origin:-36px -60px" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></svg>
+            <svg id="beanRight" class="stageBean" viewBox="-64 -170 128 182" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-15" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="7" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm up" style="--raise:-95deg;transform-origin:36px -60px" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></svg>
+            <div class="phoneFrame">
+              <div class="demoScreen" id="demoScreen" role="group" aria-label="A working copy of the Tandem app with a made-up couple">
+                <picture>
+                  <source srcset="assets/tandem-home-v230.webp" type="image/webp" />
+                  <img src="assets/tandem-home-v230.png" alt="Tandem home screen showing Mia and Alex's shared week, tasks and spending" width="1179" height="2556" decoding="async" />
+                </picture>
+              </div>
+            </div>
+            <div class="peek" id="peekTogether"><b>2</b><span>done together</span><div class="shareBar"><i class="m"></i><i class="a"></i><i class="r"></i></div></div>
+            <div class="peek" id="peekBalance"><span>Alex owes Mia</span><b>$28.15</b></div>
+            <div class="peek" id="peekNote" role="status"><header><img src="assets/tandem-logo-200.png" alt="" width="22" height="22" />Alex's phone<time>now</time></header><b>Mia assigned you a todo</b><p>Call the vet</p></div>
+          </div>
+          <p class="demoHint">This phone works. Tap anything. <button type="button" id="demoReset">Start over</button></p>
         </div>
       </section>
+    </div>
 
-      <section class="heroRight" aria-label="App preview">
-        <div class="phone heroPhone">
-          <picture>
-            <source srcset="assets/tandem-home-v230.webp" type="image/webp" />
-            <img src="assets/tandem-home-v230.png" alt="Tandem home screen showing Mia and Alex's shared week, tasks and spending" class="heroShot" width="1179" height="2556" decoding="async" fetchpriority="high" />
-          </picture>
-        </div>
-      </section>
-    </main>
-
-    <!-- Features Section -->
-    <section class="features" id="features">
-      <div class="featuresContainer">
-        <div class="sectionHeader">
-          <h2>Less coordinating. More time together.</h2>
-          <p>The practical parts of your relationship, finally in one shared place.</p>
-        </div>
-
-        <div class="featureGrid">
-          <a class="featureCard" href="features/shared-todo-list-for-couples.html" data-feature="shared_todos" data-cta-location="homepage_feature_grid">
-            <div class="featureIconWrap featureIconCoral">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l0 20"/><path d="M2 12h20"/><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
-            </div>
-            <h3>Shared Todos</h3>
-            <p>Create and manage tasks together. Never forget what matters most to you both.</p>
+    <section class="band" id="features">
+      <div class="inner">
+        <h2>Less coordinating. More time together.</h2>
+        <p class="bandLead">The practical parts of your relationship, finally in one shared place.</p>
+        <div class="fields">
+          <a class="field fieldTodo" href="features/shared-todo-list-for-couples.html" data-feature="shared_todos" data-cta-location="homepage_feature_grid">
+            <div><h3>Shared Todos</h3><p>Create and manage tasks together. Never forget what matters most to you both.</p></div>
+            <div class="snip" aria-hidden="true"><ul><li><span class="tick on"></span><span class="gone">Water the plants</span><span class="who">M</span></li><li><span class="tick"></span>Pick up groceries<span class="who">M</span></li><li><span class="tick"></span>Call the vet<span class="who a">A</span></li></ul></div>
           </a>
-
-          <a class="featureCard" href="features/shared-calendar-for-couples.html" data-feature="shared_calendar" data-cta-location="homepage_feature_grid">
-            <div class="featureIconWrap featureIconTeal">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            </div>
-            <h3>Shared Calendar</h3>
-            <p>Coordinate your schedules and never miss important dates. Stay perfectly in sync.</p>
+          <a class="field fieldCal" href="features/shared-calendar-for-couples.html" data-feature="shared_calendar" data-cta-location="homepage_feature_grid">
+            <div><h3>Shared Calendar</h3><p>Coordinate your schedules and never miss important dates. Stay perfectly in sync.</p></div>
+            <div class="snip" aria-hidden="true"><div class="week"><span>M<b>8</b></span><span>T<b>9</b></span><span>W<b>10</b></span><span>T<b>11</b></span><span class="on">F<b>12</b></span><span>S<b>13</b></span><span>S<b>14</b></span></div><div class="ev"><span>19:30</span><b>Dinner with Lea &amp; Marko</b></div><div class="ev v"><span>21:45</span><b>Walk home along the river</b></div></div>
           </a>
-
-          <a class="featureCard" href="features/couple-expense-tracker.html" data-feature="shared_finances" data-cta-location="homepage_feature_grid">
-            <div class="featureIconWrap featureIconOrange">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-            </div>
-            <h3>Shared Finances</h3>
-            <p>Track shared expenses and budgets together. Full transparency, zero confusion.</p>
+          <a class="field fieldMoney" href="features/couple-expense-tracker.html" data-feature="shared_finances" data-cta-location="homepage_feature_grid">
+            <div><h3>Shared Finances</h3><p>Track shared expenses and budgets together. Full transparency, zero confusion.</p></div>
+            <div class="snip" aria-hidden="true"><p class="owed">Alex owes Mia <b>$28.15</b></p><ul><li><span class="who" style="margin:0">M</span>Weekly shop<span class="sum">$64.20</span></li><li><span class="who a" style="margin:0">A</span>Petrol<span class="sum">$52.00</span></li></ul></div>
+          </a>
+          <a class="field fieldSync" href="features/weekly-relationship-check-in.html" data-feature="weekly_sync" data-cta-location="homepage_preview">
+            <div><h3>Weekly Sync</h3><p>A small weekly relationship check-in for two.</p></div>
+            <div class="snipBare" aria-hidden="true"><p class="promise"><small>Your promise this week</small>One phone-free dinner</p><div class="pair"><svg viewBox="-64 -170 128 182" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><path d="M-16 -80 Q -11 -87 -6 -80 M6 -80 Q 11 -87 16 -80" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/></g><g transform="rotate(95 -36 -60)"><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></svg><svg viewBox="-64 -170 128 182" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><path d="M-16 -80 Q -11 -87 -6 -80 M6 -80 Q 11 -87 16 -80" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g transform="rotate(-95 36 -60)"><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></svg></div></div>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- Comparison Section -->
-    <section class="comparison" id="comparison">
-      <div class="featuresContainer">
-        <div class="sectionHeader">
-          <h2>Why Couples Choose Tandem</h2>
-          <p>One app instead of juggling four</p>
-        </div>
+    <section class="band talk" id="how-it-works">
+      <div class="inner">
+        <h2>A shared rhythm that fits real life</h2>
+        <p class="bandLead">Small actions that keep both of you informed, involved, and connected.</p>
+        <p class="lanes" aria-hidden="true"><span class="you">What you do</span><span class="partner">What your partner sees</span></p>
+        <ul class="exchanges">
+          <li class="exchange"><div class="said"><h3>Add a grocery list</h3></div><div class="heard"><p>One partner adds items to the shared todo. The other sees them instantly — no reminders needed.</p></div></li>
+          <li class="exchange"><div class="said"><h3>Schedule date night</h3></div><div class="heard"><p>Add an event to the shared calendar. Your partner's calendar updates in real time.</p></div></li>
+          <li class="exchange"><div class="said"><h3>Split the rent</h3></div><div class="heard"><p>Log a shared expense. Both of you see the balance update — full transparency, zero arguments.</p></div></li>
+        </ul>
+      </div>
+    </section>
 
-        <div class="comparisonTable">
-          <div class="compRow compHeader">
-            <div class="compFeature"></div>
-            <div class="compApp compHighlight">Tandem</div>
-            <div class="compApp">Google Cal</div>
-            <div class="compApp">Splitwise</div>
-            <div class="compApp">Notion</div>
-          </div>
-          <div class="compRow">
-            <div class="compFeature">Shared Todos</div>
-            <div class="compApp compHighlight"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-            <div class="compApp"><span class="checkPartial">~</span></div>
-          </div>
-          <div class="compRow">
-            <div class="compFeature">Shared Calendar</div>
-            <div class="compApp compHighlight"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-            <div class="compApp"><span class="checkPartial">~</span></div>
-          </div>
-          <div class="compRow">
-            <div class="compFeature">Shared Budget</div>
-            <div class="compApp compHighlight"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-            <div class="compApp"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-          </div>
-          <div class="compRow">
-            <div class="compFeature">Real-Time Sync</div>
-            <div class="compApp compHighlight"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkPartial">~</span></div>
-            <div class="compApp"><span class="checkPartial">~</span></div>
-          </div>
-          <div class="compRow">
-            <div class="compFeature">Built for Couples</div>
-            <div class="compApp compHighlight"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-          </div>
-          <div class="compRow">
-            <div class="compFeature">Mobile-First</div>
-            <div class="compApp compHighlight"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkYes">&#10003;</span></div>
-            <div class="compApp"><span class="checkNo">&#10007;</span></div>
-          </div>
+    <section class="band" id="comparison">
+      <div class="inner">
+        <h2>Why Couples Choose Tandem</h2>
+        <p class="bandLead">One app instead of juggling four</p>
+        <div class="compare" tabindex="0" role="region" aria-label="Comparison of Tandem, Google Calendar, Splitwise and Notion">
+          <table>
+            <thead><tr><td></td><th scope="col" class="us">Tandem</th><th scope="col">Google Cal</th><th scope="col">Splitwise</th><th scope="col">Notion</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Shared Todos</th><td class="us"><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td><td><span class="some">partly</span></td></tr>
+              <tr><th scope="row">Shared Calendar</th><td class="us"><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td><td><span class="some">partly</span></td></tr>
+              <tr><th scope="row">Shared Budget</th><td class="us"><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td></tr>
+              <tr><th scope="row">Real-Time Sync</th><td class="us"><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="some">partly</span></td><td><span class="some">partly</span></td></tr>
+              <tr><th scope="row">Built for Couples</th><td class="us"><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td></tr>
+              <tr><th scope="row">Mobile-First</th><td class="us"><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="yes" role="img" aria-label="Yes">&#10003;</span></td><td><span class="no" role="img" aria-label="No">&#10007;</span></td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- How It Works Section -->
-    <section class="howItWorks" id="how-it-works">
-      <div class="featuresContainer">
-        <div class="sectionHeader">
-          <h2>A shared rhythm that fits real life</h2>
-          <p>Small actions that keep both of you informed, involved, and connected.</p>
-        </div>
-
-        <div class="benefitsGrid">
-          <div class="benefitItem">
-            <div class="benefitNumber">1</div>
-            <h3>Add a grocery list</h3>
-            <p>One partner adds items to the shared todo. The other sees them instantly — no reminders needed.</p>
-          </div>
-
-          <div class="benefitItem">
-            <div class="benefitNumber">2</div>
-            <h3>Schedule date night</h3>
-            <p>Add an event to the shared calendar. Your partner's calendar updates in real time.</p>
-          </div>
-
-          <div class="benefitItem">
-            <div class="benefitNumber">3</div>
-            <h3>Split the rent</h3>
-            <p>Log a shared expense. Both of you see the balance update — full transparency, zero arguments.</p>
-          </div>
+    <section class="band shotsBand">
+      <div class="inner">
+        <h2>See Tandem in Action</h2>
+        <div class="shots">
+          <figure><picture><source srcset="assets/tandem-home-v230.webp" type="image/webp" /><img src="assets/tandem-home-v230.png" alt="Tandem home screen with a couple's shared priorities and recent activity" width="1179" height="2556" loading="lazy" decoding="async" /></picture><figcaption>Your day together</figcaption></figure>
+          <figure><picture><source srcset="assets/tandem-weekly-sync-v230.webp" type="image/webp" /><img src="assets/tandem-weekly-sync-v230.png" alt="Tandem Weekly Sync with a shared promise, mood and reflection prompts" width="1179" height="2556" loading="lazy" decoding="async" /></picture><figcaption><a href="features/weekly-relationship-check-in.html" data-feature="weekly_sync" data-cta-location="homepage_preview">Weekly Sync</a></figcaption></figure>
+          <figure><picture><source srcset="assets/tandem-calendar-v230.webp" type="image/webp" /><img src="assets/tandem-calendar-v230.png" alt="Tandem shared calendar showing Mia and Alex's dinner plan" width="1179" height="2556" loading="lazy" decoding="async" /></picture><figcaption>Shared calendar</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- App Preview Section -->
-    <section class="appPreview">
-      <div class="featuresContainer">
-        <div class="sectionHeader">
-          <h2>See Tandem in Action</h2>
-        </div>
-
-        <div class="previewGrid">
-          <div class="previewPhone">
-            <div class="phoneMock">
-              <picture>
-                <source srcset="assets/tandem-home-v230.webp" type="image/webp" />
-                <img src="assets/tandem-home-v230.png" alt="Tandem home screen with a couple's shared priorities and recent activity" class="previewImage" loading="lazy" decoding="async" width="1179" height="2556" />
-              </picture>
-            </div>
-            <p class="previewLabel">Your day together</p>
-          </div>
-          <div class="previewPhone">
-            <div class="phoneMock">
-              <picture>
-                <source srcset="assets/tandem-weekly-sync-v230.webp" type="image/webp" />
-                <img src="assets/tandem-weekly-sync-v230.png" alt="Tandem Weekly Sync with a shared promise, mood and reflection prompts" class="previewImage" loading="lazy" decoding="async" width="1179" height="2556" />
-              </picture>
-            </div>
-            <p class="previewLabel"><a href="features/weekly-relationship-check-in.html" data-feature="weekly_sync" data-cta-location="homepage_preview">Weekly Sync</a></p>
-          </div>
-          <div class="previewPhone">
-            <div class="phoneMock">
-              <picture>
-                <source srcset="assets/tandem-calendar-v230.webp" type="image/webp" />
-                <img src="assets/tandem-calendar-v230.png" alt="Tandem shared calendar showing Mia and Alex's dinner plan" class="previewImage" loading="lazy" decoding="async" width="1179" height="2556" />
-              </picture>
-            </div>
-            <p class="previewLabel">Shared calendar</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Trust Section -->
-    <section class="trust" id="privacy">
-      <div class="featuresContainer trustInner">
-        <div class="trustIntro">
-          <span class="trustEyebrow">Designed for your private life</span>
+    <section class="band private" id="privacy">
+      <div class="inner privateGrid">
+        <div>
           <h2>Your shared space belongs to the two of you.</h2>
-          <p>Tandem uses established infrastructure for account security and syncing, collects only the data needed to run and improve the app, and never sells your personal information.</p>
-          <a class="trustLink" href="privacy.html">Read our privacy policy <span aria-hidden="true">→</span></a>
+          <p class="bandLead">Tandem uses established infrastructure for account security and syncing, collects only the data needed to run and improve the app, and never sells your personal information.</p>
+          <p class="bandLead"><a href="privacy.html">Read our privacy policy</a></p>
         </div>
-        <div class="trustGrid">
-          <article class="trustCard">
-            <div class="trustIcon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
-            </div>
-            <h3>Private by design</h3>
-            <p>Your couple content is connected to your accounts and shared with your paired partner.</p>
-          </article>
-          <article class="trustCard">
-            <div class="trustIcon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-2.9 8-7 10-4.1-2-7-5.4-7-10V6l7-3z"/><path d="m9 12 2 2 4-4"/></svg>
-            </div>
-            <h3>Trusted infrastructure</h3>
-            <p>Authentication, database storage, and syncing are powered by Supabase.</p>
-          </article>
-          <article class="trustCard">
-            <div class="trustIcon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16"/><path d="M9 3h6l1 4H8l1-4z"/><path d="m7 10 1 9h8l1-9"/></svg>
-            </div>
-            <h3>Your account, your choice</h3>
-            <p>You can request access, correction, export, or deletion of your personal data.</p>
-          </article>
+        <dl>
+          <dt>Private by design</dt><dd>Your couple content is connected to your accounts and shared with your paired partner.</dd>
+          <dt>Trusted infrastructure</dt><dd>Authentication, database storage, and syncing are powered by Supabase.</dd>
+          <dt>Your account, your choice</dt><dd>You can request access, correction, export, or deletion of your personal data.</dd>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="inner">
+        <h2>Loved by Couples</h2>
+        <p class="bandLead">What early users say about Tandem</p>
+        <div class="reviews">
+          <figure><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"Great app for busy couples, really helped organize daily tasks, minimized number of unnecessary fights"</blockquote><figcaption>coho16, App Store</figcaption></figure>
+          <figure><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"It really helps with organizing the day to day life of a couple while being user-friendly. I'd definitely recommend this app."</blockquote><figcaption>V1dav, App Store</figcaption></figure>
+          <figure><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>"This app changed my relationship for the better! We just recently moved in together and are figuring out how to spread chores and bills — the todos are a huge help."</blockquote><figcaption>Peroo12, App Store</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section class="testimonials">
-      <div class="featuresContainer">
-        <div class="sectionHeader">
-          <h2>Loved by Couples</h2>
-          <p>What early users say about Tandem</p>
+    <section class="band readBand">
+      <div class="inner">
+        <h2>Planning Guides for Couples</h2>
+        <p class="bandLead">Actionable frameworks to plan and organize your life together.</p>
+        <div class="readGrid">
+          <article><h3><a href="guides/relationship-planning-system.html">How to Build a Relationship Planning System</a></h3><p>A simple structure for shared priorities, weekly planning, and ownership without constant reminders.</p></article>
+          <article><h3><a href="guides/weekly-relationship-check-in-questions.html">50 Weekly Relationship Check-In Questions</a></h3><p>A practical question bank and 20-minute ritual that turns reflection into one shared promise for the week.</p></article>
         </div>
-
-        <div class="testimonialGrid">
-          <div class="testimonialCard">
-            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <p class="testimonialText">"Great app for busy couples, really helped organize daily tasks, minimized number of unnecessary fights"</p>
-            <p class="testimonialAuthor">coho16 &middot; App Store</p>
-          </div>
-
-          <div class="testimonialCard">
-            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <p class="testimonialText">"It really helps with organizing the day to day life of a couple while being user-friendly. I'd definitely recommend this app."</p>
-            <p class="testimonialAuthor">V1dav &middot; App Store</p>
-          </div>
-
-          <div class="testimonialCard">
-            <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-            <p class="testimonialText">"This app changed my relationship for the better! We just recently moved in together and are figuring out how to spread chores and bills — the todos are a huge help."</p>
-            <p class="testimonialAuthor">Peroo12 &middot; App Store</p>
-          </div>
-        </div>
+        <p class="readMore">Also read: <a href="guides/best-shared-todo-list-apps-for-couples.html">Shared To-Do Apps</a>, <a href="guides/couples-chore-chart-template.html">Couples Chore Chart</a>, <a href="guides/weekly-couple-planning-meeting.html">Weekly Planning Meeting</a> and <a href="guides/how-to-split-expenses-as-a-couple.html">How to Split Expenses</a>.<br /><a href="guides/">View all guides</a></p>
       </div>
     </section>
 
-    <!-- Guides Teaser -->
-    <section class="guidesTeaser">
-      <div class="featuresContainer">
-        <div class="sectionHeader">
-          <h2>Planning Guides for Couples</h2>
-          <p>Actionable frameworks to plan and organize your life together.</p>
-        </div>
-        <div class="guidesGrid">
-          <article class="guideCard">
-            <h3><a href="guides/relationship-planning-system.html">How to Build a Relationship Planning System</a></h3>
-            <p>A simple structure for shared priorities, weekly planning, and ownership without constant reminders.</p>
-            <a class="guideLink" href="guides/relationship-planning-system.html">Read guide</a>
-          </article>
-          <article class="guideCard">
-            <h3><a href="guides/weekly-relationship-check-in-questions.html">50 Weekly Relationship Check-In Questions</a></h3>
-            <p>A practical question bank and 20-minute ritual that turns reflection into one shared promise for the week.</p>
-            <a class="guideLink" href="guides/weekly-relationship-check-in-questions.html">Read guide</a>
-          </article>
-        </div>
-        <p class="guidesAll">Also read: <a href="guides/best-shared-todo-list-apps-for-couples.html">Shared To-Do Apps</a> &middot; <a href="guides/couples-chore-chart-template.html">Couples Chore Chart</a> &middot; <a href="guides/weekly-couple-planning-meeting.html">Weekly Planning Meeting</a> &middot; <a href="guides/how-to-split-expenses-as-a-couple.html">How to Split Expenses</a></p>
-        <p class="guidesAll"><a href="guides/">View all guides</a></p>
-      </div>
-    </section>
-
-    <!-- FAQ Section -->
-    <section class="faq" id="faq">
-      <div class="featuresContainer">
-        <div class="sectionHeader">
-          <h2>Frequently Asked Questions</h2>
-        </div>
-
-        <div class="faqList">
+    <section class="band" id="faq">
+      <div class="inner faqGrid">
+        <h2>Frequently Asked Questions</h2>
+        <div>
           <details class="faqItem">
             <summary>Is Tandem free?</summary>
             <p>Yes. Tandem is currently free to download and use, including shared tasks, calendars, expenses, routines, and Weekly Sync.</p>
@@ -485,61 +326,47 @@
       </div>
     </section>
 
-    <!-- Download CTA Section -->
-    <section class="downloadCta" id="download">
-      <div class="featuresContainer">
-        <div class="ctaContent">
+    <section class="finalCta" id="download">
+      <div class="finalInner">
+        <div class="finalCopy">
           <h2>Make everyday life feel lighter.</h2>
           <p>Invite your partner and create your shared space in a few minutes.</p>
-          <div class="downloadButtons downloadButtonsLarge">
-            <a class="btn btnPrimary" data-platform="ios" data-cta-location="final_cta" href="https://apps.apple.com/us/app/tandem-for-couples/id6758865751">
-              <svg width="18" height="18" viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
-              Download on App Store
-            </a>
-            <a class="btn btnSecondary" data-platform="android" data-cta-location="final_cta" href="https://play.google.com/store/apps/details?id=com.thebrunix.tandem">
-              <svg width="18" height="18" viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
-              Get it on Google Play
-            </a>
+          <div class="downloadButtons">
+            <a class="btn" data-platform="ios" data-cta-location="final_cta" href="https://apps.apple.com/us/app/tandem-for-couples/id6758865751"><svg width="18" height="18" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>Download on App Store</a>
+            <a class="btn btnSecondary" data-platform="android" data-cta-location="final_cta" href="https://play.google.com/store/apps/details?id=com.thebrunix.tandem"><svg width="18" height="18" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>Get it on Google Play</a>
           </div>
         </div>
+        <div class="pair"><svg viewBox="-64 -170 128 182" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-7" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="15" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></svg><svg viewBox="-64 -170 128 182" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-15" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="7" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></svg></div>
       </div>
     </section>
+  </main>
 
-    <footer class="footer">
-      <span>&copy; <span id="year"></span> Tandem</span>
-      <div class="footerSocials">
-        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        </a>
-        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg>
-        </a>
-      </div>
-      <nav class="footerNav">
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
         <a href="features/">Features</a>
-        <span class="separator">&middot;</span>
         <a href="guides/">Guides</a>
-        <span class="separator">&middot;</span>
         <a href="about.html">About</a>
-        <span class="separator">&middot;</span>
         <a href="support.html">Support</a>
-        <span class="separator">&middot;</span>
         <a href="privacy.html">Privacy Policy</a>
-        <span class="separator">&middot;</span>
         <a href="terms.html">Terms of Service</a>
       </nav>
-    </footer>
-  </div>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
 
   <aside class="mobileDownloadBar" id="mobileDownloadBar" aria-label="Download Tandem">
-    <div>
-      <strong>Tandem</strong>
-      <span>Plan life together</span>
-    </div>
-    <a class="btn btnPrimary" id="mobileDownloadLink" data-cta-location="sticky" href="#download">Get Tandem</a>
+    <div><strong>Tandem</strong><span>Plan life together</span></div>
+    <a class="btn" id="mobileDownloadLink" data-cta-location="sticky" href="#download">Get Tandem</a>
   </aside>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="beanYou"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><path d="M-16 -80 Q -11 -87 -6 -80 M6 -80 Q 11 -87 16 -80" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/></g><g transform="rotate(95 -36 -60)"><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g><g id="beanPartner"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><path d="M-16 -80 Q -11 -87 -6 -80 M6 -80 Q 11 -87 16 -80" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g transform="rotate(-95 36 -60)"><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></defs></svg>
 
   <script src="js/analytics.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/phone.js"></script>
 </body>
 </html>

@@ -21,7 +21,8 @@
   <meta name="twitter:image" content="https://tandem-app.eu/assets/finance-preview.png" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="stylesheet" href="../css/guides.css" />
+  <link rel="preload" href="../assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/site.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -107,29 +108,43 @@
   </script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="../index.html">
-        <img src="../assets/tandem-logo-200.png" alt="Tandem couples organizer app logo" />
+        <img src="../assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
         <span>Tandem</span>
       </a>
-      <nav class="topnav" aria-label="Guide navigation">
-        <a href="index.html">All Guides</a>
-        <a href="../index.html">Home</a>
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
+        <a href="../features/">Features</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="../index.html#download">Download</a>
       </nav>
-    </header>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="pageWash">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../index.html">Home</a> / <a href="index.html">Guides</a> / <span>How to Organize Your Household as a Couple</span>
     </nav>
-
-    <section class="hero">
-      <p class="kicker">Household management</p>
+      <section class="hero">
+        <p class="kicker">Household management</p>
       <h1>How to Organize Your Household as a Couple: A Complete System</h1>
       <p class="lead">Running a household involves hundreds of recurring tasks, and most of them are invisible. Without a shared system, one partner ends up carrying the mental load while the other genuinely believes everything is fine. This guide gives you a complete framework — the 4-Zone Household System — to make all household work visible, assign clear ownership, and keep things running without resentment.</p>
       <p class="byline">Published by the Tandem team · <a href="../about.html#editorial">How we review</a></p>
-    </section>
+        <svg class="heroBeans" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg>
+      </section>
+    </div>
+  </div>
 
-    <main>
+  <div class="page">
+    <div class="withToc">
+      <main class="article" id="main">
 
       <p>Here is a pattern that plays out in nearly every cohabiting relationship: both partners believe they are doing their fair share. Both feel slightly underappreciated. Neither has a clear picture of everything the household actually requires. And then, one evening, a small trigger — an overflowing trash can, an unpaid bill, a forgotten appointment — sets off an argument that is not really about the trash, the bill, or the appointment. It is about the feeling that one person is managing everything while the other just coasts.</p>
 
@@ -138,7 +153,7 @@
       <p>This guide walks you through a complete household organization system. By the end, you will have a framework for categorizing every task, a process for assigning ownership, agreed-upon standards for completion, and a weekly rhythm to keep it all working. The goal is not perfection — it is a shared, transparent system that prevents the slow buildup of resentment that erodes so many relationships.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Why household organization breaks down for couples</h2>
+      <h2 id="why-household-organization-breaks-down-for-couples">Why household organization breaks down for couples</h2>
 
       <p>Household organization fails when the work is invisible, the expectations are unspoken, and the standards are mismatched. Understanding these three root causes is the first step to fixing them.</p>
 
@@ -164,7 +179,7 @@
       <div class="tip">The root cause of most household conflict is not that one partner is irresponsible. It is that the system is invisible. Making the work visible, the ownership explicit, and the standards shared solves the majority of the problem.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The 4-Zone Household System</h2>
+      <h2 id="the-4-zone-household-system">The 4-Zone Household System</h2>
 
       <p>The 4-Zone Household System is a framework that organizes all household work into four distinct categories: Cleaning, Admin, Errands, and Maintenance. Each zone gets a single owner who is responsible for everything within it, including the planning and tracking — not just the execution.</p>
 
@@ -252,7 +267,7 @@
       <div class="tip">The 4-Zone Household System works because it accounts for everything — not just the chores you can see. When both partners can look at all four zones and clearly see who owns what, the "I do everything around here" argument becomes impossible. The data is right there.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How to do a full household task inventory</h2>
+      <h2 id="how-to-do-a-full-household-task-inventory">How to do a full household task inventory</h2>
 
       <p>A task inventory is the foundation of any household organization system. You cannot divide work fairly if you do not know what all the work is, and most couples undercount their household tasks by 30 to 50 percent because they forget invisible labor.</p>
 
@@ -287,7 +302,7 @@
       <div class="tip">The act of building this inventory together is often the most valuable part of the entire process. Many partners are genuinely shocked to see how much invisible work the other person carries. This moment of recognition — not guilt, not blame, just genuine understanding — is what makes the rest of the system work.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Assigning ownership: who does what and why</h2>
+      <h2 id="assigning-ownership-who-does-what-and-why">Assigning ownership: who does what and why</h2>
 
       <p>Every task in your inventory needs a single owner — one person who is responsible for making sure it gets done. Shared ownership ("we both do it") means neither partner is accountable, and the task defaults to whoever cares more or notices first.</p>
 
@@ -318,7 +333,7 @@
       <div class="tip">The goal of assigning ownership is not to create a rigid contract. It is to establish a clear default so that no task exists in the ambiguous gray zone where both partners assume the other will handle it. Defaults can always be adjusted — but they must exist.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Setting completion standards</h2>
+      <h2 id="setting-completion-standards">Setting completion standards</h2>
 
       <p>One of the most common household arguments has nothing to do with who does the work. It is about what "done" means. Agreeing on explicit completion standards prevents the frustrating cycle of one partner doing a task and the other silently redoing it.</p>
 
@@ -339,7 +354,7 @@
       <p>Two guidelines make this process work. First, meet in the middle. The standard should not be one partner's ideal — it should be a shared definition that both can live with. Second, once the standard is agreed upon, respect it. If your partner completes a task to the agreed standard but not to your personal standard, that task is done. Redoing it sends the message that their effort is not good enough, and over time they will stop trying.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The weekly household sync</h2>
+      <h2 id="the-weekly-household-sync">The weekly household sync</h2>
 
       <p>A 10-minute weekly sync is the single most important habit for keeping your household organization system alive. Without regular check-ins, any system drifts back to old patterns within four to six weeks.</p>
 
@@ -364,7 +379,7 @@
       <div class="tip">The weekly sync works best when it is attached to something pleasant. Do it over coffee on Sunday morning, or after a relaxed dinner on Wednesday evening. If it feels like a chore itself, it will be the first thing you skip — and skipping the sync is the first domino that topples the whole system.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Tools and systems that help</h2>
+      <h2 id="tools-and-systems-that-help">Tools and systems that help</h2>
 
       <p>The right tools reduce the friction of household organization by making tasks visible, shareable, and trackable without requiring either partner to hold everything in their head. The best tool is whatever both partners will actually use consistently.</p>
 
@@ -389,7 +404,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Handling the mental load</h2>
+      <h2 id="handling-the-mental-load">Handling the mental load</h2>
 
       <p>The mental load is the continuous background work of noticing, planning, deciding, tracking, and remembering everything that keeps a household running. It is the most exhausting part of household management, and it is the part most likely to be invisible, unacknowledged, and unfairly distributed.</p>
 
@@ -417,7 +432,7 @@
       <div class="tip">The real test of whether you have shared the mental load is this: can the partner who used to carry it go away for a week without preparing a single instruction, handoff note, or checklist — and trust that the household will run? If the answer is yes, the mental load is genuinely shared. If the answer is no, one partner is still the manager.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>What to do when the system is not working</h2>
+      <h2 id="what-to-do-when-the-system-is-not">What to do when the system is not working</h2>
 
       <p>Every household organization system needs periodic maintenance. If your system is showing cracks, that does not mean it failed — it means it needs adjusting. The only real failure is not adjusting.</p>
 
@@ -452,7 +467,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How Tandem helps you organize your household</h2>
+      <h2 id="how-tandem-helps-you-organize-your-household">How Tandem helps you organize your household</h2>
 
       <p>Tandem is designed for couples who want to run their household as a team. It provides the shared infrastructure that makes the 4-Zone Household System practical and sustainable.</p>
 
@@ -469,7 +484,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
         <section class="card">
           <h3>What is the best system for organizing a household as a couple?</h3>
@@ -504,7 +519,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="related">
-        <h2>Related guides</h2>
+        <h2 id="related-guides">Related guides</h2>
         <ul>
           <li><a href="how-to-divide-chores-as-a-couple.html">How to Divide Household Chores Fairly as a Couple</a></li>
           <li><a href="weekly-couple-planning-meeting.html">Weekly Couple Planning Meeting (30-Minute Template)</a></li>
@@ -516,13 +531,46 @@
           <li><a href="couple-budget-planning.html">Couple Budget Planning Guide</a></li>
         </ul>
       </section>
-
-    </main>
-
-    <footer class="footer">
-      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a>
-    </footer>
+      </main>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#why-household-organization-breaks-down-for-couples">Why household organization breaks down for couples</a></li>
+          <li><a href="#the-4-zone-household-system">The 4-Zone Household System</a></li>
+          <li><a href="#how-to-do-a-full-household-task-inventory">How to do a full household task inventory</a></li>
+          <li><a href="#assigning-ownership-who-does-what-and-why">Assigning ownership: who does what and why</a></li>
+          <li><a href="#setting-completion-standards">Setting completion standards</a></li>
+          <li><a href="#the-weekly-household-sync">The weekly household sync</a></li>
+          <li><a href="#tools-and-systems-that-help">Tools and systems that help</a></li>
+          <li><a href="#handling-the-mental-load">Handling the mental load</a></li>
+          <li><a href="#what-to-do-when-the-system-is-not">What to do when the system is not working</a></li>
+          <li><a href="#how-tandem-helps-you-organize-your-household">How Tandem helps you organize your household</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#related-guides">Related guides</a></li>
+        </ol>
+      </nav>
+    </div>
   </div>
+
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
+        <a href="../features/">Features</a>
+        <a href="../guides/">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+      </nav>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
   <script src="../js/analytics.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

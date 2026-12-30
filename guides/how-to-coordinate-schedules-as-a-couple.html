@@ -21,7 +21,8 @@
   <meta name="twitter:image" content="https://tandem-app.eu/assets/finance-preview.png" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="stylesheet" href="../css/guides.css" />
+  <link rel="preload" href="../assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/site.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -104,29 +105,43 @@
   </script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="../index.html">
-        <img src="../assets/tandem-logo-200.png" alt="Tandem couples organizer app logo" />
+        <img src="../assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
         <span>Tandem</span>
       </a>
-      <nav class="topnav" aria-label="Guide navigation">
-        <a href="index.html">All Guides</a>
-        <a href="../index.html">Home</a>
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
+        <a href="../features/">Features</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="../index.html#download">Download</a>
       </nav>
-    </header>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="pageWash">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../index.html">Home</a> / <a href="index.html">Guides</a> / <span>How to Coordinate Schedules as a Couple</span>
     </nav>
-
-    <section class="hero">
-      <p class="kicker">Schedule coordination</p>
+      <section class="hero">
+        <p class="kicker">Schedule coordination</p>
       <h1>How to Coordinate Schedules as a Couple When You're Both Busy</h1>
       <p class="lead">You are not bad at relationships. You are bad at logistics. When two busy lives collide without a system, you end up as roommates who share a bed but never actually connect. The fix is not "more time together" — it is better use of the time you already have.</p>
       <p class="byline">Published by the Tandem team · <a href="../about.html#editorial">How we review</a></p>
-    </section>
+        <svg class="heroBeans" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg>
+      </section>
+    </div>
+  </div>
 
-    <main>
+  <div class="page">
+    <div class="withToc">
+      <main class="article" id="main">
 
       <p>The modern couple faces a scheduling problem that previous generations did not have. Both partners work. Both have social lives, hobbies, and personal commitments. Add in commutes, work travel, side projects, and the basic labor of running a household, and suddenly there is no time left for the relationship itself.</p>
 
@@ -135,7 +150,7 @@
       <p>This guide gives you a system for coordinating busy schedules, protecting quality time, and staying connected even when your calendars look like a game of Tetris. It is not about finding more hours. It is about being deliberate with the hours you have.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Why busy couples drift apart</h2>
+      <h2 id="why-busy-couples-drift-apart">Why busy couples drift apart</h2>
 
       <p><strong>Busy couples drift apart not because of one dramatic event, but because of a hundred small failures to connect repeated week after week.</strong> The root cause is almost always a prioritization problem — relationship time gets whatever is left after work, errands, and social plans, which usually means nothing at all.</p>
 
@@ -161,7 +176,7 @@
       <div class="tip">The feeling of "we never have time" is almost always a prioritization problem, not a time problem. Most couples have 30-40 hours of shared awake time per week. The question is not whether the time exists — it is whether you are using it intentionally.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 1: map your actual schedules</h2>
+      <h2 id="step-1-map-your-actual-schedules">Step 1: map your actual schedules</h2>
 
       <p><strong>Write out a typical week for each partner, hour by hour, then overlay them to find every shared window.</strong> Most couples discover they have more overlap than they thought — the problem is not a lack of time but a failure to see where it already exists.</p>
 
@@ -192,7 +207,7 @@
       <div class="tip">Do the schedule mapping exercise together, on paper or a whiteboard. Seeing both weeks visually side by side is far more powerful than talking about it abstractly. Keep the map somewhere visible for the first few weeks until the patterns become habit.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 2: set anchor routines</h2>
+      <h2 id="step-2-set-anchor-routines">Step 2: set anchor routines</h2>
 
       <p><strong>Pick two or three short, daily rituals you do together no matter how busy the day gets.</strong> These 10-to-20-minute touchpoints — morning coffee, a shared meal, a bedtime wind-down — prevent the feeling of drifting apart even during the most hectic weeks.</p>
 
@@ -228,7 +243,7 @@
       <div class="tip">The first few days of a new routine feel forced. That is normal. Push through two weeks before deciding if it works. Most couples who stick with anchor routines for 14 days report that they feel genuinely different — more connected, less lonely, even when the rest of the schedule has not changed.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 3: the weekly schedule sync</h2>
+      <h2 id="step-3-the-weekly-schedule-sync">Step 3: the weekly schedule sync</h2>
 
       <p><strong>Spend five to ten minutes every Sunday evening walking through the week ahead together.</strong> This single habit eliminates scheduling surprises, ensures quality time actually gets planned, and gives both partners equal say in how the week is structured.</p>
 
@@ -265,7 +280,7 @@
       <p>If you already do a <a href="weekly-couple-planning-meeting.html">weekly couple planning meeting</a>, the schedule sync is the first five minutes of that meeting. If you do not have a planning meeting yet, the schedule sync is the easiest place to start.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 4: protect relationship time first</h2>
+      <h2 id="step-4-protect-relationship-time-first">Step 4: protect relationship time first</h2>
 
       <p><strong>Schedule relationship time before anything else — treat it as fixed, not as whatever is left over after work and social obligations.</strong> Block date night and shared downtime on the calendar first, then fit other commitments around them.</p>
 
@@ -303,7 +318,7 @@
       <div class="tip">If protecting an entire evening feels impossible right now, start with 30 minutes. Thirty focused minutes, every day, with no phones and no logistics talk. That is 3.5 hours per week of real connection — more than most couples get in a month of "hanging out."</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>When schedules are mismatched</h2>
+      <h2 id="when-schedules-are-mismatched">When schedules are mismatched</h2>
 
       <p><strong>Opposite or mismatched schedules require deliberate handoff rituals, protected shared days off, and asynchronous coordination tools.</strong> The key is to make every overlapping minute count rather than mourning the hours you are apart.</p>
 
@@ -345,7 +360,7 @@
       <div class="tip">Mismatched schedules are harder, but they can actually strengthen a relationship if handled well. Couples who actively coordinate across difficult schedules tend to be more intentional, more appreciative of shared time, and less prone to taking each other for granted. The difficulty forces deliberateness — and deliberateness is what keeps relationships healthy.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How to stop feeling like roommates</h2>
+      <h2 id="how-to-stop-feeling-like-roommates">How to stop feeling like roommates</h2>
 
       <p><strong>The roommate feeling is a scheduling problem disguised as an emotional one — fix it by separating logistics from connection time and reintroducing intentional, phone-free moments together.</strong> Even 20 minutes of real presence each day can transform the dynamic from cohabitation to partnership.</p>
 
@@ -375,7 +390,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Common mistakes couples make with scheduling</h2>
+      <h2 id="common-mistakes-couples-make-with-scheduling">Common mistakes couples make with scheduling</h2>
 
       <p><strong>The most common scheduling mistakes are over-scheduling, competing over who is busier, and saying yes to everything except each other.</strong> Recognizing these patterns early prevents them from eroding your connection.</p>
 
@@ -405,7 +420,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How Tandem helps you stay coordinated</h2>
+      <h2 id="how-tandem-helps-you-stay-coordinated">How Tandem helps you stay coordinated</h2>
 
       <p><strong>Tandem gives couples a single shared space for calendars, to-do lists, and expense tracking — so coordination happens in the background, not during your quality time.</strong> Instead of juggling separate tools and group chats, everything lives in one app both partners can see.</p>
 
@@ -424,7 +439,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
         <section class="card">
           <h3>How do couples coordinate busy schedules?</h3>
@@ -459,7 +474,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="related">
-        <h2>Related guides</h2>
+        <h2 id="related-guides">Related guides</h2>
         <ul>
           <li><a href="shared-calendar-for-couples.html">Shared Calendar for Couples: Best Setup and Rules</a></li>
           <li><a href="weekly-couple-planning-meeting.html">Weekly Couple Planning Meeting (30-Minute Template)</a></li>
@@ -477,13 +492,45 @@
           <li><a href="tandem-vs-notion-for-couples.html">Tandem vs Notion for Couples Planning</a></li>
         </ul>
       </section>
-
-    </main>
-
-    <footer class="footer">
-      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a>
-    </footer>
+      </main>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#why-busy-couples-drift-apart">Why busy couples drift apart</a></li>
+          <li><a href="#step-1-map-your-actual-schedules">Step 1: map your actual schedules</a></li>
+          <li><a href="#step-2-set-anchor-routines">Step 2: set anchor routines</a></li>
+          <li><a href="#step-3-the-weekly-schedule-sync">Step 3: the weekly schedule sync</a></li>
+          <li><a href="#step-4-protect-relationship-time-first">Step 4: protect relationship time first</a></li>
+          <li><a href="#when-schedules-are-mismatched">When schedules are mismatched</a></li>
+          <li><a href="#how-to-stop-feeling-like-roommates">How to stop feeling like roommates</a></li>
+          <li><a href="#common-mistakes-couples-make-with-scheduling">Common mistakes couples make with scheduling</a></li>
+          <li><a href="#how-tandem-helps-you-stay-coordinated">How Tandem helps you stay coordinated</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#related-guides">Related guides</a></li>
+        </ol>
+      </nav>
+    </div>
   </div>
+
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
+        <a href="../features/">Features</a>
+        <a href="../guides/">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+      </nav>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
   <script src="../js/analytics.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

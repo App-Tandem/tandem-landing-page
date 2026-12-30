@@ -21,7 +21,8 @@
   <meta name="twitter:image" content="https://tandem-app.eu/assets/finance-preview.png" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="stylesheet" href="../css/guides.css" />
+  <link rel="preload" href="../assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/site.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -90,32 +91,46 @@
   </script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="../index.html">
-        <img src="../assets/tandem-logo-200.png" alt="Tandem couples organizer app logo" />
+        <img src="../assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
         <span>Tandem</span>
       </a>
-      <nav class="topnav" aria-label="Guide navigation">
-        <a href="index.html">All Guides</a>
-        <a href="../index.html">Home</a>
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
+        <a href="../features/">Features</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="../index.html#download">Download</a>
       </nav>
-    </header>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="pageWash">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../index.html">Home</a> / <a href="index.html">Guides</a> / <span>Communication Tips for Couples</span>
     </nav>
-
-    <section class="hero">
-      <p class="kicker">Relationship skills</p>
+      <section class="hero">
+        <p class="kicker">Relationship skills</p>
       <h1>Communication Tips for Couples Who Plan Together</h1>
       <p class="lead">Most couple conflicts are not about what you disagree on. They are about how you communicate the disagreement. This guide gives you a concrete framework and practical techniques to talk about plans, responsibilities, and hard topics without turning every conversation into a fight.</p>
       <p class="byline">Published by the Tandem team · <a href="../about.html#editorial">How we review</a></p>
-    </section>
+        <svg class="heroBeans" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg>
+      </section>
+    </div>
+  </div>
 
-    <main>
+  <div class="page">
+    <div class="withToc">
+      <main class="article" id="main">
 
       <!-- ═══════════════════════════════ -->
-      <h2>Why communication breaks down when couples plan together</h2>
+      <h2 id="why-communication-breaks-down-when-couples-plan-together">Why communication breaks down when couples plan together</h2>
 
       <p>Communication between partners breaks down not because of a lack of love, but because of mismatched assumptions, different communication styles, and confusion about who owns what. Understanding why it fails is the first step to fixing it.</p>
 
@@ -142,7 +157,7 @@
       <div class="tip">If you frequently find yourself saying "I should not have to ask" or "Just tell me what you need," you are dealing with a meta-work imbalance. The solution is not better asking or better mind-reading. It is a shared system where both partners can see all responsibilities.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The 4 Communication Modes for couples</h2>
+      <h2 id="the-4-communication-modes-for-couples">The 4 Communication Modes for couples</h2>
 
       <p>Every planning conversation between partners falls into one of four modes: Inform, Request, Negotiate, or Check-in. Most couple arguments happen when partners use the wrong mode or when each partner is in a different mode at the same time. Learning to identify and name these modes prevents the majority of day-to-day miscommunication.</p>
 
@@ -174,7 +189,7 @@
       </section>
 
       <section class="card">
-        <h3>Mode 4: Check-in</h3>
+        <h3>Mode 4: <span class="nb">Check-in</span></h3>
         <p><strong>Definition:</strong> A scheduled sync to review plans, responsibilities, and alignment.</p>
         <p><strong>Example:</strong> "Let us do our weekly planning meeting." "Quick check-in: where are we on the apartment search?" "Can we review the budget tonight?"</p>
         <p><strong>Purpose:</strong> To create a recurring, low-pressure space for all the other modes to happen. A check-in is not about solving one problem. It is about maintaining shared awareness across all areas of your life together.</p>
@@ -185,7 +200,7 @@
       <div class="tip"><strong>The key insight:</strong> Before you start a planning conversation, tell your partner which mode you are in. "I want to inform you about something" or "I have a request" or "I think we need to negotiate this" or "Can we do a quick check-in?" This one sentence prevents more miscommunication than any other technique in this guide.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The weekly check-in: structured communication that prevents buildup</h2>
+      <h2 id="the-weekly-check-in-structured-communication-that-prevents">The weekly <span class="nb">check-in</span>: structured communication that prevents buildup</h2>
 
       <p>A weekly check-in is the single most effective communication habit a couple can build. It prevents the slow accumulation of unspoken frustrations that eventually explode into a fight about something trivial.</p>
 
@@ -194,7 +209,7 @@
       <p>A weekly check-in gives you a dedicated, scheduled time to cover the logistics so that the rest of your week can be about actually enjoying each other's company. When both partners know that Sunday evening is planning time, neither person needs to bring up the electricity bill during dinner on Wednesday.</p>
 
       <section class="card">
-        <h3>What to cover in a weekly check-in</h3>
+        <h3>What to cover in a weekly <span class="nb">check-in</span></h3>
         <ol>
           <li><strong>Wins from last week:</strong> Start positive. What went well? What did each of you accomplish?</li>
           <li><strong>Calendar review:</strong> What is coming up? Any conflicts? Any events that need preparation?</li>
@@ -212,7 +227,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How to bring up a difficult topic</h2>
+      <h2 id="how-to-bring-up-a-difficult-topic">How to bring up a difficult topic</h2>
 
       <p>Difficult conversations go better when you choose the right time, frame the topic carefully, and separate the problem from the person. Most couples avoid hard topics because their past attempts went badly, not because the topics themselves are unsolvable.</p>
 
@@ -252,7 +267,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Communicating about money without fighting</h2>
+      <h2 id="communicating-about-money-without-fighting">Communicating about money without fighting</h2>
 
       <p>Money is the topic most likely to trigger conflict in a relationship because it is tangled up with values, security, control, and childhood experiences. You can reduce money fights significantly by creating structure around how and when you discuss finances.</p>
 
@@ -278,7 +293,7 @@
       <div class="tip">For a complete guide to managing money as a couple, including budgeting methods, expense splitting, and joint versus separate accounts, see our <a href="couple-budget-planning.html">couple budget planning guide</a>.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Communicating about chores and household tasks</h2>
+      <h2 id="communicating-about-chores-and-household-tasks">Communicating about chores and household tasks</h2>
 
       <p>Chore conflicts are rarely about the chore itself. They are about unspoken expectations, invisible labor, and the feeling of being taken for granted. The solution is making all household work visible and explicitly assigned.</p>
 
@@ -298,7 +313,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Digital communication habits: texts, shared apps, and async planning</h2>
+      <h2 id="digital-communication-habits-texts-shared-apps-and-async">Digital communication habits: texts, shared apps, and async planning</h2>
 
       <p>Modern couples communicate across multiple channels: in person, by text, via shared apps, through phone calls, and sometimes through notes left on the kitchen counter. Choosing the right channel for the right type of message prevents misunderstandings and reduces friction.</p>
 
@@ -335,7 +350,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Active listening for couples: what it actually means in practice</h2>
+      <h2 id="active-listening-for-couples-what-it-actually-means">Active listening for couples: what it actually means in practice</h2>
 
       <p>Active listening is not just repeating what your partner said back to them. It is a set of specific behaviors that demonstrate you understood both the content and the emotion behind what was communicated, and that you took it seriously.</p>
 
@@ -368,7 +383,7 @@
       <div class="tip">A practical exercise: for one week, before responding to anything your partner says about planning or logistics, start your response with a one-sentence acknowledgment of what they said. "Got it, you need me to handle pickup on Thursday" or "I hear you, the budget feels tight this month." Notice how it changes the tone of your conversations.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>When communication patterns need professional help</h2>
+      <h2 id="when-communication-patterns-need-professional-help">When communication patterns need professional help</h2>
 
       <p>Self-help guides, frameworks, and apps can solve a lot of couple communication problems, but they have limits. Some patterns are too entrenched, too painful, or too complex for a couple to untangle on their own. Recognizing when you need professional help is a sign of maturity, not failure.</p>
 
@@ -402,7 +417,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How Tandem supports better couple communication</h2>
+      <h2 id="how-tandem-supports-better-couple-communication">How Tandem supports better couple communication</h2>
 
       <p>Better communication is not just about talking more or talking differently. It is about having shared visibility into your life together so that fewer things need to be communicated verbally in the first place. Tandem is designed to reduce the communication overhead of running a shared life.</p>
 
@@ -429,7 +444,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
         <section class="card">
           <h3>What are the 4 Communication Modes for couples?</h3>
@@ -464,7 +479,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="related">
-        <h2>Related guides</h2>
+        <h2 id="related-guides">Related guides</h2>
         <ul>
           <li><a href="weekly-couple-planning-meeting.html">Weekly Couple Planning Meeting (30-Minute Template)</a></li>
           <li><a href="how-to-divide-chores-as-a-couple.html">How to Divide Household Chores Fairly as a Couple</a></li>
@@ -476,13 +491,46 @@
           <li><a href="how-to-coordinate-schedules-as-a-couple.html">How to Coordinate Schedules as a Couple</a></li>
         </ul>
       </section>
-
-    </main>
-
-    <footer class="footer">
-      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a>
-    </footer>
+      </main>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#why-communication-breaks-down-when-couples-plan-together">Why communication breaks down when couples plan together</a></li>
+          <li><a href="#the-4-communication-modes-for-couples">The 4 Communication Modes for couples</a></li>
+          <li><a href="#the-weekly-check-in-structured-communication-that-prevents">The weekly check-in: structured communication that prevents buildup</a></li>
+          <li><a href="#how-to-bring-up-a-difficult-topic">How to bring up a difficult topic</a></li>
+          <li><a href="#communicating-about-money-without-fighting">Communicating about money without fighting</a></li>
+          <li><a href="#communicating-about-chores-and-household-tasks">Communicating about chores and household tasks</a></li>
+          <li><a href="#digital-communication-habits-texts-shared-apps-and-async">Digital communication habits: texts, shared apps, and async planning</a></li>
+          <li><a href="#active-listening-for-couples-what-it-actually-means">Active listening for couples: what it actually means in practice</a></li>
+          <li><a href="#when-communication-patterns-need-professional-help">When communication patterns need professional help</a></li>
+          <li><a href="#how-tandem-supports-better-couple-communication">How Tandem supports better couple communication</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#related-guides">Related guides</a></li>
+        </ol>
+      </nav>
+    </div>
   </div>
+
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
+        <a href="../features/">Features</a>
+        <a href="../guides/">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+      </nav>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
   <script src="../js/analytics.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

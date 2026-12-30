@@ -24,7 +24,8 @@
   <meta name="twitter:image" content="https://tandem-app.eu/assets/feature-money-social.png" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="stylesheet" href="../css/guides.css" />
+  <link rel="preload" href="../assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/site.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -110,29 +111,43 @@
   </script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="../index.html">
-        <img src="../assets/tandem-logo-200.png" alt="Tandem couples organizer app logo" />
+        <img src="../assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
         <span>Tandem</span>
       </a>
-      <nav class="topnav" aria-label="Guide navigation">
-        <a href="index.html">All Guides</a>
-        <a href="../index.html">Home</a>
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
+        <a href="../features/">Features</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="../index.html#download">Download</a>
       </nav>
-    </header>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="pageWash">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../index.html">Home</a> / <a href="index.html">Guides</a> / <span>Couple Budget Planning Guide</span>
     </nav>
-
-    <section class="hero">
-      <p class="kicker">Money planning</p>
+      <section class="hero">
+        <p class="kicker">Money planning</p>
       <h1>Couple Budget Planning Guide: Build a System That Actually Works</h1>
       <p class="lead">Most couples don't have a spending problem — they have a system problem. This guide gives you a step-by-step budgeting framework covering money models, expense splits, weekly check-ins, monthly reviews, and shared savings goals.</p>
       <p class="byline">Published by the Tandem team · <a href="../about.html#editorial">How we review</a></p>
-    </section>
+        <svg class="heroBeans" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg>
+      </section>
+    </div>
+  </div>
 
-    <main>
+  <div class="page">
+    <div class="withToc">
+      <main class="article" id="main">
 
       <p>Money is the number one source of conflict in relationships. But here's the thing most people miss: couples rarely fight about money itself. They fight about expectations, assumptions, and surprises. One partner thinks splitting rent 50/50 is obviously fair. The other earns half as much and feels crushed by it. Neither is wrong — they just never talked about it.</p>
 
@@ -141,7 +156,7 @@
       <p>This guide walks you through that system in six steps. It doesn't matter if you just moved in together, have been sharing a home for years, or are planning your finances before a big life change. The framework adapts to your situation.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Why couples fight about money (and why a budget fixes it)</h2>
+      <h2 id="why-couples-fight-about-money-and-why-a">Why couples fight about money (and why a budget fixes it)</h2>
 
       <p><strong>Couples fight about money because of unspoken assumptions and a lack of shared visibility, not because one partner "spends too much."</strong> A budget replaces ambiguity with an explicit agreement about what you spend on, how you split it, and when you check in — and that alone eliminates most financial conflict.</p>
 
@@ -158,7 +173,7 @@
       <p>A budget is not a spreadsheet. It's an agreement. It answers three questions: what do we spend on, how do we split it, and when do we check in? Answer those clearly, and most money fights disappear before they start.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 1: Choose your money model</h2>
+      <h2 id="step-1-choose-your-money-model">Step 1: Choose your money model</h2>
 
       <p><strong>Decide whether you will fully share finances, partially share them, or keep them mostly separate — then document the model so both partners have the same expectations.</strong> There is no universally correct choice; the right model depends on your incomes, your comfort level with financial intimacy, and the stage of your relationship.</p>
 
@@ -188,7 +203,7 @@
       <div class="tip">Write down which model you're using and what it means in practice. "We're doing partially shared" is vague. "We each contribute 55%/45% of our income to a joint account that covers rent, utilities, groceries, and insurance" is a system.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 2: Map your shared expenses</h2>
+      <h2 id="step-2-map-your-shared-expenses">Step 2: Map your shared expenses</h2>
 
       <p><strong>List every shared expense using real numbers from the last three months of bank statements — not estimates from memory.</strong> Getting actual figures into one place eliminates hidden costs and gives you a realistic baseline to budget from.</p>
 
@@ -238,7 +253,7 @@
       <div class="tip">Track expenses for one full month before setting budget targets. Real data beats guesswork every time. If you don't know how much you spend on groceries, you can't set a realistic limit.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 3: Pick a split method</h2>
+      <h2 id="step-3-pick-a-split-method">Step 3: Pick a split method</h2>
 
       <p><strong>Choose between a 50/50 split, a proportional-to-income split, or a category-based split — whichever both partners consider fair and sustainable.</strong> Many couples use a hybrid: proportional for large fixed costs and 50/50 for variable day-to-day expenses.</p>
 
@@ -269,7 +284,7 @@
       <p>Many couples use a hybrid: proportional split for the big fixed costs (rent, utilities) and 50/50 for variable costs (groceries, dining out). Pick what feels fair, write it down, and commit to reviewing it in 90 days.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 4: Set up a weekly money check-in</h2>
+      <h2 id="step-4-set-up-a-weekly-money-check">Step 4: Set up a weekly money <span class="nb">check-in</span></h2>
 
       <p><strong>Schedule a 10-minute weekly check-in — ideally Sunday evening — to review spending, flag upcoming costs, and confirm you are on track for the month.</strong> This single habit catches problems early and prevents money from becoming a source of anxiety between reviews.</p>
 
@@ -292,7 +307,7 @@
       <div class="tip">Keep the weekly check-in short and positive. This is not the time for "you spent too much at X." If there's a bigger conversation to have, schedule it for the monthly review where you have more time.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 5: Run a monthly budget review</h2>
+      <h2 id="step-5-run-a-monthly-budget-review">Step 5: Run a monthly budget review</h2>
 
       <p><strong>Hold a 30-minute monthly review to compare actual spending against your plan, check savings progress, and adjust targets for the coming month.</strong> This is where you turn data into decisions and keep your budget a living document rather than a forgotten spreadsheet.</p>
 
@@ -312,7 +327,7 @@
       <p>After the review, update your budget numbers for next month and set any action items. If there's something to change (cancel a subscription, adjust grocery spending, rethink the split), assign one owner and a deadline.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Step 6: Build a savings system together</h2>
+      <h2 id="step-6-build-a-savings-system-together">Step 6: Build a savings system together</h2>
 
       <p><strong>Start with a 3-to-6-month emergency fund, then add shared savings goals and sinking funds for predictable irregular expenses.</strong> Couples who save toward shared goals report higher relationship satisfaction because the process creates a tangible sense of partnership.</p>
 
@@ -353,7 +368,7 @@
       <div class="tip">Automate savings contributions on payday. If the money moves before you see it in your checking account, you won't miss it. Manual transfers require willpower; automatic transfers require a one-time setup.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Common budget mistakes couples make</h2>
+      <h2 id="common-budget-mistakes-couples-make">Common budget mistakes couples make</h2>
 
       <p><strong>The biggest budget mistakes are setting targets from ideals instead of real spending data, forgetting irregular expenses, and never revisiting the plan.</strong> Knowing these pitfalls in advance helps you build a system that actually lasts.</p>
 
@@ -370,7 +385,7 @@
       </ul>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How Tandem helps with couple budgeting</h2>
+      <h2 id="how-tandem-helps-with-couple-budgeting">How Tandem helps with couple budgeting</h2>
 
       <p><strong>Tandem replaces spreadsheets, banking apps, and text-message coordination with a single shared space for expense tracking, split calculations, and financial planning.</strong> Both partners see the same numbers in real time, which keeps spending transparent and check-ins fast.</p>
 
@@ -390,7 +405,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
         <section class="card">
           <h3>How should couples split expenses?</h3>
@@ -425,7 +440,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="related">
-        <h2>Related guides</h2>
+        <h2 id="related-guides">Related guides</h2>
         <ul>
           <li><a href="how-to-split-expenses-as-a-couple.html">How to Split Expenses as a Couple</a></li>
           <li><a href="couples-financial-planning-for-beginners.html">Couples Financial Planning for Beginners</a></li>
@@ -444,13 +459,45 @@
           <li><a href="tandem-vs-notion-for-couples.html">Tandem vs Notion for Couples Planning</a></li>
         </ul>
       </section>
-
-    </main>
-
-    <footer class="footer">
-      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a>
-    </footer>
+      </main>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#why-couples-fight-about-money-and-why-a">Why couples fight about money (and why a budget fixes it)</a></li>
+          <li><a href="#step-1-choose-your-money-model">Step 1: Choose your money model</a></li>
+          <li><a href="#step-2-map-your-shared-expenses">Step 2: Map your shared expenses</a></li>
+          <li><a href="#step-3-pick-a-split-method">Step 3: Pick a split method</a></li>
+          <li><a href="#step-4-set-up-a-weekly-money-check">Step 4: Set up a weekly money check-in</a></li>
+          <li><a href="#step-5-run-a-monthly-budget-review">Step 5: Run a monthly budget review</a></li>
+          <li><a href="#step-6-build-a-savings-system-together">Step 6: Build a savings system together</a></li>
+          <li><a href="#common-budget-mistakes-couples-make">Common budget mistakes couples make</a></li>
+          <li><a href="#how-tandem-helps-with-couple-budgeting">How Tandem helps with couple budgeting</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#related-guides">Related guides</a></li>
+        </ol>
+      </nav>
+    </div>
   </div>
+
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
+        <a href="../features/">Features</a>
+        <a href="../guides/">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+      </nav>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
   <script src="../js/analytics.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

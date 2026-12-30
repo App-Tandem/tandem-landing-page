@@ -2,25 +2,13 @@
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-// Smooth scroll for anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener("click", function(e) {
-    e.preventDefault();
-    const target = document.querySelector(this.getAttribute("href"));
-    if (target) {
-      target.scrollIntoView({
-        behavior: "smooth",
-        block: "start"
-      });
-      // Close mobile menu if open
-      const nav = document.getElementById("headerNav");
-      const btn = document.getElementById("hamburger");
-      if (nav && nav.classList.contains("open")) {
-        nav.classList.remove("open");
-        btn.classList.remove("open");
-        btn.setAttribute("aria-expanded", "false");
-      }
-    }
+// Close the mobile menu after a tap on a link in it
+document.querySelectorAll("#headerNav a").forEach(link => {
+  link.addEventListener("click", () => {
+    const nav = document.getElementById("headerNav");
+    const btn = document.getElementById("hamburger");
+    nav.classList.remove("open");
+    if (btn) btn.setAttribute("aria-expanded", "false");
   });
 });
 
@@ -31,7 +19,6 @@ const headerNav = document.getElementById("headerNav");
 if (hamburger && headerNav) {
   hamburger.addEventListener("click", () => {
     const isOpen = headerNav.classList.toggle("open");
-    hamburger.classList.toggle("open");
     hamburger.setAttribute("aria-expanded", isOpen ? "true" : "false");
   });
 }
@@ -81,66 +68,19 @@ if (mobileDownloadBar && mobileDownloadLink) {
   updateDownloadBar();
 }
 
-
-// Scroll fade-in animations — staggered per section
-const observerOptions = {
-  threshold: 0.08,
-  rootMargin: "0px 0px -50px 0px"
-};
-
-const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-const sectionObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("fadeInVisible");
-
-      // Stagger child cards if present
-      const cards = entry.target.querySelectorAll(
-        ".featureCard, .benefitItem, .testimonialCard, .previewPhone, .compRow:not(.compHeader), .faqItem"
-      );
-      cards.forEach((card, i) => {
-        card.style.transitionDelay = `${i * 0.08}s`;
-        card.classList.add("fadeInVisible");
-      });
-    }
+// Article contents: mark the part that is on screen
+const tocLinks = [...document.querySelectorAll(".toc a")];
+if (tocLinks.length) {
+  const byId = new Map(tocLinks.map(link => [link.getAttribute("href").slice(1), link]));
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      tocLinks.forEach(link => link.classList.remove("isActive"));
+      byId.get(entry.target.id).classList.add("isActive");
+    });
+  }, { rootMargin: "-90px 0px -70% 0px" });
+  byId.forEach((_link, id) => {
+    const heading = document.getElementById(id);
+    if (heading) spy.observe(heading);
   });
-}, observerOptions);
-
-const animatedSections = [
-  ".features", ".comparison", ".howItWorks", ".appPreview",
-  ".testimonials", ".guidesTeaser", ".faq", ".downloadCta"
-];
-
-animatedSections.forEach(selector => {
-  const el = document.querySelector(selector);
-  if (el) {
-    if (prefersReducedMotion) {
-      el.classList.add("fadeInVisible");
-      return;
-    }
-    el.classList.add("fadeInReady");
-
-    // Prepare child cards for staggered animation
-    const cards = el.querySelectorAll(
-      ".featureCard, .benefitItem, .testimonialCard, .previewPhone, .compRow:not(.compHeader), .faqItem"
-    );
-    cards.forEach(card => card.classList.add("fadeInReady"));
-
-    sectionObserver.observe(el);
-  }
-});
-
-// Inject animation styles
-const style = document.createElement("style");
-style.textContent = `
-  .fadeInReady {
-    opacity: 0;
-    transform: translateY(20px);
-    transition: opacity 0.6s ease, transform 0.6s ease;
-  }
-  .fadeInVisible {
-    opacity: 1 !important;
-    transform: translateY(0) !important;
-  }
-`;
-document.head.appendChild(style);
+}

@@ -21,7 +21,8 @@
   <meta name="twitter:image" content="https://tandem-app.eu/assets/finance-preview.png" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="stylesheet" href="../css/guides.css" />
+  <link rel="preload" href="../assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/site.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -105,29 +106,43 @@
   </script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="../index.html">
-        <img src="../assets/tandem-logo-200.png" alt="Tandem couples organizer app logo" />
+        <img src="../assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
         <span>Tandem</span>
       </a>
-      <nav class="topnav" aria-label="Guide navigation">
-        <a href="index.html">All Guides</a>
-        <a href="../index.html">Home</a>
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
+        <a href="../features/">Features</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="../index.html#download">Download</a>
       </nav>
-    </header>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="pageWash">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../index.html">Home</a> / <a href="index.html">Guides</a> / <span>First Apartment Together Checklist</span>
     </nav>
-
-    <section class="hero">
-      <p class="kicker">Life transitions</p>
+      <section class="hero">
+        <p class="kicker">Life transitions</p>
       <h1>First Apartment Together: Complete Setup Checklist for Couples</h1>
       <p class="lead">A room-by-room checklist and a 30-day system for turning an empty apartment into a home that works for both of you — covering what to buy, how to organize, and the systems to set up from day one.</p>
       <p class="byline">Published by the Tandem team · <a href="../about.html#editorial">How we review</a></p>
-    </section>
+        <svg class="heroBeans" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg>
+      </section>
+    </div>
+  </div>
 
-    <main>
+  <div class="page">
+    <div class="withToc">
+      <main class="article" id="main">
 
       <p>You signed the lease. You moved the boxes. Now you're standing in your first shared apartment surrounded by mismatched furniture, a kitchen with no spatula, and the sudden realization that neither of you owns a mop.</p>
 
@@ -136,7 +151,7 @@
       <p>This guide is your blueprint. It covers every room, every essential purchase, and every system you need to set up in your first 30 days together. If you're still in the planning-the-move phase, start with our <a href="moving-in-together-checklist.html">moving in together checklist</a> — that covers the logistics of getting from two homes to one. This guide picks up where that one ends.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Moving in vs. setting up: why they're different projects</h2>
+      <h2 id="moving-in-vs-setting-up-why-theyre-different">Moving in vs. setting up: why they're different projects</h2>
 
       <p>Moving is logistics — packing, transporting, unpacking. Setting up is building the systems that make shared life actually work. Most couples treat them as the same thing, and that's where problems start.</p>
 
@@ -154,7 +169,7 @@
       <div class="tip">Think of your first month as a "home launch." The move is the deployment. The first 30 days are the stabilization period where you build, test, and adjust every system that keeps your shared life running.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The First 30 Days System</h2>
+      <h2 id="the-first-30-days-system">The First 30 Days System</h2>
 
       <p>Instead of trying to do everything at once, break your apartment setup into four focused weeks. Each week has a specific goal so you make steady progress without burning out or fighting over curtain colors on day two.</p>
 
@@ -196,7 +211,7 @@
       </section>
 
       <section class="card">
-        <h3>Week 4 — Review: your first month check-in</h3>
+        <h3>Week 4 — Review: your first month <span class="nb">check-in</span></h3>
         <p>You've been living together for a month. Some things are working. Some aren't. This is the week to be honest about both.</p>
         <ol>
           <li><strong>Review chore distribution.</strong> Is one person doing significantly more? Are any tasks consistently forgotten? Adjust ownership based on what you've learned, not what you assumed would work.</li>
@@ -209,7 +224,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The essential apartment checklist: room by room</h2>
+      <h2 id="the-essential-apartment-checklist-room-by-room">The essential apartment checklist: room by room</h2>
 
       <p>This is the comprehensive list of what you actually need in each room. It's organized by priority: get the essentials first, add the nice-to-haves over time.</p>
 
@@ -375,7 +390,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Setting up shared finances from day one</h2>
+      <h2 id="setting-up-shared-finances-from-day-one">Setting up shared finances from day one</h2>
 
       <p>Money is the leading cause of conflict for couples living together, and the first apartment is where financial habits are formed. Set up your system in week two, before spending patterns calcify.</p>
 
@@ -415,7 +430,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Dividing the apartment setup costs fairly</h2>
+      <h2 id="dividing-the-apartment-setup-costs-fairly">Dividing the apartment setup costs fairly</h2>
 
       <p>Setup costs are different from ongoing expenses. You're buying things that both of you will use, often with items one person already owns. Here's how to handle it without resentment.</p>
 
@@ -447,7 +462,7 @@
       <div class="tip">Have an explicit conversation about what happens to shared purchases if you break up. It sounds unromantic, but it prevents a lot of ugly arguments later. A simple rule: whoever paid for an item keeps it, or you sell it and split the proceeds.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Creating house rules without being weird about it</h2>
+      <h2 id="creating-house-rules-without-being-weird-about-it">Creating house rules without being weird about it</h2>
 
       <p>House rules sound rigid, but they're really just shared expectations written down so nobody has to guess. The couples who avoid setting rules end up having the same arguments on repeat.</p>
 
@@ -494,7 +509,7 @@
       <div class="tip">Frame house rules as "our preferences" rather than "the rules." Write them in a shared note and revisit them after your first month. Some things you thought would matter won't, and some things you didn't think about will become obvious friction points.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The seven conversations you need to have in the first month</h2>
+      <h2 id="the-seven-conversations-you-need-to-have-in">The seven conversations you need to have in the first month</h2>
 
       <p>Beyond logistics and checklists, there are conversations that determine whether your first apartment feels like a partnership or a negotiation. Have all seven within the first 30 days.</p>
 
@@ -536,12 +551,12 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How Tandem helps you set up your first apartment</h2>
+      <h2 id="how-tandem-helps-you-set-up-your-first">How Tandem helps you set up your first apartment</h2>
 
       <p>Tandem was built for couples navigating exactly this kind of transition. Instead of juggling group chats, shared notes, spreadsheets, and reminder apps, everything lives in one place that both partners can access.</p>
 
       <section class="card">
-        <h3>Shared to-do lists for setup tasks</h3>
+        <h3>Shared <span class="nb">to-do</span> lists for setup tasks</h3>
         <p>Create a "First Apartment Setup" list in Tandem and add every task from this guide. Assign each item to one partner so there's clear ownership. Check items off as you go, and both of you can see progress in real time. No more "did you call the internet company?" texts — just check the list.</p>
       </section>
 
@@ -561,7 +576,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
         <section class="card">
           <h3>What do couples need to buy for their first apartment together?</h3>
@@ -596,7 +611,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="related">
-        <h2>Related guides</h2>
+        <h2 id="related-guides">Related guides</h2>
         <ul>
           <li><a href="moving-in-together-checklist.html">Moving In Together Checklist for Couples</a></li>
           <li><a href="couple-budget-planning.html">Couple Budget Planning Guide</a></li>
@@ -608,13 +623,44 @@
           <li><a href="communication-tips-for-couples.html">Communication Tips for Couples</a></li>
         </ul>
       </section>
-
-    </main>
-
-    <footer class="footer">
-      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a>
-    </footer>
+      </main>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#moving-in-vs-setting-up-why-theyre-different">Moving in vs. setting up: why they're different projects</a></li>
+          <li><a href="#the-first-30-days-system">The First 30 Days System</a></li>
+          <li><a href="#the-essential-apartment-checklist-room-by-room">The essential apartment checklist: room by room</a></li>
+          <li><a href="#setting-up-shared-finances-from-day-one">Setting up shared finances from day one</a></li>
+          <li><a href="#dividing-the-apartment-setup-costs-fairly">Dividing the apartment setup costs fairly</a></li>
+          <li><a href="#creating-house-rules-without-being-weird-about-it">Creating house rules without being weird about it</a></li>
+          <li><a href="#the-seven-conversations-you-need-to-have-in">The seven conversations you need to have in the first month</a></li>
+          <li><a href="#how-tandem-helps-you-set-up-your-first">How Tandem helps you set up your first apartment</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#related-guides">Related guides</a></li>
+        </ol>
+      </nav>
+    </div>
   </div>
+
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
+        <a href="../features/">Features</a>
+        <a href="../guides/">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+      </nav>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
   <script src="../js/analytics.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>

@@ -21,7 +21,8 @@
   <meta name="twitter:image" content="https://tandem-app.eu/assets/finance-preview.png" />
 
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
-  <link rel="stylesheet" href="../css/guides.css" />
+  <link rel="preload" href="../assets/fonts/young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="../css/site.css" />
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -108,29 +109,43 @@
   </script>
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
+  <a class="skipLink" href="#main">Skip to content</a>
+  <header class="siteHeader">
+    <div class="siteHeaderInner">
       <a class="brand" href="../index.html">
-        <img src="../assets/tandem-logo-200.png" alt="Tandem couples organizer app logo" />
+        <img src="../assets/tandem-logo-200.png" alt="Tandem logo" width="200" height="200" />
         <span>Tandem</span>
       </a>
-      <nav class="topnav" aria-label="Guide navigation">
-        <a href="index.html">All Guides</a>
-        <a href="../index.html">Home</a>
+      <nav class="siteNav" id="headerNav" aria-label="Main navigation">
+        <a href="../features/">Features</a>
+        <a href="../index.html#how-it-works">How it works</a>
+        <a href="../guides/" aria-current="page">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../hr/" lang="hr" hreflang="hr">HR</a>
+        <a class="navCta" href="../index.html#download">Download</a>
       </nav>
-    </header>
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="headerNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="pageWash">
+    <div class="page">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
       <a href="../index.html">Home</a> / <a href="index.html">Guides</a> / <span>How to Manage Money as a Couple</span>
     </nav>
-
-    <section class="hero">
-      <p class="kicker">Couple finances</p>
+      <section class="hero">
+        <p class="kicker">Couple finances</p>
       <h1>How to Manage Money as a Couple: A Complete System</h1>
       <p class="lead">Managing money alone is straightforward. Managing money with another person introduces emotions, history, power dynamics, and competing priorities. This guide gives you a complete, step-by-step system that covers the first money talk, a clear account structure, shared rules, budgeting, goal-setting, and the weekly routine that keeps everything running.</p>
       <p class="byline">Published by the Tandem team · <a href="../about.html#editorial">How we review</a></p>
-    </section>
+        <svg class="heroBeans" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg>
+      </section>
+    </div>
+  </div>
 
-    <main>
+  <div class="page">
+    <div class="withToc">
+      <main class="article" id="main">
 
       <p>Money is the leading cause of relationship stress. Not because couples lack income, but because they lack a system. Two people with different financial upbringings, different spending instincts, and different definitions of "enough" are expected to merge their financial lives without any framework for doing it. The result is predictable: silent resentment, surprise arguments, and the slow erosion of trust.</p>
 
@@ -139,7 +154,7 @@
       <p>This guide builds that system from scratch. Whether you just moved in together, have been sharing finances for years without a real plan, or are combining lives after a major transition, the framework here adapts to your situation. Follow it in order the first time, then use the weekly and monthly routines to keep it running.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Why managing money as a couple is different from managing it alone</h2>
+      <h2 id="why-managing-money-as-a-couple-is-different">Why managing money as a couple is different from managing it alone</h2>
 
       <p>Couple money management is fundamentally harder than solo money management because it requires aligning two separate financial identities into one shared system. When you manage money alone, every decision is internal. When you manage it with a partner, every decision is a negotiation — whether you realize it or not.</p>
 
@@ -158,7 +173,7 @@
       <p>None of these challenges are insurmountable. They just require what most couples skip: an explicit conversation followed by a written system. The rest of this guide builds both.</p>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The money conversation: how to have your first talk about finances</h2>
+      <h2 id="the-money-conversation-how-to-have-your-first">The money conversation: how to have your first talk about finances</h2>
 
       <p>The single most important step in managing money as a couple is a dedicated, structured conversation about money — before you set up any accounts, budgets, or spreadsheets. This conversation creates the foundation of trust and understanding that everything else depends on.</p>
 
@@ -202,7 +217,7 @@
       <div class="tip">If you are not sure how to start the conversation, try this opener: "I want us to build a money system that works for both of us. Not because anything is wrong, but because I want us to be on the same page. Can we set aside a couple of hours this weekend to talk through it?" Simple, non-threatening, and clear about the purpose.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The 3-Account Method: the simplest system that works</h2>
+      <h2 id="the-3-account-method-the-simplest-system-that">The 3-Account Method: the simplest system that works</h2>
 
       <p>The 3-Account Method is the most effective money management structure for couples because it balances shared responsibility with personal autonomy. It uses three accounts: one joint account for shared expenses and two personal accounts (one per partner) for individual spending.</p>
 
@@ -242,7 +257,7 @@
       <div class="tip">The 3-Account Method works whether you are dating, engaged, or married. It scales with your relationship. Early on, you might only fund it with rent and utilities. Over time, you can expand it to include groceries, savings goals, vacation funds, and more. Start simple and grow the system as your shared life grows.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Creating your shared money rules</h2>
+      <h2 id="creating-your-shared-money-rules">Creating your shared money rules</h2>
 
       <p>Every couple needs a set of explicit financial agreements — what we call shared money rules. These are the guardrails that prevent day-to-day friction and eliminate the need for constant negotiation about spending decisions.</p>
 
@@ -311,7 +326,7 @@
       <div class="tip">Write your shared money rules down. A verbal agreement fades within weeks. A written set of rules — even just bullet points in a shared note — gives both partners something to reference when a question comes up. Review the rules every six months and update them as your situation evolves.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Building a shared budget</h2>
+      <h2 id="building-a-shared-budget">Building a shared budget</h2>
 
       <p>A shared budget is the operational plan that turns your money rules into monthly action. It answers the question "Where does our money go?" with specific numbers instead of vague feelings. If you have never budgeted as a couple before, start with the three-step process below. For a more detailed budget framework, see our full <a href="couple-budget-planning.html">couple budget planning guide</a>.</p>
 
@@ -353,7 +368,7 @@
       <div class="tip">Start with fewer categories, not more. Five to seven categories are enough for most couples in the first three months. You can add granularity later as tracking becomes a habit. A simple system you actually use beats a detailed system you abandon after two weeks.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Tracking expenses together</h2>
+      <h2 id="tracking-expenses-together">Tracking expenses together</h2>
 
       <p>Expense tracking is the daily habit that makes everything else work. Without it, your budget is a guess, your split is unfair, and your financial conversations are based on feelings instead of facts. For a deep dive on different splitting methods, see our <a href="how-to-split-expenses-as-a-couple.html">guide to splitting expenses as a couple</a>.</p>
 
@@ -388,7 +403,7 @@
       <div class="tip">If one partner is more diligent about tracking than the other, do not nag. Instead, make the system easier. Fewer categories, fewer fields, faster entry. The goal is not perfect data — it is consistent-enough data to make informed decisions during your weekly check-in.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Setting shared financial goals</h2>
+      <h2 id="setting-shared-financial-goals">Setting shared financial goals</h2>
 
       <p>Financial goals transform money management from a chore into a shared project. Without goals, budgeting feels like restriction. With goals, it feels like progress. Every dollar you save has a purpose, and every spending decision connects to something you are building together.</p>
 
@@ -439,12 +454,12 @@
       <div class="tip">Limit active goals to three at a time — one short-term, one medium-term, one long-term. Too many goals dilute your effort and make progress feel invisible. Fully fund one goal, celebrate hitting it, then start the next one. Sequential wins build momentum better than parallel drips.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>The weekly and monthly money routine</h2>
+      <h2 id="the-weekly-and-monthly-money-routine">The weekly and monthly money routine</h2>
 
       <p>A financial plan without a review rhythm dies within a few months. The difference between couples who manage money well and those who do not is almost never income — it is consistency. The weekly check-in and monthly review are the engine that keeps your entire system running.</p>
 
       <section class="card">
-        <h3>The 15-minute weekly money check-in</h3>
+        <h3>The 15-minute weekly money <span class="nb">check-in</span></h3>
         <p>Schedule this at the same time every week. Sunday evening works well for most couples — you are already planning the week ahead. If you run a <a href="weekly-couple-planning-meeting.html">weekly couple planning meeting</a>, add money as a 15-minute section at the end.</p>
         <p>Here is the agenda:</p>
         <ol>
@@ -481,7 +496,7 @@
       <div class="tip">Put your money routine on your shared calendar as recurring events. The weekly check-in, the monthly review, and the quarterly net worth update. If it is on the calendar, it happens. If it is "whenever we get around to it," it does not. Treat these appointments with the same respect as a meeting with anyone else.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Handling income differences</h2>
+      <h2 id="handling-income-differences">Handling income differences</h2>
 
       <p>Income differences are one of the most common and most sensitive topics in couple money management. When one partner earns significantly more than the other, the default 50/50 approach often creates resentment on both sides — the lower earner feels financially strained, and the higher earner may feel they are subsidizing the other.</p>
 
@@ -518,7 +533,7 @@
       <div class="tip">The most important principle for handling income differences: fairness is about impact, not amount. A $1,500 rent contribution means very different things to someone earning $3,500 versus someone earning $7,000. Always measure fairness by what percentage of income each partner is contributing, not by the dollar figure.</div>
 
       <!-- ═══════════════════════════════ -->
-      <h2>Common money management mistakes couples make</h2>
+      <h2 id="common-money-management-mistakes-couples-make">Common money management mistakes couples make</h2>
 
       <p>Even couples with good intentions fall into predictable traps. Knowing these patterns in advance helps you recognize and fix them before they cause real damage. Nearly all of them are system failures, not character flaws.</p>
 
@@ -543,7 +558,7 @@
       </section>
 
       <section class="card">
-        <h3>5. Skipping the regular check-in</h3>
+        <h3>5. Skipping the regular <span class="nb">check-in</span></h3>
         <p>A budget without a review rhythm is a document that gathers dust. Small misalignments compound. The partner who spends $40 extra on groceries every week has spent $640 over budget by month four — and neither of you noticed because you never checked. The weekly 15-minute check-in catches these drifts early. Miss it three weeks in a row and your system effectively stops working.</p>
       </section>
 
@@ -553,7 +568,7 @@
       </section>
 
       <!-- ═══════════════════════════════ -->
-      <h2>How Tandem helps couples manage money</h2>
+      <h2 id="how-tandem-helps-couples-manage-money">How Tandem helps couples manage money</h2>
 
       <p>Tandem was built for couples who want to manage their shared financial life without spreadsheets, awkward Venmo requests, or five different apps for five different functions. As a couple organizer, Tandem brings your finances, tasks, and calendar into one shared space:</p>
 
@@ -571,7 +586,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="faq">
-        <h2>Frequently asked questions</h2>
+        <h2 id="frequently-asked-questions">Frequently asked questions</h2>
 
         <section class="card">
           <h3>What is the best way to manage money as a couple?</h3>
@@ -606,7 +621,7 @@
 
       <!-- ═══════════════════════════════ -->
       <section class="related">
-        <h2>Related guides</h2>
+        <h2 id="related-guides">Related guides</h2>
         <ul>
           <li><a href="couple-budget-planning.html">Couple Budget Planning Guide</a></li>
           <li><a href="how-to-split-expenses-as-a-couple.html">How to Split Expenses as a Couple: 5 Methods That Work</a></li>
@@ -622,13 +637,47 @@
           <li><a href="best-couples-planner-app.html">Best Couples Planner App: What to Look For</a></li>
         </ul>
       </section>
-
-    </main>
-
-    <footer class="footer">
-      <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a> · <a href="../support.html">Support</a>
-    </footer>
+      </main>
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#why-managing-money-as-a-couple-is-different">Why managing money as a couple is different from managing it alone</a></li>
+          <li><a href="#the-money-conversation-how-to-have-your-first">The money conversation: how to have your first talk about finances</a></li>
+          <li><a href="#the-3-account-method-the-simplest-system-that">The 3-Account Method: the simplest system that works</a></li>
+          <li><a href="#creating-your-shared-money-rules">Creating your shared money rules</a></li>
+          <li><a href="#building-a-shared-budget">Building a shared budget</a></li>
+          <li><a href="#tracking-expenses-together">Tracking expenses together</a></li>
+          <li><a href="#setting-shared-financial-goals">Setting shared financial goals</a></li>
+          <li><a href="#the-weekly-and-monthly-money-routine">The weekly and monthly money routine</a></li>
+          <li><a href="#handling-income-differences">Handling income differences</a></li>
+          <li><a href="#common-money-management-mistakes-couples-make">Common money management mistakes couples make</a></li>
+          <li><a href="#how-tandem-helps-couples-manage-money">How Tandem helps couples manage money</a></li>
+          <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+          <li><a href="#related-guides">Related guides</a></li>
+        </ol>
+      </nav>
+    </div>
   </div>
+
+  <footer class="siteFooter">
+    <div class="siteFooterInner">
+      <span class="footerBrand"><svg class="" viewBox="-64 -165 230 178" aria-hidden="true"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#5147C3" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#6256D9"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#5147C3" stroke-width="9" stroke-linecap="round" fill="none"/></g></g><g transform="translate(103)"><ellipse cx="0" cy="3" rx="34" ry="6" fill="#17131F" opacity=".1"/><g class="body"><path d="M-14 -8 L-16 2 M14 -8 L16 2" stroke="#E07892" stroke-width="9" stroke-linecap="round"/><path d="M0 -128 C 30 -128 44 -100 42 -66 C 40 -30 30 -6 0 -6 C -32 -6 -42 -30 -42 -64 C -42 -100 -30 -128 0 -128 Z" fill="#F28FA8"/><path d="M-26 -108 C -18 -120 -4 -122 6 -120" stroke="#fff" stroke-opacity=".35" stroke-width="6" stroke-linecap="round" fill="none"/><path d="M-17 -95 Q -11 -99 -5 -96 M5 -96 Q 11 -99 17 -95 M-8 -70 Q 0 -62 8 -70" stroke="#19181D" stroke-width="2.6" stroke-linecap="round" fill="none"/><ellipse cx="-22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><ellipse cx="22" cy="-71" rx="5" ry="3" fill="#FF7FA0" opacity=".45"/><g class="eyes"><ellipse cx="-14" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/><ellipse cx="8" cy="-82" rx="4.2" ry="5.2" fill="#19181D"/></g><g><path class="arm" d="M-36 -60 C -50 -54 -56 -44 -56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g><g><path class="arm" d="M36 -60 C 50 -54 56 -44 56 -36" stroke="#E07892" stroke-width="9" stroke-linecap="round" fill="none"/></g></g></g></svg><span>&copy; <span id="year">2026</span> Tandem</span></span>
+      <nav class="footerNav" aria-label="Footer">
+        <a href="../features/">Features</a>
+        <a href="../guides/">Guides</a>
+        <a href="../about.html">About</a>
+        <a href="../support.html">Support</a>
+        <a href="../privacy.html">Privacy Policy</a>
+        <a href="../terms.html">Terms of Service</a>
+      </nav>
+      <div class="footerSocials">
+        <a href="https://www.instagram.com/gettandemapp" target="_blank" rel="noopener" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><path d="M17.5 6.5h.01"/></svg></a>
+        <a href="https://www.tiktok.com/@apptandem" target="_blank" rel="noopener" aria-label="TikTok"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.16v-3.44a4.85 4.85 0 01-2.68-.8V6.69h2.68z"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
   <script src="../js/analytics.js"></script>
+  <script src="../js/main.js"></script>
 </body>
 </html>
