@@ -6,7 +6,7 @@
   var article = document.getElementById("main");
   if (!article) return;
   var locale = root.lang || "en";
-  var number = new Intl.NumberFormat(locale, { maximumFractionDigits: 0 });
+  var number = new Intl.NumberFormat(locale, { useGrouping: 'always',  maximumFractionDigits: 0 });
 
   function all(sel, el) { return Array.prototype.slice.call((el || article).querySelectorAll(sel)); }
   function used(name) {
