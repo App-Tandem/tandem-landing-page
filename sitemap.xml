@@ -299,7 +299,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tandem-app.eu/es/guides/weekly-relationship-check-in-questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tandem-app.eu/es/guides/how-to-split-expenses-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/de/guides/weekly-relationship-check-in-questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -311,7 +323,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tandem-app.eu/fr/guides/weekly-relationship-check-in-questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tandem-app.eu/fr/guides/how-to-split-expenses-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/pt/guides/weekly-relationship-check-in-questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -323,7 +347,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tandem-app.eu/it/guides/weekly-relationship-check-in-questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tandem-app.eu/it/guides/how-to-split-expenses-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/nl/guides/weekly-relationship-check-in-questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -335,13 +371,31 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tandem-app.eu/hr/guides/weekly-relationship-check-in-questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tandem-app.eu/hr/guides/how-to-split-expenses-as-a-couple.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://tandem-app.eu/ru/guides/weekly-relationship-check-in-questions.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://tandem-app.eu/ru/guides/how-to-split-expenses-as-a-couple.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://tandem-app.eu/zh/guides/weekly-relationship-check-in-questions.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
