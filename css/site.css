@@ -90,6 +90,8 @@ h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.12; l
 
 .page > .hero, .pageWash .hero { position: relative; padding: 0 0 clamp(44px, 7vw, 76px); }
 .pageWash .page { padding-bottom: 0; }
+
+.pageWash .hero:first-child { padding-top: 34px; }
 .kicker { margin: 0 0 12px; color: var(--violet-deep); font-size: 16px; font-weight: 650; }
 .nb { white-space: nowrap; }
 .hero h1 { margin: 0; max-width: 19ch; font-size: clamp(36px, 5.6vw, 62px); line-height: 1.05; }

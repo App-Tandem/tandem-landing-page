@@ -61,7 +61,11 @@ if (mobileDownloadBar && mobileDownloadLink) {
 
   const updateDownloadBar = () => {
     const finalCtaIsVisible = finalDownloadSection && finalDownloadSection.getBoundingClientRect().top < window.innerHeight * 0.85;
-    mobileDownloadBar.classList.toggle("isVisible", window.scrollY > 300 && !finalCtaIsVisible);
+    // Stay away while the working phone is on screen, the bar would cover its tabs.
+    const demo = document.getElementById("demo");
+    const demoBox = demo && demo.getBoundingClientRect();
+    const demoIsVisible = demoBox && demoBox.top < window.innerHeight * 0.6 && demoBox.bottom > window.innerHeight * 0.4;
+    mobileDownloadBar.classList.toggle("isVisible", window.scrollY > 300 && !finalCtaIsVisible && !demoIsVisible);
   };
 
   window.addEventListener("scroll", updateDownloadBar, { passive: true });
