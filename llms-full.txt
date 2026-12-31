@@ -1171,6 +1171,96 @@ Only if you share the calendar they are in. Keep private events in your own cale
 
 ---
 
+# How to share a Google calendar with your partner
+
+Source: https://tandem-app.eu/guides/how-to-share-a-google-calendar-with-your-partner.html
+Updated: 2026-12-31
+Publisher: Tandem: Couples Organizer
+
+It takes about three minutes, and it is easiest on a computer. The only thing people get wrong is the permission, and the email that the other person has to open.
+
+**Short answer.** Open Google Calendar on a computer. Next to your calendar, open **Settings and sharing**. Add your partner's email address, choose what they may do, and send. Your partner has to click the link in the email.
+
+## Share your calendar in seven steps
+- Open Google Calendar in the browser on a computer.
+- On the left, open **My calendars**.
+- Point at the calendar you want to share, click the three dots and then **Settings and sharing**.
+- Go to **Shared with**.
+- Click **Add people and groups** and enter your partner's email address.
+- Choose a permission. For most couples it is **Make changes and see event details**.
+- Click **Send**. Your partner opens the email and clicks the link in it.
+
+Then do the same the other way round, so that you both see each other.
+
+Checked against [Google's help page](https://support.google.com/calendar/answer/37082?hl=en) in December 2026. Google sometimes renames the buttons.
+
+## Which permission?
+
+| Permission | What your partner can do | Good for |
+| --- | --- | --- |
+| See only free/busy | Sees that you are busy, not why | Work calendar |
+| See event details | Reads everything, changes nothing | Being informed |
+| Make changes, private events as free/busy | Edits events, but not your private ones | Couples with surprises |
+| Make changes and see event details | Edits and sees everything | Most couples |
+| Make changes and manage sharing | Can also share it with others | A calendar you both own |
+
+## Better: one extra calendar for the two of you
+
+If your own calendar is full of work, make a new one called "Us" and share only that. Dentist and gym stay in your own calendar. Dinner with friends goes into "Us".
+- Give it a strong colour, so you both see it at once.
+- Decide who enters invitations. "Whoever gets it, enters it" works well.
+- Set the reminder that suits you. Your partner's reminders are separate.
+
+## If the calendar does not show up
+-  Did your partner open the email and click the link?
+-  Is the email in the spam folder?
+-  Is it the same address your partner uses in the calendar app?
+-  Is the calendar ticked in the app's menu?
+-  Is it a work or school account? Then the administrator may block sharing.
+
+Still nothing? Remove your partner under **Shared with**, add them again and send a new email.
+
+## One of you has an iPhone
+
+**Google Calendar works on both.** Install the Google Calendar app on the iPhone and sign in with the same Google account.
+
+**Two iPhones?** Then Apple's calendar is enough:
+- Open Calendar and tap **Calendars**.
+- Tap the info button next to an iCloud calendar.
+- Tap **Add Person** and choose your partner.
+- Tap the name and turn on editing if you want that.
+
+Both of you need an Apple Account and iCloud for this, as [Apple explains](https://support.apple.com/en-mo/guide/icloud-ipad/mm6b1a9479/icloud). With one Android phone in the couple, it does not work well.
+
+## When a shared calendar is not enough
+
+A calendar shows when. It does not show who buys the present or who paid for the tickets. If you keep switching between calendar, list and calculator, look at our comparison of [shared calendar apps](https://tandem-app.eu/guides/best-shared-calendar-apps-for-couples.html). Tandem is one of the options in it.
+
+## Questions people ask
+
+### How do I share my Google calendar with my partner?
+
+On a computer, open Settings and sharing next to your calendar, go to Shared with, add your partner's email address, choose a permission and send. Your partner then clicks the link in the email.
+
+### Can my partner edit my Google calendar?
+
+Only if you choose a permission that starts with Make changes. With See event details your partner can read everything, but not change it.
+
+### Can my partner see my private events?
+
+That depends on the permission. With See event details, events marked as private stay hidden. With Make changes and see event details, your partner sees everything.
+
+### Can I share a Google calendar with an iPhone user?
+
+Yes. Your partner needs a Google account and can use the Google Calendar app on the iPhone.
+
+### How do I stop sharing a calendar?
+
+Open Settings and sharing again, find your partner under Shared with and remove them. The events stay in your own calendar.
+
+
+---
+
 # How to coordinate opposite schedules as a couple
 
 Source: https://tandem-app.eu/guides/how-to-coordinate-schedules-as-a-couple.html
@@ -1366,6 +1456,162 @@ Whatever you both like: take turns, the person who invites pays, or it comes out
 ### How do we split costs when one of us does not work?
 
 Look at all the work, not only the paid part. Many couples then share one income and give each person the same amount of personal money.
+
+
+---
+
+# Should you split bills 50/50 when one of you earns more?
+
+Source: https://tandem-app.eu/guides/should-couples-split-bills-50-50.html
+Updated: 2026-12-31
+Publisher: Tandem: Couples Organizer
+
+Half each sounds fair until one of you has nothing left after rent and the other books a weekend away. The real question is not who pays how much, but what each of you has left.
+
+**Short answer.** 50/50 works if you earn about the same. If one of you earns clearly more, split shared costs by income: someone with 60 percent of the income pays 60 percent. Check the result by looking at what each of you keeps.
+
+## A quick test
+
+Put in your numbers and look at the last two columns. If one of you can save and the other cannot buy shoes, the split is equal but not fair.
+
+## Three couples, three answers
+
+| Situation | What fits | Why |
+| --- | --- | --- |
+| 2,300 and 2,100 a month | 50/50 | The difference is small, and half is easy to track |
+| 3,600 and 1,800 a month | By income, 67 to 33 | With half each, the lower earner would pay for the higher earner's flat |
+| 4,000 and nothing, one is at home with a child | One pot, personal money for both | Unpaid work at home is a contribution too |
+
+## What other couples do
+
+In a [YouGov survey in Britain](https://yougov.com/en-gb/articles/50381-what-is-the-fairest-way-for-couples-to-split-household-bills), 46 percent of people in couples where both work said they split bills 50/50, and 38 percent said they split by income. Where one earned clearly more, about half split by income, but one in three still paid half each.
+
+So there is no normal. There is only what the two of you can live with.
+
+## What people forget to count
+- **The flat.** If the higher earner wants the bigger place, the difference is theirs to pay.
+- **Work at home.** Two hours of cooking and laundry a day is time that somebody cannot spend earning. Our guide to [dividing chores](https://tandem-app.eu/guides/how-to-divide-chores-as-a-couple.html) shows how to count it.
+- **Old debts.** Decide if a loan from before counts before you split, or stays private.
+- **Going out.** If one of you always picks the restaurant, that person should not expect half.
+
+## How to bring it up
+
+Choose a calm evening, not the day the rent is due. Start with your situation, not with your partner's salary.
+
+```
+I looked at my money this month. After our shared costs I have ___ left.
+I would like us to look at both sides together.
+Could we try splitting by income for three months and then talk again?
+```
+
+If you are the one who earns more, bring it up first. It is much harder to ask from the other side.
+
+## When something changes
+
+A new job, a child, a course or a lost job all change the split. Agree now on what you do then: look at the numbers again within a month, without anyone having to ask for it.
+
+**Splitting is not keeping score.** If you need to count every coffee, the split is probably not the real problem. Talk about [what money means to each of you](https://tandem-app.eu/guides/how-to-stop-fighting-about-money.html) first.
+
+## Questions people ask
+
+### Is it fair to split bills 50/50 if one earns more?
+
+It can be, if both of you have enough left and both agreed freely. If one of you runs out of money every month, split by income instead.
+
+### How do you calculate a split by income?
+
+Add both incomes after tax. Divide yours by the total. If you earn 3,000 and your partner 2,000, you pay 60 percent of shared costs and your partner 40 percent.
+
+### Should we split rent by income too?
+
+Yes, rent is usually the biggest cost, so it matters most. If one of you insists on a more expensive flat, that person can pay the extra.
+
+### What if my partner refuses to change the split?
+
+Show both sides on paper, including what each of you has left. Suggest a trial for three months. If your partner does not want to look at the numbers at all, that is worth a bigger talk.
+
+### Do we count unpaid work at home?
+
+You should. If one of you works fewer paid hours because of the children or the home, that work makes the other income possible.
+
+
+---
+
+# Joint or separate bank accounts: what fits you two?
+
+Source: https://tandem-app.eu/guides/joint-or-separate-bank-accounts-for-couples.html
+Updated: 2026-12-31
+Publisher: Tandem: Couples Organizer
+
+You can share a life and still have two accounts. You can also put everything in one pot and argue about every purchase. The account is only the tool. The agreement behind it is what counts.
+
+**Short answer.** If you live together, start with three accounts: one each and one for shared costs. Go fully joint if you plan long term and both of you like openness. Stay separate if you have not lived together long or one of you has debts.
+
+## The three setups
+
+| Setup | Good for | Watch out for |
+| --- | --- | --- |
+| Separate accounts | New couples, own debts, need for independence | Somebody has to track who paid what |
+| Joint account plus one each | Living together with different habits | Decide what counts as shared |
+| Everything joint | Long-term plans, one income, children | Agree on money that nobody has to explain |
+
+## What research says
+
+In a [study with 230 engaged or newly married couples](https://insight.kellogg.northwestern.edu/article/key-to-happy-marriage-joint-bank-account), researchers told one group to put all their money in a joint account, one group to keep separate accounts, and let the third decide. Over two years, the couples with one joint account stayed as happy with their relationship as they were. In the other two groups it went down.
+
+That does not mean a joint account saves a relationship. The couples were at the start of a marriage, and the researchers say it may not fit everyone, for example if one partner controls the other with money.
+
+## How three accounts work in practice
+
+Ana takes home 2,400 and Marko 1,600. Shared costs are 2,000 a month. They pay by income.
+
+| Step | Ana | Marko |
+| --- | --- | --- |
+| Salary goes to the own account | 2,400 | 1,600 |
+| Standing order to the joint account | 1,200 | 800 |
+| Left on the own account | 1,200 | 800 |
+
+Rent, power, groceries and insurance leave the joint account. Shoes, hobbies and presents do not. Nobody has to ask.
+
+## Agree on this before you open one
+-  How much each of you pays in, and on which day
+-  What the account pays for, and what it does not
+-  From which amount you ask each other first
+-  What happens if it runs empty before the end of the month
+-  What happens to the money if you split up
+
+## Before you sign
+- **Both of you can usually use all of the money.** With many joint accounts, each holder can withdraw everything. Ask the bank.
+- **You may both be liable for an overdraft.** Turn the overdraft off or keep it small.
+- **Rules differ by country.** Tax, inheritance and what happens after a breakup are not the same everywhere. For large sums, ask an adviser.
+
+**Keep an account of your own.** Even if you share everything, both of you should have a little money that needs no explanation.
+
+## Signs that you should wait
+
+Wait if one of you hides debts, if you feel pushed, or if you would not know how to pay your rent without access. A shared account needs trust that is already there. It does not create it.
+
+## Questions people ask
+
+### Is it better for couples to have joint or separate accounts?
+
+A mix is a practical start when you live together: a joint account for shared costs and one each for everything else. A study with newly married couples speaks for one joint account, but it is not right for everyone.
+
+### Should unmarried couples have a joint bank account?
+
+It can work for rent and groceries. Put in only what you need for the month, and write down what happens to the rest if you break up.
+
+### How much should each partner put into a joint account?
+
+Half each if you earn about the same. Otherwise by income: someone with 60 percent of the income pays 60 percent of the shared costs.
+
+### Can we share costs without a joint account?
+
+Yes. Write down shared costs in an app or a list and settle the difference once a month. Tandem does this without access to your bank.
+
+### What if my partner does not want a joint account?
+
+Ask what worries them. Often it is old debts or a bad experience. Start with a small account only for groceries and look again in half a year.
 
 
 ---
@@ -1770,6 +2016,184 @@ Look at it after the first month and then every three months, or when your work 
 
 ---
 
+# Mental load: how to share the thinking, not just the chores
+
+Source: https://tandem-app.eu/guides/mental-load-in-a-relationship.html
+Updated: 2026-12-31
+Publisher: Tandem: Couples Organizer
+
+One of you cooks. The other one knew that there was no milk, that Friday is a school trip and that your mother has her birthday on Sunday. That knowing is work too.
+
+**Short answer.** Mental load is the thinking behind everyday life: noticing, planning, remembering and checking. You share it by handing over whole jobs, from noticing to finishing, not single tasks. Then the reminder goes on a list, not into one head.
+
+## What it looks like
+
+| What everybody sees | What somebody had to think |
+| --- | --- |
+| Dinner is on the table | What do we have, who is home, what does nobody eat |
+| The child has new shoes | The old ones are too small, the shop closes at six |
+| You arrive on time | Tickets, route, present, charged phone |
+| The bill is paid | It came, it is due on the 15th, it is higher than last time |
+
+## Who carries it?
+
+Research keeps finding the same picture. In a [survey of 3,000 parents in the US](https://www.bps.org.uk/research-digest/mothers-report-taking-brunt-household-mental-load), mothers said they handled 71 percent of the household tasks that need thinking, fathers 45 percent. In a [later study with 2,133 parents](https://www.bath.ac.uk/announcements/successful-career-women-still-shoulder-the-majority-of-the-mental-load-at-home-new-research/), mothers who earned a lot did less housework, but had just as much to think about.
+
+These are averages from families with children. In your home it can be the other way round. So look at your own list.
+
+## Tick what is in your head
+
+Each of you goes through the list alone. Tick what **you** remember without being asked. Then compare.
+-  What we eat this week, and what is missing
+-  When bedding and towels need washing
+-  Doctor, dentist and vet appointments
+-  Birthdays and presents, also for the other family
+-  Bills, contracts and when they end
+-  What is broken and who can fix it
+-  Clothes that are too small or worn out
+-  Holidays, days off and who looks after the plants
+-  Medicine, toilet paper, light bulbs
+-  Who we have not called for a long time
+
+If one of you has eight ticks and the other two, you have found the reason for the bad mood.
+
+## Why "just tell me what to do" does not help
+
+It is meant kindly. But then one person is the boss and the other one the helper. The boss still has to notice, plan, ask and check. Only the last bit is gone.
+
+## Hand over in four steps
+- **Choose one whole job.** Not "buy milk", but "food from Monday to Friday".
+- **Say what done means.** Food is done when there is dinner every evening and nobody had to ask.
+- **Pass on what you know once.** Shops, passwords, sizes, the number of the plumber. Write it on a shared list.
+- **Let go.** No reminders, no redoing. Talk about it in your weekly check, not while it is happening.
+
+## An example
+
+Ana did all the food. Marko took over Monday to Friday. In week one there was pasta three times. In week two the milk ran out. In week four Ana noticed that she had not thought about dinner for days.
+
+The first two weeks are the hard part. It gets worse before it gets better, and that is normal.
+
+## Keep it out of your heads
+
+What is only in one head belongs to that person. Put it where both of you look: one shared list and one shared calendar. Then take [fifteen minutes a week](https://tandem-app.eu/guides/weekly-couple-planning-meeting.html) to go through what is coming.
+
+**Say thank you for things nobody sees.** "Thanks for thinking of the present" costs nothing and shows that you noticed.
+
+## Questions people ask
+
+### What is mental load in a relationship?
+
+It is the thinking work behind everyday life: noticing what is needed, planning it, remembering it and checking that it is done. It is easy to miss because you cannot see it.
+
+### How do I explain mental load to my partner?
+
+Do not argue about who does more. Fill in the checklist above separately and put the two lists next to each other. The result often surprises both of you.
+
+### What is the difference between mental load and chores?
+
+Washing up is a chore. Knowing that the washing-up liquid is running out and that guests are coming tomorrow is mental load.
+
+### How do you split the mental load fairly?
+
+Divide whole jobs, not steps. Whoever has the food also plans and shops for it. Count time and thinking, and swap if one of you carries too much.
+
+### Can an app help with mental load?
+
+It can remember things for you, if every task has a name and a date. It cannot decide who takes over what. You do that together.
+
+
+---
+
+# My partner does not help around the house. What now?
+
+Source: https://tandem-app.eu/guides/partner-does-not-help-around-the-house.html
+Updated: 2026-12-31
+Publisher: Tandem: Couples Organizer
+
+You have asked nicely, you have asked less nicely, and the laundry is still there. Before you do everything alone again, or stop doing anything, try this.
+
+**Short answer.** Pick a calm moment and describe facts, not character. Ask for one whole job, not for "more help". Try it for four weeks with a clear start and end. Then look at the result together. If nothing changes, it is no longer about the dishes.
+
+## First, find out why
+
+| What is behind it | How you notice | What helps |
+| --- | --- | --- |
+| Does not see it | Is honestly surprised by your list | Write everything down together |
+| Different standard | "It is still fine" | Agree on what done means |
+| Afraid of doing it wrong | Stopped after criticism | Hand over fully, do not redo it |
+| No energy | Little happens elsewhere too | Talk about work, sleep and health first |
+| Finds it convenient | Knows it and changes nothing | A clear limit, see below |
+
+## What to say
+
+Speak about one thing, in the present, with a wish at the end.
+
+| Instead of | Try |
+| --- | --- |
+| You never do anything here | I did the kitchen every evening this week and I am tired |
+| You could help me for once | I would like you to take over the laundry completely |
+| Forget it, I will do it myself | I will leave it. It is yours, and it is fine if you do it differently |
+| My friend's husband does all that | I want us both to have a free evening |
+
+And the hardest sentence: "What do you think you do that I do not see?" Listen to the answer. Sometimes there is more on that list than you expect.
+
+## Count before you discuss
+
+Feelings about housework are often right, but hard to compare. Minutes are easier. Put in your own numbers and tap the name to change it.
+
+| Job | Minutes a week | Who |
+| --- | --- | --- |
+| Cooking and planning meals | 300 | Me |
+| Dishes and kitchen | 140 | Me |
+| Laundry | 120 | Me |
+| Groceries | 90 | Partner |
+| Bathroom and floors | 90 | Me |
+| Bills and paperwork | 40 | Partner |
+
+## The four-week trial
+- **Week 0:** Your partner chooses two whole jobs, including noticing and planning.
+- **Week 1:** You do not remind, not even with a look. This is the hardest week.
+- **Week 2:** Things go wrong. Leave them. Clean socks run out only once.
+- **Week 3:** Ten minutes together: what works, what is annoying?
+- **Week 4:** Decide. Keep it, swap, or pay for help with the job neither of you wants.
+
+## What does not help
+- **Doing it demonstratively.** Loud vacuuming is not a conversation.
+- **Paying with praise like for a child.** "Thanks, that helped me" is enough, in both directions.
+- **Stopping everything without a word.** A strike only works if both know what it is about.
+- **Talking about it at 11 pm.** Nothing good was ever decided over dirty pans at night.
+
+## If nothing changes
+
+Then say it clearly: "This is not about the laundry. I feel alone with our home, and I cannot go on like this." Offer one concrete next step, such as couples counselling or a cleaner you both pay for.
+
+**Housework can be part of something bigger.** If your partner puts you down, controls your money or frightens you, a chore list is not the answer. Talk to someone you trust or a counselling service near you.
+
+## Questions people ask
+
+### How do I get my partner to help around the house?
+
+Ask for one whole job instead of help. Agree on what done means and when it is due, and then do not remind. Look at it together after four weeks.
+
+### Why does my partner not see the mess?
+
+Many people grew up with someone else noticing it. Seeing it can be learned, but only if nobody steps in first. Make the person responsible who does not see it yet.
+
+### Should I just stop doing the chores?
+
+Only for jobs you have clearly handed over, and only after you said so. A silent strike usually ends in a fight about the strike.
+
+### What if my partner works more hours than me?
+
+Then an equal split of chores is not fair either. Add up paid work, housework and childcare for both of you and compare the totals.
+
+### Is it normal to argue about housework?
+
+Yes, very. It becomes a problem when the same argument comes back every week and nothing changes afterwards.
+
+
+---
+
 # Couples chore chart: a free weekly template
 
 Source: https://tandem-app.eu/guides/couples-chore-chart-template.html
@@ -1973,6 +2397,113 @@ It depends on where you live and how you eat. Write down four weeks of real spen
 ### Does meal planning save money?
 
 It helps when you buy only what is on the list and use up leftovers. Compare your grocery total for a month before and after to see what it does for you.
+
+
+---
+
+# 40 questions to ask before moving in together
+
+Source: https://tandem-app.eu/guides/questions-to-ask-before-moving-in-together.html
+Updated: 2026-12-31
+Publisher: Tandem: Couples Organizer
+
+Love is not the problem when two people move in together. The problem is the bathroom, the electricity bill and the friend who stays for three weeks. Ask now, while it is still easy.
+
+**Short answer.** Talk about five things before you sign: why you are moving in, who pays what, who does what at home, how much time alone you need, and what happens if it does not work out. One evening per topic is enough.
+
+## Start with four
+
+Do not go through all forty in one night. Take four, make tea, and let each of you answer before you discuss.
+
+## Why now
+- Why do we want to live together, apart from saving rent?
+- What does this step mean to you?
+- Is this a trial, or a step towards something bigger?
+- What are you looking forward to most?
+- What are you a little afraid of?
+- Your place, my place or a new one?
+
+## Money
+- What can each of us pay a month without worrying?
+- Do we split costs in half or by income?
+- Does anyone have debts the other should know about?
+- From which amount do we ask each other before buying something?
+- Do we want a joint account for shared costs?
+- What do we do if one of us loses their job?
+- Who gets the furniture we buy together?
+
+Not sure about number 8? Our guide on [50/50 or by income](https://tandem-app.eu/guides/should-couples-split-bills-50-50.html) has a calculator.
+
+## Home and chores
+- What does "clean" mean to you?
+- Which job at home do you hate?
+- Which one do you not mind?
+- Who cooks, and how often do we eat together?
+- Who notices when the toilet paper runs out?
+- Can dishes stay in the sink overnight?
+- Would we pay for cleaning if we argue about it?
+- Do we want a pet, and who gets up for it?
+
+## Space and habits
+- How much time alone do you need in a week?
+- What do you need after a bad day, company or quiet?
+- When do you go to bed, and when do you get up?
+- Phones in the bedroom, yes or no?
+- How warm should it be at night?
+- Do you work from home, and where?
+- What must not be thrown away under any circumstances?
+
+## Friends and family
+- How often may friends come over without asking?
+- How long can somebody stay on our sofa?
+- Who has a key?
+- How often do we see our families?
+- What do we not tell our parents or friends?
+
+## The future and the difficult part
+- Where do we want to live in five years?
+- Do we want children, and when would we talk about it?
+- How do we argue, and how do we make up?
+- What was hard when you lived with someone before?
+- Who stays in the flat if we break up?
+- How would we notice that something is going wrong?
+- When do we sit down and look at all this again?
+
+## If you disagree
+
+You will. That is why you ask. Sort the answers into three piles:
+
+| Pile | Example | What to do |
+| --- | --- | --- |
+| Taste | 18 or 21 degrees at night | Meet in the middle, or buy two blankets |
+| Habit | Dishes now or tomorrow | Try one way for four weeks, then talk |
+| Values | Children, debts, honesty | Clear it up before you sign |
+
+**"I don't know yet" is a good answer.** Write it down and pick a date to talk about it again.
+
+When you are done, take the [moving in together checklist](https://tandem-app.eu/guides/moving-in-together-checklist.html) and plan the weeks before the move.
+
+## Questions people ask
+
+### What should couples talk about before moving in together?
+
+Money, chores, time alone, visitors and what happens if it does not work out. These are the things you meet every day once you share a home.
+
+### How do I know if we are ready to move in together?
+
+You have argued and made up, you know roughly what the other earns and owes, and both of you want it for more reasons than cheaper rent.
+
+### When should we ask these questions?
+
+Before you give notice on a flat or sign a lease. Two or three evenings, four to six weeks before you decide, are enough.
+
+### What if my partner avoids the talk?
+
+Start with something light, like number 15. Then say why it matters to you. If money or the future stays off limits, wait with the lease.
+
+### Should we write the answers down?
+
+Write down what you agreed on about rent, deposit, furniture and moving out. The rest can stay a conversation.
 
 
 ---
