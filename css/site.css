@@ -343,3 +343,33 @@ main.article.wide .guideList .card { display: grid; grid-template-columns: minma
 
 .sum { margin-left: auto; }
 @media (max-width: 350px) { .hero h1 { font-size: 30px; } }
+
+/* Calls to action: line in the short answer, line under a tool, review and code at the end */
+.article .answer .earlyCta { display: flex; align-items: center; gap: 12px; margin: 16px 0 0; padding-top: 16px; border-top: 1px solid rgba(98, 86, 217, 0.2); font-size: 16.5px; line-height: 1.35; }
+.earlyCta img { flex: none; width: 34px; height: 34px; }
+.earlyCta span { margin-right: auto; font-weight: 600; }
+.earlyCta a { flex: none; font-weight: 700; }
+.toolCta { display: flex; align-items: center; gap: 20px; margin: 20px -30px -28px; padding: 18px 30px; border-radius: 0 0 28px 28px; background: var(--mint-soft); }
+.toolCta[hidden] { display: none; }
+.article .toolCta p { margin: 0 auto 0 0; font-size: 16.5px; line-height: 1.45; }
+.article .toolCta .btn { flex: none; min-height: 46px; padding: 11px 20px; color: #fff; }
+.ctaEnd { display: grid; grid-template-columns: minmax(0, 1fr); gap: 22px 32px; }
+.article .ctaEnd > div > p:last-child { margin-bottom: 0; }
+.article .ctaReview { margin: 0; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.28); }
+.ctaReview .stars { color: #ffd98a; letter-spacing: 2px; }
+.ctaReview blockquote { margin: 6px 0; font-size: 17px; line-height: 1.5; }
+.ctaReview figcaption { color: #dcd8ff; font-size: 14.5px; }
+.qrBox, .qrHero { display: none; }
+@media (min-width: 821px) and (hover: hover) {
+  .ctaEnd:has(.qrBox) { grid-template-columns: minmax(0, 1fr) 132px; }
+  .ctaReview { grid-column: 1 / -1; }
+  .qrBox { display: block; align-self: center; text-align: center; font-size: 14.5px; line-height: 1.3; }
+  .qrBox img { display: block; width: 132px; height: 132px; margin-bottom: 8px; border-radius: 14px; }
+  .qrHero { display: flex; align-items: center; gap: 14px; margin-top: 20px; color: var(--muted); font-size: 15.5px; }
+  .qrHero img { width: 84px; height: 84px; border-radius: 12px; }
+  .qrHero span { max-width: 14ch; line-height: 1.35; }
+}
+@media (max-width: 560px) {
+  .toolCta { display: grid; gap: 12px; margin: 18px -18px -24px; padding: 18px; }
+}
+@media print { .toolCta, .earlyCta { display: none !important; } }

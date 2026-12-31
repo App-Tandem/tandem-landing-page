@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get Tandem on your phone | Tandem</title>
+  <meta name="description" content="Opens Tandem: Couples Organizer in the store on your phone." />
+  <meta name="robots" content="noindex,follow" />
+  <link rel="canonical" href="https://tandem-app.eu/get/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+  <link rel="stylesheet" href="../css/site.css" />
+  <script>
+    /* The code on our pages leads here. Phones go straight to their store. */
+    (function () {
+      var ua = navigator.userAgent || "";
+      var ipad = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+      var url = /android/i.test(ua)
+        ? "https://play.google.com/store/apps/details?id=com.thebrunix.tandem&referrer=" + encodeURIComponent("utm_source=website&utm_medium=qr")
+        : /iphone|ipad|ipod/i.test(ua) || ipad ? "https://apps.apple.com/app/tandem-for-couples/id6758865751" : "";
+      if (!url) return;
+      var left = false;
+      window.tandemGo = function () { if (left) return; left = true; window.location.replace(url); };
+      setTimeout(window.tandemGo, 900);
+    })();
+  </script>
+</head>
+<body>
+  <main class="page" id="main">
+    <section class="hero">
+      <h1>Get Tandem on your phone</h1>
+      <p class="lead">Your store should open by itself. If it does not, pick it here.</p>
+      <p class="downloadButtons" style="margin-top:28px">
+        <a class="btn" data-platform="ios" data-cta-location="qr" href="https://apps.apple.com/app/tandem-for-couples/id6758865751">Download for iPhone</a>
+        <a class="btn btnSecondary" data-platform="android" data-cta-location="qr" href="https://play.google.com/store/apps/details?id=com.thebrunix.tandem&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dqr">Get it for Android</a>
+      </p>
+    </section>
+  </main>
+  <script src="../js/analytics.js"></script>
+  <script>
+    if (window.tandemGo) {
+      if (window.posthog && window.posthog.capture) window.posthog.capture("landing_qr_opened", { page_path: "/get/" }, { send_instantly: true, transport: "sendBeacon" });
+      setTimeout(window.tandemGo, 250);
+    }
+  </script>
+</body>
+</html>

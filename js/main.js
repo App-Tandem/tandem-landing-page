@@ -46,10 +46,13 @@ const visitorPlatform = /android/i.test(userAgent)
     : "other";
 
 if (visitorPlatform !== "other") {
-  document.querySelectorAll(".downloadButtons [data-platform], .cta [data-platform]").forEach(link => {
+  document.querySelectorAll(".downloadButtons [data-platform], .cta [data-platform], .midBtns [data-platform]").forEach(link => {
     if (link.dataset.platform !== visitorPlatform) link.classList.add("isDeviceHidden");
     else link.classList.remove("btnSecondary", "secondary"); // the only button left is the main one
   });
+  // Short links in the text: on a phone they open its store, on a computer they go to the end of the page.
+  const ownStore = document.querySelector(`#get [data-platform="${visitorPlatform}"]`);
+  if (ownStore) document.querySelectorAll("a[data-store-link]").forEach(link => { link.href = ownStore.href; });
 }
 
 const mobileDownloadBar = document.getElementById("mobileDownloadBar");

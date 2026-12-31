@@ -10,6 +10,8 @@
 
   function all(sel, el) { return Array.prototype.slice.call((el || article).querySelectorAll(sel)); }
   function used(name) {
+    // The line about the app comes after the result, not before it.
+    all('.tool[data-tool="' + name + '"] .toolCta').forEach(function (c) { c.hidden = false; });
     if (used[name] || !window.posthog || !window.posthog.capture) return;
     used[name] = true;
     window.posthog.capture("guide_tool_used", { tool: name, language: locale });
