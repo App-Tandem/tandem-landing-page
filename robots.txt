@@ -19,3 +19,5 @@ Allow: /
 
 # Plain text for assistants: https://tandem-app.eu/llms.txt and https://tandem-app.eu/llms-full.txt
 Sitemap: https://tandem-app.eu/sitemap.xml
+Sitemap: https://tandem-app.eu/sitemap-pages.xml
+Sitemap: https://tandem-app.eu/sitemap.txt
